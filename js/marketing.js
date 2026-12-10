@@ -331,6 +331,7 @@
     Object.keys(R).forEach(k => { $('v-' + k).hidden = k !== tab; });
     if (!done[tab]) { R[tab](); done[tab] = true; }
   }
-  $('tabs').addEventListener('click', e => { const b = e.target.closest('button'); if (b) { go(b.dataset.tab); history.replaceState(null, '', '#' + b.dataset.tab); } });
+  $('tabs').addEventListener('click', e => { const b = e.target.closest('button'); if (b) { location.hash = b.dataset.tab; } });
   go(R[location.hash.slice(1)] ? location.hash.slice(1) : 'est');
+  addEventListener('hashchange', () => { if (R[location.hash.slice(1)]) go(location.hash.slice(1)); });
 })();

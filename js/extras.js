@@ -11,7 +11,7 @@
   document.documentElement.classList.toggle('fx-off', reduce);
 
   const css = document.createElement('link');
-  css.rel = 'stylesheet'; css.href = root + 'css/fx.css';
+  css.rel = 'stylesheet'; css.href = root + 'css/fx.css?v=3';
   document.head.appendChild(css);
 
   /* ---------- Menú ☰ amb totes les zones ---------- */
@@ -26,13 +26,21 @@
     [T('Experiència', 'Experiencia'), [
       ['🎬', T('Presentació', 'Presentación'), root + 'presentacio.html', T('Tot el restaurant, en diapositives', 'Todo el restaurante, en diapositivas')],
       ['🏛️', T('Visita 3D', 'Visita 3D'), root + 'restaurant3d.html', T('Recorre el local tipus Street View', 'Recorre el local tipo Street View')]]],
+    [T('Màrqueting', 'Marketing') + ' · ' + T('NOU', 'NUEVO'), [
+      ['📣', T('Estratègia', 'Estrategia'), root + 'marketing.html#est', T('Objectius i embut', 'Objetivos y embudo')],
+      ['🔎', T('Competència', 'Competencia'), root + 'marketing.html#comp', T('3 restaurants reals', '3 restaurantes reales')],
+      ['🎯', T('Client objectiu', 'Cliente objetivo'), root + 'marketing.html#cli', T('Perfils de client', 'Perfiles de cliente')],
+      ['🎨', T('Publicacions', 'Publicaciones'), root + 'marketing.html#post', T('6 dissenys descarregables', '6 diseños descargables')],
+      ['🗓️', T('Calendari', 'Calendario'), root + 'marketing.html#cal', T('2 setmanes de contingut', '2 semanas de contenido')],
+      ['⭐', T('Reputació', 'Reputación'), root + 'marketing.html#rep', T('Respostes a ressenyes', 'Respuestas a reseñas')],
+      ['💶', T('Campanya 150 €', 'Campaña 150 €'), root + 'marketing.html#camp', T('Pressupost i resultats', 'Presupuesto y resultados')],
+      ['🌐', T('Integració web', 'Integración web'), root + 'marketing.html#web', T('Banner, novetats i xarxes', 'Banner, novedades y redes')]]],
     [T('Gestió interna', 'Gestión interna'), [
       ['🧾', 'TPV', root + 'tpv.html', T('Sala, cuina i cobrament', 'Sala, cocina y cobro')],
       ['🗓️', T('Reserves', 'Reservas'), root + 'gestio-reserves.html', T('Gestor de reserves', 'Gestor de reservas')],
       ['👥', T('Personal', 'Personal'), root + 'personal.html', T('Quadrant i fitxatge', 'Cuadrante y fichaje')],
       ['📦', T('Magatzem', 'Almacén'), root + 'almacen.html', T('Estoc, lots i proveïdors', 'Stock, lotes y proveedores')],
       ['🛒', T('Compres (Makro)', 'Compras (Makro)'), root + 'almacen.html#buy', T('Comanda a proveïdors simulada', 'Pedido a proveedores simulado')],
-      ['📣', T('Màrqueting', 'Marketing'), root + 'marketing.html', T('Xarxes, campanya i reputació', 'Redes, campaña y reputación')],
       ['📚', T('Documentació', 'Documentación'), root + 'documentacio.html', T('Respostes i evidències', 'Respuestas y evidencias')]]]
   ];
   const cur = location.pathname.split('/').pop() || 'index.html';

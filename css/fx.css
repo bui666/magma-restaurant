@@ -65,3 +65,5 @@ html.fx-off .fx-r { opacity: 1; transform: none; filter: none; }
 .zfx { margin-left: auto; margin-right: 34px; border: 1px solid rgba(255,255,255,.2); background: none; color: inherit; border-radius: 999px; padding: 4px 12px; cursor: pointer; font: inherit; font-size: .82rem; }
 .zfx:hover { border-color: var(--ember); }
 @media print { .fxbg, .zburger, .zmenu { display: none !important; } }
+
+.zbox h3:has(+ .zgrid a[href*="marketing"]) { color: #ff9a4a; }
