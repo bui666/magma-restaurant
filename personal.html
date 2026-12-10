@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="ca" data-lang="ca">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Gestió de personal · MAGMA</title>
+  <meta name="theme-color" content="#130706">
+  <link rel="icon" href="assets/logo.jpg">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/app.css">
+  <script src="js/i18n.js"></script>
+</head>
+<body class="app" data-page="personal">
+<main class="app-main">
+  <div class="row" style="margin-bottom:12px">
+    <h1 style="font-size:1.5rem;margin:0">👥 <span class="ca">Gestió de personal</span><span class="es">Gestión de personal</span></h1>
+    <div class="seg" id="tabs" role="group" style="margin-left:auto">
+      <button data-tab="plan" aria-pressed="true"><span class="ca">Planificació</span><span class="es">Planificación</span></button>
+      <button data-tab="clock" aria-pressed="false"><span class="ca">Fitxatge</span><span class="es">Fichaje</span></button>
+      <button data-tab="team" aria-pressed="false"><span class="ca">Equip</span><span class="es">Equipo</span></button>
+      <button data-tab="cost" aria-pressed="false"><span class="ca">Costos</span><span class="es">Costes</span></button>
+    </div>
+  </div>
+
+  <!-- PLANIFICACIÓ -->
+  <section id="v-plan">
+    <div class="row" style="margin-bottom:12px">
+      <button class="b" id="prevW">◀</button><b id="weekLbl"></b><button class="b" id="nextW">▶</button>
+      <button class="b" id="thisW"><span class="ca">Aquesta setmana</span><span class="es">Esta semana</span></button>
+      <button class="b pri" id="auto">✨ <span class="ca">Planifica automàticament</span><span class="es">Planificar automáticamente</span></button>
+      <button class="b no-print" onclick="print()">🖨️ <span class="ca">Imprimeix</span><span class="es">Imprimir</span></button>
+    </div>
+    <div class="kpis" id="planKpis"></div>
+    <div class="panel" style="overflow:auto">
+      <table class="plan" id="plan"></table>
+      <div class="legend2">
+        <span><i style="background:#b9741a"></i>D = <span class="ca">Dinar 12:30–16:30</span><span class="es">Comida 12:30–16:30</span></span>
+        <span><i style="background:#3f4fa8"></i>S = <span class="ca">Sopar 19:30–00:00</span><span class="es">Cena 19:30–00:00</span></span>
+        <span><i style="background:#8a2f7a"></i>P = <span class="ca">Partit (D+S)</span><span class="es">Partido (D+S)</span></span>
+        <span><i style="background:var(--bg);border:1px solid var(--line)"></i>L = <span class="ca">Lliure</span><span class="es">Libre</span></span>
+      </div>
+    </div>
+    <p class="muted small" style="margin-top:10px"><span class="ca">Fes clic a una casella per canviar el torn. Mínims de servei: 2 persones a cuina i 3 a sala. Avisos: més hores que el contracte o menys de 2 dies lliures. Revisa sempre el conveni col·lectiu d'hostaleria aplicable.</span><span class="es">Haz clic en una casilla para cambiar el turno. Mínimos de servicio: 2 personas en cocina y 3 en sala. Avisos: más horas que el contrato o menos de 2 días libres. Revisa siempre el convenio colectivo de hostelería aplicable.</span></p>
+  </section>
+
+  <!-- FITXATGE -->
+  <section id="v-clock" hidden>
+    <p class="muted"><span class="ca">Registre de jornada diari (obligatori a Espanya des del 2019). Cada treballador fitxa l'entrada i la sortida.</span><span class="es">Registro de jornada diario (obligatorio en España desde 2019). Cada trabajador ficha la entrada y la salida.</span></p>
+    <div class="panel"><div style="overflow:auto"><table class="t" id="clockT"></table></div></div>
+  </section>
+
+  <!-- EQUIP -->
+  <section id="v-team" hidden>
+    <div class="row" style="margin-bottom:12px"><button class="b pri" id="addStaff">＋ <span class="ca">Nou treballador</span><span class="es">Nuevo trabajador</span></button><span class="muted small"><span class="ca">Dades fictícies. No s'hi han d'introduir dades personals reals.</span><span class="es">Datos ficticios. No deben introducirse datos personales reales.</span></span></div>
+    <div class="staff-cards" id="cards"></div>
+  </section>
+
+  <!-- COSTOS -->
+  <section id="v-cost" hidden>
+    <div class="row" style="margin-bottom:12px"><label for="soc"><span class="ca">Càrregues socials estimades (%)</span><span class="es">Cargas sociales estimadas (%)</span></label><input id="soc" type="number" min="0" max="60" style="width:90px"><span class="muted small"><span class="ca">Valor orientatiu editable, no és una dada oficial.</span><span class="es">Valor orientativo editable, no es un dato oficial.</span></span></div>
+    <div class="kpis" id="costKpis"></div>
+    <div class="row" style="align-items:stretch">
+      <div class="panel grow" style="min-width:300px"><h2><span class="ca">Cost de personal per rol (setmana)</span><span class="es">Coste de personal por rol (semana)</span></h2><div id="costRole"></div></div>
+      <div class="panel grow" style="min-width:300px"><h2><span class="ca">Hores planificades per persona</span><span class="es">Horas planificadas por persona</span></h2><div id="hoursBars"></div></div>
+    </div>
+  </section>
+</main>
+
+<script src="js/menu-data.js"></script>
+<script>if (LANG === 'es') document.write('<script src="js/menu-data.es.js"><\/script>');</script>
+<script src="js/store.js"></script>
+<script src="js/shell.js"></script>
+<script src="js/main.js"></script>
+<script src="js/personal.js"></script>
+</body>
+</html>

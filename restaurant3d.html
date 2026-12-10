@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="ca" data-lang="ca">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Visita 3D · MAGMA</title>
+  <meta name="description" content="Recorregut virtual en 3D pel restaurant MAGMA: sala, cuina oberta, vitrines de maduració i caixa.">
+  <meta name="theme-color" content="#130706">
+  <link rel="icon" href="assets/logo.jpg">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/app.css">
+  <script src="js/i18n.js"></script>
+  <script type="importmap">
+  { "imports": {
+      "three": "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js",
+      "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"
+  } }
+  </script>
+  <style>
+    body.app { height: 100vh; overflow: hidden; }
+    .v3 { position: relative; flex: 1; min-height: 0; background: #0b0403; }
+    #c3d { position: absolute; inset: 0; width: 100%; height: 100%; display: block; touch-action: none; }
+    .hud { position: absolute; z-index: 5; }
+    .hud.tl { top: 12px; left: 12px; display: flex; gap: 8px; flex-wrap: wrap; max-width: calc(100% - 24px); }
+    .hud .b { background: rgba(20,7,6,.82); backdrop-filter: blur(6px); }
+    .hud .b.on, .hud .seg button[aria-pressed="true"] { background: var(--ember); color: #fff; border-color: var(--ember); }
+    .hud .seg { background: rgba(20,7,6,.82); backdrop-filter: blur(6px); }
+    .hud.bl { left: 12px; bottom: 12px; background: rgba(20,7,6,.82); backdrop-filter: blur(6px); border: 1px solid var(--line); border-radius: 12px; padding: 10px 14px; font-size: .82rem; color: var(--muted); max-width: 320px; }
+    .hud.bl i { display: inline-block; width: 11px; height: 11px; border-radius: 3px; margin: 0 6px 0 10px; vertical-align: -1px; }
+    .hud.bl i:first-child { margin-left: 0; }
+    .info { right: 12px; top: 12px; width: min(320px, calc(100% - 24px)); background: rgba(20,7,6,.9); backdrop-filter: blur(8px); border: 1px solid var(--ember); border-radius: 14px; padding: 14px 16px; display: none; max-height: calc(100% - 24px); overflow: auto; }
+    .info.open { display: block; }
+    .info h2 { font-size: 1.15rem; margin: 0 0 6px; }
+    .info .x { position: absolute; right: 10px; top: 8px; background: none; border: 0; color: var(--muted); font-size: 1.2rem; cursor: pointer; }
+    .hud.br { right: 12px; bottom: 12px; width: 214px; background: rgba(20,7,6,.78); backdrop-filter: blur(6px); border: 1px solid var(--line); border-radius: 12px; padding: 10px; font-size: .74rem; color: var(--muted); }
+    .hud.br canvas { width: 100%; height: auto; border-radius: 8px; display: block; cursor: pointer; margin-bottom: 6px; }
+    .hud.caption { left: 50%; transform: translateX(-50%); bottom: 14px; width: min(560px, calc(100% - 260px)); background: rgba(20,7,6,.82); backdrop-filter: blur(8px); border: 1px solid var(--ember); border-radius: 14px; padding: 10px 16px; text-align: center; display: none; pointer-events: none; }
+    .hud.caption.open { display: block; }
+    .hud.caption b { display: block; font-family: 'Cinzel', serif; font-size: 1.1rem; color: var(--gold); }
+    .hud.caption span { font-size: .88rem; color: var(--text); }
+    .tip { position: fixed; z-index: 9; background: rgba(20,7,6,.92); border: 1px solid var(--ember); border-radius: 8px; padding: 4px 10px; font-size: .82rem; color: #fff; pointer-events: none; display: none; }
+    .loading { position: absolute; inset: 0; display: grid; place-items: center; z-index: 6; text-align: center; color: var(--muted); background: #0b0403; transition: opacity .5s; }
+    .loading.done { opacity: 0; pointer-events: none; }
+    @media (max-width: 760px) { .hud.bl { display: none; } .hud.br { width: 150px; } .hud.br .small { display: none; } .hud.caption { width: calc(100% - 190px); left: 12px; transform: none; text-align: left; } .appbar .modnav { display: none; } }
+  </style>
+</head>
+<body class="app" data-page="3d">
+<div class="v3" id="v3">
+  <canvas id="c3d"></canvas>
+  <div class="loading" id="loading"><div><div style="font-size:2.4rem">🔥</div><p><span class="ca">Carregant el local en 3D…</span><span class="es">Cargando el local en 3D…</span></p><p class="small" id="loadErr"></p></div></div>
+
+  <div class="hud tl">
+    <div class="seg" id="views" role="group" aria-label="Vistes">
+      <button data-v="walk" aria-pressed="true">🚶 <span class="ca">Visita</span><span class="es">Visita</span></button>
+      <button data-v="orbit" aria-pressed="false">🏛️ <span class="ca">Vista general</span><span class="es">Vista general</span></button>
+      <button data-v="top" aria-pressed="false">🗺️ <span class="ca">Planta</span><span class="es">Planta</span></button>
+      <button data-v="tour" aria-pressed="false">🎬 <span class="ca">Recorregut</span><span class="es">Recorrido</span></button>
+    </div>
+    <div class="seg" id="mood" role="group" aria-label="Moment">
+      <button data-m="day" aria-pressed="false">☀️ <span class="ca">Dinar</span><span class="es">Comida</span></button>
+      <button data-m="night" aria-pressed="true">🌙 <span class="ca">Sopar</span><span class="es">Cena</span></button>
+    </div>
+    <button class="b on" id="liveBtn" aria-pressed="true">📡 <span class="ca">Estat en viu</span><span class="es">Estado en vivo</span></button>
+  </div>
+
+  <div class="hud bl" id="legend">
+    <i style="background:#2fb36b"></i><span class="ca">Lliure</span><span class="es">Libre</span>
+    <i style="background:#e0a82e"></i><span class="ca">Reservada</span><span class="es">Reservada</span>
+    <i style="background:#d8442f"></i><span class="ca">Ocupada</span><span class="es">Ocupada</span>
+    <i style="background:#8a5ad8"></i><span class="ca">Compte</span><span class="es">Cuenta</span>
+    <div style="margin-top:6px"><span class="ca">L'estat de cada taula ve del TPV i del gestor de reserves.</span><span class="es">El estado de cada mesa viene del TPV y del gestor de reservas.</span></div>
+  </div>
+  <div class="hud br" id="miniBox"><canvas id="mini" width="190" height="173"></canvas>
+    <div class="small"><span class="ca">Clica una fletxa del terra per avançar · arrossega per girar · clic al mapa per saltar a una zona</span><span class="es">Clica una flecha del suelo para avanzar · arrastra para girar · clic en el mapa para saltar a una zona</span></div></div>
+  <div class="hud caption" id="caption"></div>
+  <div id="tip" class="tip"></div>
+
+  <aside class="hud info" id="info" aria-live="polite"></aside>
+</div>
+
+<script src="js/menu-data.js"></script>
+<script>if (LANG === 'es') document.write('<script src="js/menu-data.es.js"><\/script>');</script>
+<script src="js/store.js"></script>
+<script src="js/shell.js"></script>
+<script src="js/main.js"></script>
+<script type="module" src="js/restaurant3d.js?v=5"></script>
+</body>
+</html>

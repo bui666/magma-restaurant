@@ -1,0 +1,523 @@
+<!doctype html>
+<html lang="ca" data-lang="ca">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Presentació · MAGMA</title>
+  <meta name="description" content="Presentació del restaurant MAGMA: concepte, carta, web i sistemes digitals (TPV, reserves i personal).">
+  <meta name="theme-color" content="#140706">
+  <link rel="icon" href="assets/logo.jpg">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/deck.css">
+  <script src="js/i18n.js"></script>
+</head>
+<body class="deck-page">
+
+<header class="dbar">
+  <a class="brand" href="index.html" aria-label="MAGMA"><span class="brand-mark">M</span>MAGMA</a>
+  <div class="dprog" aria-hidden="true"><i id="prog"></i></div>
+  <span class="dcount" id="count">1 / 1</span>
+  <button class="dbtn" id="ov" data-title-ca="Índex (O)" data-title-es="Índice (O)">☰</button>
+  <button class="dbtn" id="fs" data-title-ca="Pantalla completa (F)" data-title-es="Pantalla completa (F)">⛶</button>
+  <button class="dbtn" onclick="print()" data-title-ca="Exporta a PDF (imprimeix)" data-title-es="Exportar a PDF (imprimir)">PDF</button>
+  <a class="dbtn" href="tpv.html">TPV</a><a class="dbtn" href="gestio-reserves.html"><span class="ca">Reserves</span><span class="es">Reservas</span></a><a class="dbtn" href="personal.html">Personal</a>
+  <a class="dbtn" id="langBtn" href="#">ES</a>
+</header>
+
+<div class="viewport" id="vp"><div class="stage" id="stage">
+
+<!-- 1 PORTADA -->
+<section class="slide" data-t-ca="Portada" data-t-es="Portada">
+  <img class="logo-hero" src="assets/logo.jpg" alt="Logotip de MAGMA">
+  <div style="position:absolute;left:72px;top:130px;width:700px">
+    <div class="kick"><span class="ca">Presentació del restaurant</span><span class="es">Presentación del restaurante</span></div>
+    <h1>MAGMA</h1>
+    <p class="sub" style="font-size:30px;color:#ffb877"><span class="ca">On la carn enamora</span><span class="es">Donde la carne enamora</span></p>
+    <p class="sub"><span class="ca">El concepte, la carta, la web i els sistemes digitals que fan funcionar el restaurant.</span><span class="es">El concepto, la carta, la web y los sistemas digitales que hacen funcionar el restaurante.</span></p>
+    <p style="margin-top:36px;font-size:22px" class="muted"><span class="ca">Presentat per:</span><span class="es">Presentado por:</span> <b style="color:#f6ece3">Jaume i Tomeu</b></p>
+    <p class="muted sm"><span class="ca">Cicle de cuina i restauració · Digitalització del sector · Curs 2026</span><span class="es">Ciclo de cocina y restauración · Digitalización del sector · Curso 2026</span></p>
+  </div>
+  <div class="sl-foot"><span><span class="ca">On la carn enamora</span><span class="es">Donde la carne enamora</span></span><span><span class="ca">Prem → o espai per començar</span><span class="es">Pulsa → o espacio para empezar</span></span></div>
+</section>
+
+<!-- 2 ÍNDEX -->
+<section class="slide" data-t-ca="Índex" data-t-es="Índice">
+  <div class="kick">MAGMA</div><h2><span class="ca">Què veurem</span><span class="es">Qué veremos</span></h2>
+  <div class="sg c3" style="margin-top:26px">
+    <div class="sc2"><div class="ic">🔥</div><h3><span class="ca">El restaurant</span><span class="es">El restaurante</span></h3><span class="muted sm"><span class="ca">Filosofia, carta i carns exclusives</span><span class="es">Filosofía, carta y carnes exclusivas</span></span></div>
+    <div class="sc2"><div class="ic">🌐</div><h3><span class="ca">La web i la carta digital</span><span class="es">La web y la carta digital</span></h3><span class="muted sm"><span class="ca">El restaurant a Internet, QR i reserves en línia</span><span class="es">El restaurante en Internet, QR y reservas en línea</span></span></div>
+    <div class="sc2"><div class="ic">🧩</div><h3><span class="ca">Problemes i solució</span><span class="es">Problemas y solución</span></h3><span class="muted sm"><span class="ca">Punt de partida, estudi d'eines i decisió</span><span class="es">Punto de partida, estudio de herramientas y decisión</span></span></div>
+    <div class="sc2"><div class="ic">🧾</div><h3><span class="ca">Sistemes en funcionament</span><span class="es">Sistemas en funcionamiento</span></h3><span class="muted sm"><span class="ca">Demos de TPV, reserves, personal i magatzem</span><span class="es">Demos de TPV, reservas, personal y almacén</span></span></div>
+    <div class="sc2"><div class="ic">🛠️</div><h3><span class="ca">Implantació i pressupost</span><span class="es">Implantación y presupuesto</span></h3><span class="muted sm"><span class="ca">Fases, formació, riscos i cost</span><span class="es">Fases, formación, riesgos y coste</span></span></div>
+    <div class="sc2"><div class="ic">🚀</div><h3><span class="ca">Indicadors i futur</span><span class="es">Indicadores y futuro</span></h3><span class="muted sm"><span class="ca">Normativa, dades i IA</span><span class="es">Normativa, datos e IA</span></span></div>
+  </div>
+</section>
+
+<!-- 3 MAGMA -->
+<section class="slide" data-t-ca="El restaurant" data-t-es="El restaurante">
+  <div class="kick"><span class="ca">El restaurant</span><span class="es">El restaurante</span></div>
+  <h2><span class="ca">MAGMA en 30 segons</span><span class="es">MAGMA en 30 segundos</span></h2>
+  <p class="sub"><span class="ca">Restaurant de cuina a la brasa on la carn és la protagonista: Angus holandès, rubia gallega i wagyu japonès.</span><span class="es">Restaurante de cocina a la brasa donde la carne es la protagonista: Angus holandés, rubia gallega y wagyu japonés.</span></p>
+  <div class="sg c4" style="margin-top:34px">
+    <div class="sc2"><div class="big">48</div><span class="muted"><span class="ca">places en 12 taules</span><span class="es">plazas en 12 mesas</span></span></div>
+    <div class="sc2"><div class="big">9</div><span class="muted"><span class="ca">persones a l'equip</span><span class="es">personas en el equipo</span></span></div>
+    <div class="sc2"><div class="big">10</div><span class="muted"><span class="ca">plats a la carta</span><span class="es">platos en la carta</span></span></div>
+    <div class="sc2"><div class="big">11</div><span class="muted"><span class="ca">serveis setmanals</span><span class="es">servicios semanales</span></span></div>
+  </div>
+  <div style="margin-top:30px"><span class="pill"><span class="ca">Cuina oberta</span><span class="es">Cocina abierta</span></span><span class="pill"><span class="ca">Maduració pròpia</span><span class="es">Maduración propia</span></span><span class="pill"><span class="ca">Dimarts–diumenge</span><span class="es">Martes–domingo</span></span><span class="pill"><span class="ca">Tiquet mitjà 50–70 €</span><span class="es">Tique medio 50–70 €</span></span></div>
+  <div class="sl-foot"><span>MAGMA · Jaume i Tomeu</span><span><span class="ca">Dades fictícies d'un projecte acadèmic</span><span class="es">Datos ficticios de un proyecto académico</span></span></div>
+</section>
+
+<!-- FILOSOFIA -->
+<section class="slide" data-t-ca="Filosofia" data-t-es="Filosofía">
+  <div class="kick"><span class="ca">El restaurant</span><span class="es">El restaurante</span></div>
+  <h2><span class="ca">On la carn enamora</span><span class="es">Donde la carne enamora</span></h2>
+  <p class="sub"><span class="ca">Una carta curta i valenta: poques peces, totes de primera categoria, cuinades amb respecte i amb un toc original.</span><span class="es">Una carta corta y valiente: pocas piezas, todas de primera categoría, cocinadas con respeto y con un toque original.</span></p>
+  <div class="sg c3" style="margin-top:34px">
+    <div class="sc2" style="border-color:#ff7a1a"><div class="ic">❤️‍🔥</div><h3><span class="ca">Filosofia</span><span class="es">Filosofía</span></h3><span class="sm"><span class="ca">El foc, el temps de maduració i una matèria primera extraordinària. Res més, res menys.</span><span class="es">El fuego, el tiempo de maduración y una materia prima extraordinaria. Nada más, nada menos.</span></span></div>
+    <div class="sc2" style="border-color:#ff7a1a"><div class="ic">👨‍🍳</div><h3><span class="ca">Cuina oberta</span><span class="es">Cocina abierta</span></h3><span class="sm"><span class="ca">Es veuen els nostres dots culinaris i la nostra mestria amb el foc: el client veu com es fa cada plat.</span><span class="es">Se ven nuestros dotes culinarios y nuestra maestría con el fuego: el cliente ve cómo se hace cada plato.</span></span></div>
+    <div class="sc2" style="border-color:#ff7a1a"><div class="ic">🥩</div><h3><span class="ca">Maduració pròpia</span><span class="es">Maduración propia</span></h3><span class="sm"><span class="ca">Maduram la carn a les nostres vitrines, a la vista de tothom, fins a 45 dies.</span><span class="es">Maduramos la carne en nuestras vitrinas, a la vista de todos, hasta 45 días.</span></span></div>
+  </div>
+  <p class="sm muted" style="margin-top:30px"><span class="ca">Carns exclusives: utilitzem carns de primera categoria, des del famós Angus holandès fins a la llegendària peça de wagyu.</span><span class="es">Carnes exclusivas: utilizamos carnes de primera categoría, desde el famoso Angus holandés hasta la legendaria pieza de wagyu.</span></p>
+</section>
+
+<!-- LOCAL 3D -->
+<section class="slide" data-t-ca="El local en 3D" data-t-es="El local en 3D" data-frame="restaurant3d.html">
+  <div class="kick"><span class="ca">El restaurant</span><span class="es">El restaurante</span></div><h2 style="font-size:36px"><span class="ca">Visita virtual: entra a MAGMA</span><span class="es">Visita virtual: entra en MAGMA</span></h2>
+  <div class="demo"><div><ul>
+    <li><span class="ca">Navegació tipus Street View</span><span class="es">Navegación tipo Street View</span></li>
+    <li><span class="ca">Des del carrer fins a la brasa</span><span class="es">Desde la calle hasta la brasa</span></li>
+    <li><span class="ca">Sala, vitrines de maduració i caixa</span><span class="es">Sala, vitrinas de maduración y caja</span></li>
+    <li><span class="ca">Estat de les taules en viu (TPV)</span><span class="es">Estado de las mesas en vivo (TPV)</span></li>
+    <li><span class="ca">Mode recorregut automàtic</span><span class="es">Modo recorrido automático</span></li></ul>
+    <a class="openb" href="restaurant3d.html" target="_blank" rel="noopener"><span class="ca">Obre a pantalla completa ↗</span><span class="es">Abrir a pantalla completa ↗</span></a></div>
+    <iframe class="frame" title="Visita 3D" loading="lazy" data-src="restaurant3d.html"></iframe></div>
+</section>
+
+<!-- LA CARTA -->
+<section class="slide" data-t-ca="La carta" data-t-es="La carta">
+  <div class="kick"><span class="ca">El restaurant</span><span class="es">El restaurante</span></div>
+  <h2 style="font-size:38px"><span class="ca">La carta: 10 plats</span><span class="es">La carta: 10 platos</span></h2>
+  <div class="pgrid" id="menuGrid"></div>
+  <p class="xs muted" style="margin-top:8px"><span class="ca">Imatges generades amb IA, amb finalitat il·lustrativa: no són fotografies dels plats reals.</span><span class="es">Imágenes generadas con IA, con finalidad ilustrativa: no son fotografías de los platos reales.</span></p>
+</section>
+
+<!-- CARNS EXCLUSIVES -->
+<section class="slide" data-t-ca="Carns exclusives" data-t-es="Carnes exclusivas">
+  <div class="kick"><span class="ca">El restaurant</span><span class="es">El restaurante</span></div>
+  <h2><span class="ca">Les nostres carns exclusives</span><span class="es">Nuestras carnes exclusivas</span></h2>
+  <div class="hero3">
+    <div class="ph" data-dish="2"><img alt=""><div class="cap"><b class="dn"></b><span class="dp"></span><span class="xs" style="color:#cdb4a4;font-weight:400"><span class="ca">Entrecot madurat 21 dies, mantega de cendra i herbes.</span><span class="es">Entrecot madurado 21 días, mantequilla de ceniza y hierbas.</span></span></div></div>
+    <div class="ph" data-dish="3"><img alt=""><div class="cap"><b class="dn"></b><span class="dp"></span><span class="xs" style="color:#cdb4a4;font-weight:400"><span class="ca">Xuletó per a 2, sal fumada i pebre de Sichuan.</span><span class="es">Chuletón para 2, sal ahumada y pimienta de Sichuan.</span></span></div></div>
+    <div class="ph" data-dish="4"><img alt=""><div class="cap"><b class="dn"></b><span class="dp"></span><span class="xs" style="color:#cdb4a4;font-weight:400"><span class="ca">150 g, pedra calenta, wasabi fresc i or comestible.</span><span class="es">150 g, piedra caliente, wasabi fresco y oro comestible.</span></span></div></div>
+  </div>
+  <p class="sm muted" style="margin-top:16px"><span class="ca">I també: presa ibèrica de gla amb mel de tòfona, pop a la brasa i llobarro salvatge. Postres amb toc original: pastís de xocolata, tarta de formatge, coulant i tiramisú.</span><span class="es">Y también: presa ibérica de bellota con miel de trufa, pulpo a la brasa y lubina salvaje. Postres con toque original: pastel de chocolate, tarta de queso, coulant y tiramisú.</span></p>
+</section>
+
+<!-- LA WEB -->
+<section class="slide" data-t-ca="La web i la carta digital" data-t-es="La web y la carta digital">
+  <div class="kick"><span class="ca">El restaurant a Internet</span><span class="es">El restaurante en Internet</span></div>
+  <h2 style="font-size:36px"><span class="ca">La web i la carta digital</span><span class="es">La web y la carta digital</span></h2>
+  <div class="demo"><div><ul>
+    <li><span class="ca">Web en català i castellà, pensada per al mòbil</span><span class="es">Web en catalán y castellano, pensada para el móvil</span></li>
+    <li><span class="ca">Horari, adreça, mapa i contacte</span><span class="es">Horario, dirección, mapa y contacto</span></li>
+    <li><span class="ca">Carta digital amb preus i al·lèrgens</span><span class="es">Carta digital con precios y alérgenos</span></li>
+    <li><span class="ca">Codi QR a cada taula</span><span class="es">Código QR en cada mesa</span></li>
+    <li><span class="ca">Formulari de reserves en línia</span><span class="es">Formulario de reservas en línea</span></li></ul>
+    <a class="openb" href="index.html" target="_blank" rel="noopener"><span class="ca">Obre la web ↗</span><span class="es">Abrir la web ↗</span></a></div>
+    <iframe class="frame" title="Web de MAGMA" loading="lazy" data-src="index.html"></iframe></div>
+</section>
+
+<!-- 4 PROBLEMES -->
+<section class="slide" data-t-ca="Problemes de partida" data-t-es="Problemas de partida">
+  <div class="kick"><span class="ca">Digitalització · Punt de partida</span><span class="es">Digitalización · Punto de partida</span></div>
+  <h2><span class="ca">Avui tot va amb paper i telèfon</span><span class="es">Hoy todo va con papel y teléfono</span></h2>
+  <p class="sub"><span class="ca">Els problemes que vam detectar a l'activitat 2 i que aquest projecte ataca directament.</span><span class="es">Los problemas que detectamos en la actividad 2 y que este proyecto ataca directamente.</span></p>
+  <div class="sg c3 tight" style="margin-top:16px">
+    <div class="sc2"><div class="ic">📞</div><h3><span class="ca">Reserves</span><span class="es">Reservas</span></h3><span class="sm"><span class="ca">Només per telèfon i quadern: errors d'hora o de comensals, dobles reserves, trucades en ple servei.</span><span class="es">Solo por teléfono y cuaderno: errores de hora o comensales, dobles reservas, llamadas en pleno servicio.</span></span></div>
+    <div class="sc2"><div class="ic">📝</div><h3><span class="ca">Comandes i cuina</span><span class="es">Comandas y cocina</span></h3><span class="sm"><span class="ca">Llibreta i veu: plats equivocats, esperes llargues, al·lèrgies que es perden pel camí.</span><span class="es">Libreta y voz: platos equivocados, esperas largas, alergias que se pierden por el camino.</span></span></div>
+    <div class="sc2"><div class="ic">📊</div><h3><span class="ca">Vendes sense dades</span><span class="es">Ventas sin datos</span></h3><span class="sm"><span class="ca">Tiquets en paper i recompte manual: no se sap què es ven més ni quin és el marge.</span><span class="es">Tiques en papel y recuento manual: no se sabe qué se vende más ni cuál es el margen.</span></span></div>
+    <div class="sc2"><div class="ic">🗓️</div><h3><span class="ca">Personal</span><span class="es">Personal</span></h3><span class="sm"><span class="ca">Quadrant en paper, canvis mal comunicats i cap registre de jornada fiable.</span><span class="es">Cuadrante en papel, cambios mal comunicados y ningún registro de jornada fiable.</span></span></div>
+    <div class="sc2"><div class="ic">⚠️</div><h3><span class="ca">Al·lèrgens</span><span class="es">Alérgenos</span></h3><span class="sm"><span class="ca">S'han de preguntar cada vegada i no queden registrats a la comanda.</span><span class="es">Hay que preguntarlos cada vez y no quedan registrados en la comanda.</span></span></div>
+    <div class="sc2"><div class="ic">🧮</div><h3><span class="ca">Tancament de caixa</span><span class="es">Cierre de caja</span></h3><span class="sm"><span class="ca">Es fa a mà, tard i amb marge d'error.</span><span class="es">Se hace a mano, tarde y con margen de error.</span></span></div>
+  </div>
+</section>
+
+<!-- SITUACIÓ INICIAL -->
+<section class="slide" data-t-ca="Situació inicial" data-t-es="Situación inicial">
+  <div class="kick"><span class="ca">Digitalització · Punt de partida</span><span class="es">Digitalización · Punto de partida</span></div>
+  <h2 style="font-size:36px"><span class="ca">Com treballem ara i què canvia</span><span class="es">Cómo trabajamos ahora y qué cambia</span></h2>
+  <table style="font-size:15px;margin-top:6px"><thead><tr><th><span class="ca">Procés</span><span class="es">Proceso</span></th><th><span class="ca">Ara (paper i telèfon)</span><span class="es">Ahora (papel y teléfono)</span></th><th><span class="ca">Amb el sistema digital</span><span class="es">Con el sistema digital</span></th></tr></thead><tbody>
+    <tr><td><span class="ca">Reserves</span><span class="es">Reservas</span></td><td><span class="ca">Telèfon i quadern</span><span class="es">Teléfono y cuaderno</span></td><td><span class="ca">Web + gestor amb plànol</span><span class="es">Web + gestor con plano</span></td></tr>
+    <tr><td><span class="ca">Compres i recepció</span><span class="es">Compras y recepción</span></td><td><span class="ca">Telèfon, albarà en paper</span><span class="es">Teléfono, albarán en papel</span></td><td><span class="ca">Comanda per proveïdor, lots</span><span class="es">Pedido por proveedor, lotes</span></td></tr>
+    <tr><td><span class="ca">Magatzem i estoc</span><span class="es">Almacén y stock</span></td><td><span class="ca">A ull, sense zones</span><span class="es">A ojo, sin zonas</span></td><td><span class="ca">6 zones, mínims, FEFO</span><span class="es">6 zonas, mínimos, FEFO</span></td></tr>
+    <tr><td><span class="ca">Fitxes tècniques i escandalls</span><span class="es">Fichas técnicas y escandallos</span></td><td><span class="ca">De memòria, sense càlcul</span><span class="es">De memoria, sin cálculo</span></td><td><span class="ca">Receptes i cost per plat</span><span class="es">Recetas y coste por plato</span></td></tr>
+    <tr><td><span class="ca">Comandes i taules</span><span class="es">Comandas y mesas</span></td><td><span class="ca">Llibreta, memòria del cap de sala</span><span class="es">Libreta, memoria del jefe de sala</span></td><td><span class="ca">TPV, KDS i plànol de sala</span><span class="es">TPV, KDS y plano de sala</span></td></tr>
+    <tr><td><span class="ca">Vendes</span><span class="es">Ventas</span></td><td><span class="ca">Tiquets i recompte manual</span><span class="es">Tiques y recuento manual</span></td><td><span class="ca">Informes i caixa Z</span><span class="es">Informes y caja Z</span></td></tr>
+    <tr><td><span class="ca">Personal</span><span class="es">Personal</span></td><td><span class="ca">Quadrant en paper</span><span class="es">Cuadrante en papel</span></td><td><span class="ca">Quadrant, fitxatge, cost</span><span class="es">Cuadrante, fichaje, coste</span></td></tr>
+    <tr><td><span class="ca">Clients</span><span class="es">Clientes</span></td><td><span class="ca">Telèfon i boca-orella</span><span class="es">Teléfono y boca a boca</span></td><td><span class="ca">Web, QR i WhatsApp</span><span class="es">Web, QR y WhatsApp</span></td></tr>
+  </tbody></table>
+</section>
+
+<!-- 5 OBJECTIUS -->
+<section class="slide" data-t-ca="Objectius i abast" data-t-es="Objetivos y alcance">
+  <div class="kick"><span class="ca">Digitalització · Punt de partida</span><span class="es">Digitalización · Punto de partida</span></div>
+  <h2><span class="ca">Quatre peces, un sol sistema</span><span class="es">Cuatro piezas, un solo sistema</span></h2>
+  <div class="sg c4 tight" style="margin-top:20px">
+    <div class="sc2" style="border-color:#ff7a1a"><div class="ic">🧾</div><h3>TPV</h3><span class="sm"><span class="ca">Plànol de sala, comandes, pantalla de cuina, cobrament i tancament de caixa.</span><span class="es">Plano de sala, comandas, pantalla de cocina, cobro y cierre de caja.</span></span></div>
+    <div class="sc2" style="border-color:#ff7a1a"><div class="ic">📅</div><h3><span class="ca">Gestió de reserves</span><span class="es">Gestión de reservas</span></h3><span class="sm"><span class="ca">Reserves des de la web, assignació automàtica de taula, plànol d'ocupació i llista d'espera.</span><span class="es">Reservas desde la web, asignación automática de mesa, plano de ocupación y lista de espera.</span></span></div>
+    <div class="sc2" style="border-color:#ff7a1a"><div class="ic">👥</div><h3><span class="ca">Gestió de personal</span><span class="es">Gestión de personal</span></h3><span class="sm"><span class="ca">Quadrant setmanal amb control de cobertura, fitxatge i cost de personal.</span><span class="es">Cuadrante semanal con control de cobertura, fichaje y coste de personal.</span></span></div>
+    <div class="sc2" style="border-color:#ff7a1a"><div class="ic">📦</div><h3><span class="ca">Magatzem</span><span class="es">Almacén</span></h3><span class="sm"><span class="ca">Zones, lots amb caducitat (FEFO), mínims, proveïdors i descompte automàtic des del TPV.</span><span class="es">Zonas, lotes con caducidad (FEFO), mínimos, proveedores y descuento automático desde el TPV.</span></span></div>
+  </div>
+  <h3 style="margin-top:34px"><span class="ca">Objectius</span><span class="es">Objetivos</span></h3>
+  <ul class="sm"><li><span class="ca">Reduir errors i temps perduts en reserves i comandes.</span><span class="es">Reducir errores y tiempos perdidos en reservas y comandas.</span></li><li><span class="ca">Tenir dades reals per decidir (vendes, ocupació, costos).</span><span class="es">Tener datos reales para decidir (ventas, ocupación, costes).</span></li><li><span class="ca">Complir la normativa: al·lèrgens, protecció de dades i registre de jornada.</span><span class="es">Cumplir la normativa: alérgenos, protección de datos y registro de jornada.</span></li></ul>
+</section>
+
+<!-- 6 ESTUDI EINES -->
+<section class="slide" data-t-ca="Estudi d'eines" data-t-es="Estudio de herramientas">
+  <div class="kick"><span class="ca">Estudi d'eines</span><span class="es">Estudio de herramientas</span></div>
+  <h2><span class="ca">Què hi ha al mercat</span><span class="es">Qué hay en el mercado</span></h2>
+  <table style="margin-top:10px"><thead><tr><th><span class="ca">Eina</span><span class="es">Herramienta</span></th><th><span class="ca">Per a què</span><span class="es">Para qué</span></th><th><span class="ca">Cost (segons les fonts consultades)</span><span class="es">Coste (según las fuentes consultadas)</span></th></tr></thead><tbody>
+    <tr><td><b>Last.app</b><br><span class="xs muted">last.app</span></td><td><span class="ca">TPV al núvol per a restauració amb KDS i QR.</span><span class="es">TPV en la nube para restauración con KDS y QR.</span></td><td><span class="ca">Sense preu oficial als resultats; fonts de tercers indiquen uns 29–35 €/mes + IVA per local. Maquinari, instal·lació i extres a part.</span><span class="es">Sin precio oficial en los resultados; fuentes de terceros indican unos 29–35 €/mes + IVA por local. Hardware, instalación y extras aparte.</span></td></tr>
+    <tr><td><b>Cegid Revo XEF</b><br><span class="xs muted">cegid.com</span></td><td><span class="ca">TPV d'hostaleria amb versions One, Basic, Plus i Pro.</span><span class="es">TPV de hostelería con versiones One, Basic, Plus y Pro.</span></td><td><span class="ca">Sense tarifa pública: pressupost a través de Cegid o d'un distribuïdor.</span><span class="es">Sin tarifa pública: presupuesto a través de Cegid o de un distribuidor.</span></td></tr>
+    <tr><td><b>Square per a restaurants</b><br><span class="xs muted">squareup.com/es</span></td><td><span class="ca">TPV amb comandes, comptes i pagaments integrats.</span><span class="es">TPV con comandas, cuentas y pagos integrados.</span></td><td><span class="ca">Té pàgina de preus pública: consultar-la per a la tarifa actual.</span><span class="es">Tiene página de precios pública: consultarla para la tarifa actual.</span></td></tr>
+    <tr><td><b>CoverManager</b><br><span class="xs muted">covermanager.com</span></td><td><span class="ca">Reserves per a la web pròpia i gestió de taules.</span><span class="es">Reservas para la web propia y gestión de mesas.</span></td><td><span class="ca">Tarifa 2025 (PDF): CoverOnTheGo 39 €/mes + 0,15 €/SMS; comissions d'1–5 % per comensal en el seu canal. A confirmar.</span><span class="es">Tarifa 2025 (PDF): CoverOnTheGo 39 €/mes + 0,15 €/SMS; comisiones del 1–5 % por comensal en su canal. A confirmar.</span></td></tr>
+    <tr><td><b>resOS</b><br><span class="xs muted">resos.com</span></td><td><span class="ca">Reserves en línia i plànol de taules.</span><span class="es">Reservas en línea y plano de mesas.</span></td><td><span class="ca">Pla Free (fins a 25 reserves/mes) i plans de pagament de quota fixa, sense comissió per reserva. Preus en €: confirmar a resos.com.</span><span class="es">Plan Free (hasta 25 reservas/mes) y planes de pago de cuota fija, sin comisión por reserva. Precios en €: confirmar en resos.com.</span></td></tr>
+    <tr><td><b>TheFork Manager</b><br><span class="xs muted">thefork.com</span></td><td><span class="ca">Reserves amb visibilitat al portal TheFork.</span><span class="es">Reservas con visibilidad en el portal TheFork.</span></td><td><span class="ca">No s'ha pogut verificar un preu fiable: demanar pressupost.</span><span class="es">No se ha podido verificar un precio fiable: pedir presupuesto.</span></td></tr>
+  </tbody></table>
+  <p class="xs muted" style="margin-top:8px"><span class="ca">⚠️ No s'inventen preus: les xifres venen de fonts de tercers o de PDF de tarifes i s'han de confirmar amb cada empresa abans de contractar.</span><span class="es">⚠️ No se inventan precios: las cifras vienen de fuentes de terceros o de PDF de tarifas y deben confirmarse con cada empresa antes de contratar.</span></p>
+</section>
+
+<!-- 7 DECISIÓ -->
+<section class="slide" data-t-ca="Decisió" data-t-es="Decisión">
+  <div class="kick"><span class="ca">Decisió</span><span class="es">Decisión</span></div>
+  <h2><span class="ca">Què triem i per què</span><span class="es">Qué elegimos y por qué</span></h2>
+  <div class="sg c2" style="margin-top:20px">
+    <div>
+      <h3><span class="ca">Criteris (pes)</span><span class="es">Criterios (peso)</span></h3>
+      <table><thead><tr><th><span class="ca">Criteri</span><span class="es">Criterio</span></th><th>%</th><th>Last.app</th><th>Revo XEF</th><th>Square</th></tr></thead><tbody id="decTbl"></tbody></table>
+      <p class="xs muted" style="margin-top:8px"><span class="ca">Puntuacions de l'1 al 5 fetes pel grup a partir de la informació pública: són una valoració subjectiva, no dades oficials.</span><span class="es">Puntuaciones del 1 al 5 hechas por el grupo a partir de la información pública: son una valoración subjetiva, no datos oficiales.</span></p>
+    </div>
+    <div>
+      <div class="sc2" style="border-color:#3ddc84"><h3 style="color:#3ddc84">✔ <span class="ca">Proposta</span><span class="es">Propuesta</span></h3>
+        <ul class="sm"><li><b>TPV:</b> <span class="ca">sistema al núvol amb pantalla de cuina i bon suport a tauleta (opció amb millor puntuació: Last.app).</span><span class="es">sistema en la nube con pantalla de cocina y buen soporte en tableta (opción mejor puntuada: Last.app).</span></li>
+        <li><b><span class="ca">Reserves:</span><span class="es">Reservas:</span></b> <span class="ca">resOS a la web pròpia: pla gratuït per començar, quota fixa sense comissions i dades dels clients pròpies.</span><span class="es">resOS en la web propia: plan gratuito para empezar, cuota fija sin comisiones y datos de los clientes propios.</span></li>
+        <li><b><span class="ca">Mentrestant:</span><span class="es">Mientras tanto:</span></b> <span class="ca">aquesta demo funcional serveix com a prototip per formar l'equip.</span><span class="es">esta demo funcional sirve como prototipo para formar al equipo.</span></li></ul></div>
+      <p class="sm muted" style="margin-top:14px"><span class="ca">La decisió final dependrà sempre del pressupost real i d'una demo amb cada proveïdor.</span><span class="es">La decisión final dependerá siempre del presupuesto real y de una demo con cada proveedor.</span></p>
+    </div>
+  </div>
+</section>
+
+<!-- COMPARATIVA TPV -->
+<section class="slide" data-t-ca="Comparativa de TPV" data-t-es="Comparativa de TPV">
+  <div class="kick"><span class="ca">Estudi d'eines · TPV</span><span class="es">Estudio de herramientas · TPV</span></div>
+  <h2 style="font-size:38px">Last.app <span style="color:#cdb4a4">vs</span> Cegid Revo XEF</h2>
+  <table style="font-size:15px"><thead><tr><th></th><th>Last.app</th><th>Revo XEF</th></tr></thead><tbody>
+    <tr><td><b><span class="ca">Preu aproximat</span><span class="es">Precio aproximado</span></b></td><td><span class="ca">~29–35 €/mes + IVA per local (fonts de tercers)</span><span class="es">~29–35 €/mes + IVA por local (fuentes de terceros)</span></td><td><span class="ca">Sense tarifa pública: pressupost (4 versions)</span><span class="es">Sin tarifa pública: presupuesto (4 versiones)</span></td></tr>
+    <tr><td><b><span class="ca">Gestió de comandes</span><span class="es">Gestión de comandas</span></b></td><td><span class="ca">TPV al núvol, comandes per taula en tauleta</span><span class="es">TPV en la nube, comandas por mesa en tableta</span></td><td><span class="ca">Aplicació iPad/mòbil per comanda a taula</span><span class="es">Aplicación iPad/móvil para comanda en mesa</span></td></tr>
+    <tr><td><b><span class="ca">Connexió amb cuina</span><span class="es">Conexión con cocina</span></b></td><td><span class="ca">KDS (pantalla de cuina)</span><span class="es">KDS (pantalla de cocina)</span></td><td><span class="ca">Impressores de cuina; pantalla segons versió*</span><span class="es">Impresoras de cocina; pantalla según versión*</span></td></tr>
+    <tr><td><b><span class="ca">Control de vendes</span><span class="es">Control de ventas</span></b></td><td><span class="ca">Informes i tancament de caixa</span><span class="es">Informes y cierre de caja</span></td><td><span class="ca">Informes i estadístiques</span><span class="es">Informes y estadísticas</span></td></tr>
+    <tr><td><b><span class="ca">Gestió d'estoc</span><span class="es">Gestión de stock</span></b></td><td><span class="ca">Segons el pla*</span><span class="es">Según el plan*</span></td><td><span class="ca">Segons la versió*</span><span class="es">Según la versión*</span></td></tr>
+    <tr><td><b><span class="ca">Altres</span><span class="es">Otras</span></b></td><td><span class="ca">QR de carta, venda en línia, delivery</span><span class="es">QR de carta, venta en línea, delivery</span></td><td><span class="ca">Integracions amb el grup Cegid</span><span class="es">Integraciones con el grupo Cegid</span></td></tr>
+  </tbody></table>
+  <p class="xs muted" style="margin-top:8px">* <span class="ca">A verificar amb una demo oficial.</span><span class="es">A verificar con una demo oficial.</span> <b><span class="ca">Triem Last.app:</span><span class="es">Elegimos Last.app:</span></b> <span class="ca">local petit, núvol, KDS i tarifa orientativa més transparent.</span><span class="es">local pequeño, nube, KDS y tarifa orientativa más transparente.</span></p>
+</section>
+
+<!-- COMPARATIVA RESERVES -->
+<section class="slide" data-t-ca="Comparativa de reserves" data-t-es="Comparativa de reservas">
+  <div class="kick"><span class="ca">Estudi d'eines · Reserves</span><span class="es">Estudio de herramientas · Reservas</span></div>
+  <h2 style="font-size:38px">resOS <span style="color:#cdb4a4">vs</span> CoverManager</h2>
+  <table style="font-size:15px"><thead><tr><th></th><th>resOS</th><th>CoverManager</th></tr></thead><tbody>
+    <tr><td><b><span class="ca">Preu o comissions</span><span class="es">Precio o comisiones</span></b></td><td><span class="ca">Free (≤25 reserves/mes), Basic (350), Plus (750), Unlimited; quota fixa, sense comissions</span><span class="es">Free (≤25 reservas/mes), Basic (350), Plus (750), Unlimited; cuota fija, sin comisiones</span></td><td><span class="ca">CoverOnTheGo 39 €/mes + 0,15 €/SMS; comissions 1–5 % per comensal (tarifa 2025, a confirmar)</span><span class="es">CoverOnTheGo 39 €/mes + 0,15 €/SMS; comisiones 1–5 % por comensal (tarifa 2025, a confirmar)</span></td></tr>
+    <tr><td><b><span class="ca">Reserves des de la web</span><span class="es">Reservas desde la web</span></b></td><td><span class="ca">Sí, pàgina pròpia i incrustable</span><span class="es">Sí, página propia e incrustable</span></td><td><span class="ca">Sí, motor per a la web pròpia</span><span class="es">Sí, motor para la web propia</span></td></tr>
+    <tr><td><b><span class="ca">Confirmacions automàtiques</span><span class="es">Confirmaciones automáticas</span></b></td><td><span class="ca">Correus automàtics</span><span class="es">Correos automáticos</span></td><td><span class="ca">SMS (tarifa per missatge)</span><span class="es">SMS (tarifa por mensaje)</span></td></tr>
+    <tr><td><b><span class="ca">Cancel·lacions</span><span class="es">Cancelaciones</span></b></td><td><span class="ca">Des del panell*</span><span class="es">Desde el panel*</span></td><td><span class="ca">Des del panell*</span><span class="es">Desde el panel*</span></td></tr>
+    <tr><td><b><span class="ca">Control d'ocupació</span><span class="es">Control de ocupación</span></b></td><td><span class="ca">Plànol de taules i informes</span><span class="es">Plano de mesas e informes</span></td><td><span class="ca">Plànol i control d'ocupació</span><span class="es">Plano y control de ocupación</span></td></tr>
+    <tr><td><b><span class="ca">Altres</span><span class="es">Otras</span></b></td><td><span class="ca">CRM de clients, complements</span><span class="es">CRM de clientes, complementos</span></td><td><span class="ca">Base de clients, canal propi</span><span class="es">Base de clientes, canal propio</span></td></tr>
+  </tbody></table>
+  <p class="xs muted" style="margin-top:8px">* <span class="ca">A verificar amb una demo.</span><span class="es">A verificar con una demo.</span> <b><span class="ca">Triem resOS:</span><span class="es">Elegimos resOS:</span></b> <span class="ca">pla gratuït per començar i cap comissió per comensal.</span><span class="es">plan gratuito para empezar y ninguna comisión por comensal.</span></p>
+</section>
+
+<!-- 8 ARQUITECTURA -->
+<section class="slide" data-t-ca="Arquitectura del sistema" data-t-es="Arquitectura del sistema">
+  <div class="kick"><span class="ca">El sistema</span><span class="es">El sistema</span></div>
+  <h2><span class="ca">Com es connecta tot</span><span class="es">Cómo se conecta todo</span></h2>
+  <svg viewBox="0 0 1136 430" style="width:100%;margin-top:8px" role="img" aria-label="Diagrama del sistema">
+    <defs><marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#ff7a1a"/></marker></defs>
+    <g font-family="Inter,sans-serif" font-size="19" fill="#f6ece3" text-anchor="middle">
+      <g fill="#241210" stroke="#4a2419" stroke-width="2"><rect x="20" y="250" width="180" height="80" rx="14"/></g>
+      <text x="110" y="284" font-weight="700">📦 <tspan class="ca">Magatzem</tspan><tspan class="es">Almacén</tspan></text><text x="110" y="314" font-size="16" fill="#cdb4a4"><tspan class="ca">estoc · FEFO · lots</tspan><tspan class="es">stock · FEFO · lotes</tspan></text>
+      <path d="M110 330 V388 H514" stroke="#f5b041" stroke-width="2" stroke-dasharray="6 6" fill="none"/>
+      <path d="M200 290 H256" stroke="#ff7a1a" stroke-width="2.5" fill="none" marker-end="url(#ar)" opacity="0"/>
+      <g stroke="#ff7a1a" stroke-width="2.5" fill="none" marker-end="url(#ar)">
+        <path d="M200 80 H258"/><path d="M458 80 H516"/><path d="M716 80 H774"/><path d="M974 80 H1012" opacity="0"/>
+        <path d="M358 150 V220"/><path d="M616 150 V220" opacity="0"/><path d="M616 150 C616 190 616 190 616 220"/><path d="M874 150 V220"/>
+        <path d="M358 290 H516"/><path d="M716 290 H774"/>
+        <path d="M358 330 V370 H874 V330" stroke-dasharray="6 6" marker-end="none"/>
+      </g>
+      <g fill="#241210" stroke="#4a2419" stroke-width="2">
+        <rect x="20" y="40" width="180" height="80" rx="14"/><rect x="260" y="40" width="200" height="80" rx="14"/><rect x="518" y="40" width="200" height="80" rx="14"/><rect x="776" y="40" width="200" height="80" rx="14"/>
+        <rect x="260" y="250" width="200" height="80" rx="14"/><rect x="518" y="250" width="200" height="80" rx="14"/><rect x="776" y="250" width="200" height="80" rx="14"/>
+        <rect x="518" y="360" width="220" height="56" rx="14" stroke="#f5b041"/>
+      </g>
+      <text x="110" y="74">🌐 📞 💬</text><text x="110" y="104" font-size="16" fill="#cdb4a4"><tspan class="ca">Client reserva</tspan><tspan class="es">Cliente reserva</tspan></text>
+      <text x="360" y="74" font-weight="700">📅 <tspan class="ca">Reserves</tspan><tspan class="es">Reservas</tspan></text><text x="360" y="104" font-size="16" fill="#cdb4a4"><tspan class="ca">taula assignada</tspan><tspan class="es">mesa asignada</tspan></text>
+      <text x="618" y="74" font-weight="700">🧾 TPV</text><text x="618" y="104" font-size="16" fill="#cdb4a4"><tspan class="ca">sala · comandes</tspan><tspan class="es">sala · comandas</tspan></text>
+      <text x="876" y="74" font-weight="700">🔥 <tspan class="ca">Cuina (KDS)</tspan><tspan class="es">Cocina (KDS)</tspan></text><text x="876" y="104" font-size="16" fill="#cdb4a4"><tspan class="ca">tiquets + al·lèrgens</tspan><tspan class="es">tiques + alérgenos</tspan></text>
+      <text x="360" y="284" font-weight="700">👥 <tspan class="ca">Personal</tspan><tspan class="es">Personal</tspan></text><text x="360" y="314" font-size="16" fill="#cdb4a4"><tspan class="ca">quadrant · fitxatge</tspan><tspan class="es">cuadrante · fichaje</tspan></text>
+      <text x="618" y="284" font-weight="700">💶 <tspan class="ca">Cobrament</tspan><tspan class="es">Cobro</tspan></text><text x="618" y="314" font-size="16" fill="#cdb4a4"><tspan class="ca">tiquet · IVA 10 %</tspan><tspan class="es">tique · IVA 10 %</tspan></text>
+      <text x="876" y="284" font-weight="700">📊 <tspan class="ca">Informes</tspan><tspan class="es">Informes</tspan></text><text x="876" y="314" font-size="16" fill="#cdb4a4"><tspan class="ca">caixa Z · KPI</tspan><tspan class="es">caja Z · KPI</tspan></text>
+      <text x="628" y="394" fill="#f5b041" font-weight="700"><tspan class="ca">Base de dades única</tspan><tspan class="es">Base de datos única</tspan></text>
+    </g>
+  </svg>
+  <p class="sm muted"><span class="ca">Una sola font de dades: una reserva acceptada ocupa una taula, quan arriba el client «Seure» obre la comanda al TPV, la cuina la veu i el cobrament alimenta els informes.</span><span class="es">Una sola fuente de datos: una reserva aceptada ocupa una mesa, cuando llega el cliente «Sentar» abre la comanda en el TPV, la cocina la ve y el cobro alimenta los informes.</span></p>
+</section>
+
+<!-- 9 DEMO TPV -->
+<section class="slide" data-t-ca="Demo: TPV" data-t-es="Demo: TPV" data-frame="tpv.html">
+  <div class="kick">Demo · TPV</div><h2 style="font-size:36px"><span class="ca">TPV: de la comanda al tancament de caixa</span><span class="es">TPV: de la comanda al cierre de caja</span></h2>
+  <div class="demo"><div><ul>
+    <li><span class="ca">Plànol de sala amb estat de cada taula</span><span class="es">Plano de sala con el estado de cada mesa</span></li>
+    <li><span class="ca">Comanda amb la carta real de MAGMA</span><span class="es">Comanda con la carta real de MAGMA</span></li>
+    <li><span class="ca">Alerta d'al·lèrgens en afegir un plat</span><span class="es">Alerta de alérgenos al añadir un plato</span></li>
+    <li><span class="ca">Pantalla de cuina en temps real</span><span class="es">Pantalla de cocina en tiempo real</span></li>
+    <li><span class="ca">Cobrament: descompte, propina, dividir compte, tiquet</span><span class="es">Cobro: descuento, propina, dividir cuenta, tique</span></li>
+    <li><span class="ca">Tancament Z i informes</span><span class="es">Cierre Z e informes</span></li></ul>
+    <a class="openb" href="tpv.html" target="_blank" rel="noopener"><span class="ca">Obre a pantalla completa ↗</span><span class="es">Abrir a pantalla completa ↗</span></a></div>
+    <iframe class="frame" title="Demo TPV" loading="lazy" data-src="tpv.html"></iframe></div>
+</section>
+
+<!-- COMANDES D'EXEMPLE -->
+<section class="slide" data-t-ca="Comandes d'exemple" data-t-es="Comandas de ejemplo">
+  <div class="kick"><span class="ca">Demo · TPV</span><span class="es">Demo · TPV</span></div>
+  <h2 style="font-size:36px"><span class="ca">Tres comandes amb plats de la carta</span><span class="es">Tres comandas con platos de la carta</span></h2>
+  <div class="sg c3" id="dkOrders" style="margin-top:14px;align-items:start"></div>
+</section>
+
+<!-- 10 DEMO RESERVES -->
+<section class="slide" data-t-ca="Demo: Reserves" data-t-es="Demo: Reservas" data-frame="gestio-reserves.html">
+  <div class="kick">Demo · <span class="ca">Reserves</span><span class="es">Reservas</span></div><h2 style="font-size:36px"><span class="ca">Gestió de reserves amb plànol d'ocupació</span><span class="es">Gestión de reservas con plano de ocupación</span></h2>
+  <div class="demo"><div><ul>
+    <li><span class="ca">Assignació automàtica de la taula més ajustada</span><span class="es">Asignación automática de la mesa más ajustada</span></li>
+    <li><span class="ca">Detecció de conflictes i drag &amp; drop</span><span class="es">Detección de conflictos y drag &amp; drop</span></li>
+    <li><span class="ca">Bústia de sol·licituds de la web</span><span class="es">Buzón de solicitudes de la web</span></li>
+    <li><span class="ca">Confirmació per WhatsApp amb un clic</span><span class="es">Confirmación por WhatsApp con un clic</span></li>
+    <li><span class="ca">Simulació guiada: 5 reserves, canvi d'hora, cancel·lació i sense disponibilitat</span><span class="es">Simulación guiada: 5 reservas, cambio de hora, cancelación y sin disponibilidad</span></li>
+    <li><span class="ca">«Seure» obre la comanda al TPV</span><span class="es">«Sentar» abre la comanda en el TPV</span></li></ul>
+    <a class="openb" href="gestio-reserves.html" target="_blank" rel="noopener"><span class="ca">Obre a pantalla completa ↗</span><span class="es">Abrir a pantalla completa ↗</span></a></div>
+    <iframe class="frame" title="Demo reserves" loading="lazy" data-src="gestio-reserves.html"></iframe></div>
+</section>
+
+<!-- 11 DEMO PERSONAL -->
+<section class="slide" data-t-ca="Demo: Personal" data-t-es="Demo: Personal" data-frame="personal.html">
+  <div class="kick">Demo · Personal</div><h2 style="font-size:36px"><span class="ca">Quadrant, fitxatge i cost de personal</span><span class="es">Cuadrante, fichaje y coste de personal</span></h2>
+  <div class="demo"><div><ul>
+    <li><span class="ca">Quadrant setmanal D / S / P / L</span><span class="es">Cuadrante semanal D / S / P / L</span></li>
+    <li><span class="ca">Control de cobertura (2 cuina, 3 sala)</span><span class="es">Control de cobertura (2 cocina, 3 sala)</span></li>
+    <li><span class="ca">Avisos d'hores i dies de descans</span><span class="es">Avisos de horas y días de descanso</span></li>
+    <li><span class="ca">Planificació automàtica</span><span class="es">Planificación automática</span></li>
+    <li><span class="ca">Fitxatge d'entrada i sortida</span><span class="es">Fichaje de entrada y salida</span></li>
+    <li><span class="ca">Cost de personal sobre vendes</span><span class="es">Coste de personal sobre ventas</span></li></ul>
+    <a class="openb" href="personal.html" target="_blank" rel="noopener"><span class="ca">Obre a pantalla completa ↗</span><span class="es">Abrir a pantalla completa ↗</span></a></div>
+    <iframe class="frame" title="Demo personal" loading="lazy" data-src="personal.html"></iframe></div>
+</section>
+
+<!-- MAGATZEM: ERP / FEFO -->
+<section class="slide" data-t-ca="Magatzem: ERP i FEFO" data-t-es="Almacén: ERP y FEFO">
+  <div class="kick"><span class="ca">Magatzem digital</span><span class="es">Almacén digital</span></div>
+  <h2><span class="ca">Del recompte a mà a l'estoc en temps real</span><span class="es">Del recuento a mano al stock en tiempo real</span></h2>
+  <div class="sg c3" style="margin-top:22px">
+    <div class="sc2"><div class="ic">🧩</div><h3>ERP / Odoo</h3><span class="sm"><span class="ca">Un ERP integra compres, vendes, inventari i comptabilitat en una sola base de dades. Odoo és modular i té app d'Inventari amb ubicacions, lots, caducitats i regles de reposició.</span><span class="es">Un ERP integra compras, ventas, inventario y contabilidad en una sola base de datos. Odoo es modular y tiene app de Inventario con ubicaciones, lotes, caducidades y reglas de reposición.</span></span></div>
+    <div class="sc2"><div class="ic">⏳</div><h3>FIFO <span style="color:#cdb4a4">vs</span> FEFO</h3><span class="sm"><span class="ca"><b>FIFO:</b> surt primer el que va entrar primer. <b>FEFO:</b> surt primer el que caduca primer. Amb producte fresc, FEFO és més segur i redueix el malbaratament. El nostre magatzem aplica FEFO.</span><span class="es"><b>FIFO:</b> sale primero lo que entró primero. <b>FEFO:</b> sale primero lo que caduca primero. Con producto fresco, FEFO es más seguro y reduce el desperdicio. Nuestro almacén aplica FEFO.</span></span></div>
+    <div class="sc2"><div class="ic">📉</div><h3><span class="ca">Estoc mínim</span><span class="es">Stock mínimo</span></h3><span class="sm"><span class="ca">Quantitat per sota de la qual cal tornar a comprar. Evita ruptures d'estoc (plats que no es poden servir) i compres urgents, que són més cares.</span><span class="es">Cantidad por debajo de la cual hay que volver a comprar. Evita roturas de stock (platos que no se pueden servir) y compras urgentes, que son más caras.</span></span></div>
+  </div>
+  <p class="sm muted" style="margin-top:26px"><span class="ca">Alternatives estudiades a Odoo: Zoho Inventory i Sortly. L'enunciat demana crear el compte gratuït d'Odoo; aquí hem construït un prototip equivalent que, a més, es connecta al TPV.</span><span class="es">Alternativas estudiadas a Odoo: Zoho Inventory y Sortly. El enunciado pide crear la cuenta gratuita de Odoo; aquí hemos construido un prototipo equivalente que, además, se conecta al TPV.</span></p>
+</section>
+
+<!-- DEMO MAGATZEM -->
+<section class="slide" data-t-ca="Demo: Magatzem" data-t-es="Demo: Almacén" data-frame="almacen.html">
+  <div class="kick">Demo · <span class="ca">Magatzem</span><span class="es">Almacén</span></div><h2 style="font-size:36px"><span class="ca">34 productes, 6 zones i 5 proveïdors reals</span><span class="es">34 productos, 6 zonas y 5 proveedores reales</span></h2>
+  <div class="demo"><div><ul>
+    <li><span class="ca">Vitrina de maduració i 5 zones més</span><span class="es">Vitrina de maduración y 5 zonas más</span></li>
+    <li><span class="ca">Lots i caducitats (FEFO)</span><span class="es">Lotes y caducidades (FEFO)</span></li>
+    <li><span class="ca">Mínims i comanda de reposició per proveïdor</span><span class="es">Mínimos y pedido de reposición por proveedor</span></li>
+    <li><span class="ca">Descompte automàtic des del TPV</span><span class="es">Descuento automático desde el TPV</span></li>
+    <li><span class="ca">Baixes amb cost de les pèrdues</span><span class="es">Bajas con coste de las pérdidas</span></li>
+    <li><span class="ca">Compres: portal de comandes simulat amb catàleg Makro (536 articles), albarà, recepció i factura</span><span class="es">Compras: portal de pedidos simulado con catálogo Makro (536 artículos), albarán, recepción y factura</span></li>
+    <li><span class="ca">Les 5 simulacions de l'activitat</span><span class="es">Las 5 simulaciones de la actividad</span></li></ul>
+    <a class="openb" href="almacen.html" target="_blank" rel="noopener"><span class="ca">Obre a pantalla completa ↗</span><span class="es">Abrir a pantalla completa ↗</span></a></div>
+    <iframe class="frame" title="Demo magatzem" loading="lazy" data-src="almacen.html"></iframe></div>
+</section>
+
+<!-- SIMULACIONS I VALORACIÓ MAGATZEM -->
+<section class="slide" data-t-ca="Simulacions i valoració" data-t-es="Simulaciones y valoración">
+  <div class="kick"><span class="ca">Magatzem digital</span><span class="es">Almacén digital</span></div>
+  <h2 style="font-size:38px"><span class="ca">Cinc simulacions i valoració final</span><span class="es">Cinco simulaciones y valoración final</span></h2>
+  <div class="sg c5" style="margin-top:10px">
+    <div class="sc2"><b class="big" style="font-size:28px">1</b><div class="sm"><span class="ca">Recepció de 6 productes</span><span class="es">Recepción de 6 productos</span></div></div>
+    <div class="sc2"><b class="big" style="font-size:28px">2</b><div class="sm"><span class="ca">Servei: sortida de 30+ productes</span><span class="es">Servicio: salida de 30+ productos</span></div></div>
+    <div class="sc2"><b class="big" style="font-size:28px">3</b><div class="sm"><span class="ca">4 productes sota el mínim</span><span class="es">4 productos bajo el mínimo</span></div></div>
+    <div class="sc2"><b class="big" style="font-size:28px">4</b><div class="sm"><span class="ca">3 baixes: caducitat, deteriorament, trencament</span><span class="es">3 bajas: caducidad, deterioro, rotura</span></div></div>
+    <div class="sc2"><b class="big" style="font-size:28px">5</b><div class="sm"><span class="ca">Inventari final i valor</span><span class="es">Inventario final y valor</span></div></div>
+  </div>
+  <div class="live" id="dkInv" style="margin-top:16px"></div>
+  <div class="sg c2" style="margin-top:16px">
+    <div class="sc2"><h3><span class="ca">Què ens ha resultat més útil</span><span class="es">Qué nos ha resultado más útil</span></h3><span class="sm"><span class="ca">FEFO, alertes de mínims amb comanda agrupada per proveïdor, cost de les baixes i descompte d'ingredients a cada venda.</span><span class="es">FEFO, alertas de mínimos con pedido agrupado por proveedor, coste de las bajas y descuento de ingredientes en cada venta.</span></span></div>
+    <div class="sc2"><h3><span class="ca">Per què és viable</span><span class="es">Por qué es viable</span></h3><span class="sm"><span class="ca">Cost baix i retorn ràpid: amb carns exclusives, una sola peça malbaratada ja costa molts euros.</span><span class="es">Coste bajo y retorno rápido: con carnes exclusivas, una sola pieza desperdiciada ya cuesta muchos euros.</span></span></div>
+  </div>
+</section>
+
+<!-- 12 FLUX -->
+<section class="slide" data-t-ca="Un servei complet" data-t-es="Un servicio completo">
+  <div class="kick"><span class="ca">Tot connectat</span><span class="es">Todo conectado</span></div>
+  <h2><span class="ca">Un servei de principi a fi</span><span class="es">Un servicio de principio a fin</span></h2>
+  <div class="flow">
+    <div class="step"><span class="n">1</span><div class="ic">🌐</div><b><span class="ca">Reserva</span><span class="es">Reserva</span></b><br><span class="xs muted"><span class="ca">El client reserva a la web</span><span class="es">El cliente reserva en la web</span></span></div>
+    <div class="step"><span class="n">2</span><div class="ic">📅</div><b><span class="ca">Assignació</span><span class="es">Asignación</span></b><br><span class="xs muted"><span class="ca">S'accepta i se li dóna taula</span><span class="es">Se acepta y se le da mesa</span></span></div>
+    <div class="step"><span class="n">3</span><div class="ic">🍽️</div><b><span class="ca">Arribada</span><span class="es">Llegada</span></b><br><span class="xs muted"><span class="ca">«Seure» obre la comanda amb les notes</span><span class="es">«Sentar» abre la comanda con las notas</span></span></div>
+    <div class="step"><span class="n">4</span><div class="ic">🔥</div><b><span class="ca">Cuina</span><span class="es">Cocina</span></b><br><span class="xs muted"><span class="ca">Tiquet al KDS amb al·lèrgens</span><span class="es">Tique en el KDS con alérgenos</span></span></div>
+    <div class="step"><span class="n">5</span><div class="ic">💶</div><b><span class="ca">Cobrament</span><span class="es">Cobro</span></b><br><span class="xs muted"><span class="ca">Compte, IVA i tiquet</span><span class="es">Cuenta, IVA y tique</span></span></div>
+    <div class="step"><span class="n">6</span><div class="ic">📊</div><b><span class="ca">Tancament</span><span class="es">Cierre</span></b><br><span class="xs muted"><span class="ca">Caixa Z i indicadors</span><span class="es">Caja Z e indicadores</span></span></div>
+  </div>
+  <div class="sg c2" style="margin-top:44px">
+    <div class="sc2"><h3><span class="ca">Valor per al client</span><span class="es">Valor para el cliente</span></h3><span class="sm"><span class="ca">Reserva immediata, confirmació ràpida, menys espera i les al·lèrgies respectades.</span><span class="es">Reserva inmediata, confirmación rápida, menos espera y alergias respetadas.</span></span></div>
+    <div class="sc2"><h3><span class="ca">Valor per a MAGMA</span><span class="es">Valor para MAGMA</span></h3><span class="sm"><span class="ca">Menys errors, més control, dades per decidir i un equip millor organitzat.</span><span class="es">Menos errores, más control, datos para decidir y un equipo mejor organizado.</span></span></div>
+  </div>
+  <p style="margin-top:22px"><a class="openb" href="gestio-reserves.html" target="_blank" rel="noopener">▶ <span class="ca">Prova-ho: reserva a la web i accepta-la al gestor</span><span class="es">Pruébalo: reserva en la web y acéptala en el gestor</span></a></p>
+</section>
+
+<!-- 13 ALERGENS -->
+<section class="slide" data-t-ca="Seguretat alimentària" data-t-es="Seguridad alimentaria">
+  <div class="kick"><span class="ca">Tot connectat</span><span class="es">Todo conectado</span></div>
+  <h2><span class="ca">Al·lèrgens: de la reserva a la cuina</span><span class="es">Alérgenos: de la reserva a la cocina</span></h2>
+  <p class="sub"><span class="ca">Una de les millores amb més impacte: la informació no es perd pel camí.</span><span class="es">Una de las mejoras con más impacto: la información no se pierde por el camino.</span></p>
+  <div class="sg c3" style="margin-top:28px">
+    <div class="sc2"><div class="ic">📝</div><h3>1 · <span class="ca">S'anota</span><span class="es">Se anota</span></h3><span class="sm"><span class="ca">El client avisa de l'al·lèrgia a la reserva (o a taula) i queda a la comanda.</span><span class="es">El cliente avisa de la alergia en la reserva (o en mesa) y queda en la comanda.</span></span></div>
+    <div class="sc2"><div class="ic">🚫</div><h3>2 · <span class="ca">El TPV avisa</span><span class="es">El TPV avisa</span></h3><span class="sm"><span class="ca">Els plats amb aquest al·lergen es marquen en vermell i demana confirmació.</span><span class="es">Los platos con ese alérgeno se marcan en rojo y pide confirmación.</span></span></div>
+    <div class="sc2"><div class="ic">🔥</div><h3>3 · <span class="ca">La cuina ho veu</span><span class="es">La cocina lo ve</span></h3><span class="sm"><span class="ca">El tiquet de cuina mostra l'avís d'al·lèrgia en destacat.</span><span class="es">El tique de cocina muestra el aviso de alergia destacado.</span></span></div>
+  </div>
+  <p class="sm muted" style="margin-top:28px"><span class="ca">Els 14 al·lèrgens de declaració obligatòria (Reglament UE 1169/2011) estan definits a la carta. La responsabilitat final continua sent humana: l'eina ajuda, no substitueix el criteri professional (Tema 1).</span><span class="es">Los 14 alérgenos de declaración obligatoria (Reglamento UE 1169/2011) están definidos en la carta. La responsabilidad final sigue siendo humana: la herramienta ayuda, no sustituye el criterio profesional (Tema 1).</span></p>
+</section>
+
+<!-- 14 IMPLANTACIO -->
+<section class="slide" data-t-ca="Implantació" data-t-es="Implantación">
+  <div class="kick"><span class="ca">Implantació</span><span class="es">Implantación</span></div>
+  <h2><span class="ca">Pla d'implantació</span><span class="es">Plan de implantación</span></h2>
+  <div class="sg c5" style="margin-top:14px">
+    <div class="sc2"><b class="big" style="font-size:30px">S1</b><h3 style="font-size:19px"><span class="ca">Configurar</span><span class="es">Configurar</span></h3><span class="xs"><span class="ca">Carta, preus, al·lèrgens, plànol de taules i usuaris.</span><span class="es">Carta, precios, alérgenos, plano de mesas y usuarios.</span></span></div>
+    <div class="sc2"><b class="big" style="font-size:30px">S2</b><h3 style="font-size:19px"><span class="ca">Formar</span><span class="es">Formar</span></h3><span class="xs"><span class="ca">2 h cap de sala i cambrers; 1 h cuina.</span><span class="es">2 h jefe de sala y camareros; 1 h cocina.</span></span></div>
+    <div class="sc2"><b class="big" style="font-size:30px">S3</b><h3 style="font-size:19px"><span class="ca">Pilot</span><span class="es">Piloto</span></h3><span class="xs"><span class="ca">Servei en paral·lel amb el paper com a suport.</span><span class="es">Servicio en paralelo con el papel como apoyo.</span></span></div>
+    <div class="sc2"><b class="big" style="font-size:30px">S4</b><h3 style="font-size:19px"><span class="ca">Engegar</span><span class="es">Arrancar</span></h3><span class="xs"><span class="ca">Només sistema digital; reserves obertes a la web.</span><span class="es">Solo sistema digital; reservas abiertas en la web.</span></span></div>
+    <div class="sc2"><b class="big" style="font-size:30px">S6</b><h3 style="font-size:19px"><span class="ca">Revisar</span><span class="es">Revisar</span></h3><span class="xs"><span class="ca">Mesurar indicadors i ajustar.</span><span class="es">Medir indicadores y ajustar.</span></span></div>
+  </div>
+  <div class="sg c2" style="margin-top:18px">
+    <div class="sc2"><h3><span class="ca">Recursos necessaris</span><span class="es">Recursos necesarios</span></h3><ul class="sm" style="margin:0"><li><span class="ca">2 tauletes de sala + 1 pantalla de cuina</span><span class="es">2 tabletas de sala + 1 pantalla de cocina</span></li><li><span class="ca">Impressora de tiquets i cadira de caixa</span><span class="es">Impresora de tiques y cajón de caja</span></li><li><span class="ca">Wi-Fi estable (amb 4G de reserva)</span><span class="es">Wi-Fi estable (con 4G de reserva)</span></li></ul></div>
+    <div class="sc2"><h3><span class="ca">Riscos i mesures</span><span class="es">Riesgos y medidas</span></h3><ul class="sm" style="margin:0"><li><span class="ca">Cau internet → mode d'emergència amb paper i 4G</span><span class="es">Cae internet → modo de emergencia con papel y 4G</span></li><li><span class="ca">Resistència al canvi → pilot i formació pràctica</span><span class="es">Resistencia al cambio → piloto y formación práctica</span></li><li><span class="ca">Dades personals → permisos per rol i RGPD</span><span class="es">Datos personales → permisos por rol y RGPD</span></li></ul></div>
+  </div>
+</section>
+
+<!-- 15 PRESSUPOST -->
+<section class="slide" data-t-ca="Pressupost" data-t-es="Presupuesto">
+  <div class="kick"><span class="ca">Pressupost estimat</span><span class="es">Presupuesto estimado</span></div>
+  <h2 style="font-size:34px;margin-bottom:0"><span class="ca">Calculadora de pressupost (editable)</span><span class="es">Calculadora de presupuesto (editable)</span></h2>
+  <table class="bud" style="margin-top:4px"><thead><tr><th><span class="ca">Concepte</span><span class="es">Concepto</span></th><th class="r"><span class="ca">Unitats</span><span class="es">Unidades</span></th><th class="r"><span class="ca">Preu unitari (€)</span><span class="es">Precio unitario (€)</span></th><th class="r"><span class="ca">Tipus</span><span class="es">Tipo</span></th><th class="r">Total</th></tr></thead><tbody id="budBody"></tbody>
+    <tfoot><tr><td colspan="4"><span class="ca">Inversió inicial (pagament únic)</span><span class="es">Inversión inicial (pago único)</span></td><td class="r" id="bInit"></td></tr><tr><td colspan="4"><span class="ca">Quota mensual</span><span class="es">Cuota mensual</span></td><td class="r" id="bMonth"></td></tr><tr><td colspan="4"><span class="ca">Cost del primer any</span><span class="es">Coste del primer año</span></td><td class="r" id="bYear"></td></tr></tfoot></table>
+  <p class="xs muted" style="margin-top:8px"><span class="ca">⚠️ Preus per defecte = estimacions de partida del grup (maquinari i formació) i xifres de fonts de tercers (programari). No són pressupostos reals: cal demanar oferta i es poden editar aquí.</span><span class="es">⚠️ Precios por defecto = estimaciones de partida del grupo (hardware y formación) y cifras de fuentes de terceros (software). No son presupuestos reales: hay que pedir oferta y se pueden editar aquí.</span></p>
+</section>
+
+<!-- 16 INDICADORS -->
+<section class="slide" data-t-ca="Indicadors" data-t-es="Indicadores">
+  <div class="kick"><span class="ca">Indicadors</span><span class="es">Indicadores</span></div>
+  <h2><span class="ca">Com sabrem que funciona</span><span class="es">Cómo sabremos que funciona</span></h2>
+  <table style="margin-top:8px"><thead><tr><th><span class="ca">Indicador</span><span class="es">Indicador</span></th><th><span class="ca">Com es mesura</span><span class="es">Cómo se mide</span></th><th><span class="ca">Situació estimada</span><span class="es">Situación estimada</span></th><th><span class="ca">Objectiu</span><span class="es">Objetivo</span></th></tr></thead><tbody>
+    <tr><td><span class="ca">Temps per gestionar una reserva</span><span class="es">Tiempo para gestionar una reserva</span></td><td><span class="ca">Mostra setmanal</span><span class="es">Muestra semanal</span></td><td>~3 min</td><td>&lt; 1 min</td></tr>
+    <tr><td><span class="ca">Reserves amb error o duplicades</span><span class="es">Reservas con error o duplicadas</span></td><td><span class="ca">Registre del gestor</span><span class="es">Registro del gestor</span></td><td>~5 / <span class="ca">mes</span><span class="es">mes</span></td><td>0</td></tr>
+    <tr><td><span class="ca">Plats equivocats en comandes</span><span class="es">Platos equivocados en comandas</span></td><td><span class="ca">Incidències al TPV</span><span class="es">Incidencias en el TPV</span></td><td>—</td><td>−50 %</td></tr>
+    <tr><td><span class="ca">Cost de personal / vendes netes</span><span class="es">Coste de personal / ventas netas</span></td><td><span class="ca">Mòdul de personal + TPV</span><span class="es">Módulo de personal + TPV</span></td><td>—</td><td>≤ 35 %</td></tr></tbody></table>
+  <p class="xs muted" style="margin-top:6px"><span class="ca">Són objectius de millora estimats, no resultats comprovats.</span><span class="es">Son objetivos de mejora estimados, no resultados comprobados.</span></p>
+  <h3 style="margin-top:14px"><span class="ca">En directe, amb les dades de la demo</span><span class="es">En directo, con los datos de la demo</span></h3>
+  <div class="live" id="live"></div>
+</section>
+
+<!-- 17 NORMATIVA -->
+<section class="slide" data-t-ca="Normativa i dades" data-t-es="Normativa y datos">
+  <div class="kick"><span class="ca">Normativa</span><span class="es">Normativa</span></div>
+  <h2><span class="ca">Dades, seguretat i normativa</span><span class="es">Datos, seguridad y normativa</span></h2>
+  <div class="sg c2" style="margin-top:18px">
+    <div class="sc2"><h3>🔐 <span class="ca">Protecció de dades (RGPD)</span><span class="es">Protección de datos (RGPD)</span></h3><ul class="sm" style="margin:0"><li><span class="ca">Consentiment explícit al formulari de reserva</span><span class="es">Consentimiento explícito en el formulario de reserva</span></li><li><span class="ca">Només les dades necessàries i conservació limitada</span><span class="es">Solo los datos necesarios y conservación limitada</span></li><li><span class="ca">Accés per rol (sala no veu costos de personal)</span><span class="es">Acceso por rol (sala no ve costes de personal)</span></li></ul></div>
+    <div class="sc2"><h3>🛡️ <span class="ca">Ciberseguretat</span><span class="es">Ciberseguridad</span></h3><ul class="sm" style="margin:0"><li><span class="ca">Contrasenyes fortes i doble verificació</span><span class="es">Contraseñas fuertes y doble verificación</span></li><li><span class="ca">Còpies de seguretat automàtiques</span><span class="es">Copias de seguridad automáticas</span></li><li><span class="ca">Dispositius actualitzats i formació de l'equip</span><span class="es">Dispositivos actualizados y formación del equipo</span></li></ul></div>
+    <div class="sc2"><h3>🧾 <span class="ca">Facturació i TPV</span><span class="es">Facturación y TPV</span></h3><ul class="sm" style="margin:0"><li><span class="ca">El programari real ha de complir la normativa antifrau (Llei 11/2021, RD 1007/2023)</span><span class="es">El software real debe cumplir la normativa antifraude (Ley 11/2021, RD 1007/2023)</span></li><li><span class="ca">La demo no té validesa fiscal</span><span class="es">La demo no tiene validez fiscal</span></li></ul></div>
+    <div class="sc2"><h3>⏱️ <span class="ca">Registre de jornada</span><span class="es">Registro de jornada</span></h3><ul class="sm" style="margin:0"><li><span class="ca">Obligatori: entrada i sortida de cada persona</span><span class="es">Obligatorio: entrada y salida de cada persona</span></li><li><span class="ca">Revisar el conveni d'hostaleria aplicable</span><span class="es">Revisar el convenio de hostelería aplicable</span></li></ul></div>
+  </div>
+  <p class="xs muted" style="margin-top:12px"><span class="ca">Referències normatives a verificar a les fonts oficials abans d'aplicar-les.</span><span class="es">Referencias normativas a verificar en las fuentes oficiales antes de aplicarlas.</span></p>
+</section>
+
+<!-- CONTEXT HISTÒRIC -->
+<section class="slide" data-t-ca="De les revolucions a la digitalització" data-t-es="De las revoluciones a la digitalización">
+  <div class="kick"><span class="ca">Context</span><span class="es">Contexto</span></div>
+  <h2 style="font-size:40px"><span class="ca">De la màquina de vapor a la cuina digital</span><span class="es">De la máquina de vapor a la cocina digital</span></h2>
+  <div class="sg c4" style="margin-top:20px">
+    <div class="sc2"><b class="big" style="font-size:30px">1760</b><h3 style="font-size:19px"><span class="ca">1a revolució</span><span class="es">1.ª revolución</span></h3><span class="xs"><span class="ca">Màquina de vapor, olla a pressió, conserves i pasteurització.</span><span class="es">Máquina de vapor, olla a presión, conservas y pasteurización.</span></span></div>
+    <div class="sc2"><b class="big" style="font-size:30px">1870</b><h3 style="font-size:19px"><span class="ca">2a revolució</span><span class="es">2.ª revolución</span></h3><span class="xs"><span class="ca">Cuina de gas i elèctrica, refrigeració, batedora i rentaplats.</span><span class="es">Cocina de gas y eléctrica, refrigeración, batidora y lavavajillas.</span></span></div>
+    <div class="sc2"><b class="big" style="font-size:30px">1970</b><h3 style="font-size:19px"><span class="ca">3a revolució</span><span class="es">3.ª revolución</span></h3><span class="xs"><span class="ca">Automatització, ordinadors, internet i programari de gestió de restaurants.</span><span class="es">Automatización, ordenadores, internet y software de gestión de restaurantes.</span></span></div>
+    <div class="sc2" style="border-color:#ff7a1a"><b class="big" style="font-size:30px">Avui</b><h3 style="font-size:19px"><span class="ca">4a: digitalització</span><span class="es">4.ª: digitalización</span></h3><span class="xs"><span class="ca">IA, IoT, Big Data, pagaments digitals, traçabilitat i sostenibilitat.</span><span class="es">IA, IoT, Big Data, pagos digitales, trazabilidad y sostenibilidad.</span></span></div>
+  </div>
+  <p class="sm muted" style="margin-top:26px"><span class="ca">MAGMA se situa en aquest moment: el foc és la tècnica més antiga; el TPV, les reserves i el magatzem són l'eina més moderna. Les fases de la digitalització (Tema 1): analitzar, detectar problemes, fixar objectius, triar tecnologia, implantar, formar, avaluar i millorar contínuament.</span><span class="es">MAGMA se sitúa en este momento: el fuego es la técnica más antigua; el TPV, las reservas y el almacén son la herramienta más moderna. Las fases de la digitalización (Tema 1): analizar, detectar problemas, fijar objetivos, elegir tecnología, implantar, formar, evaluar y mejorar continuamente.</span></p>
+</section>
+
+<!-- 18 FUTUR -->
+<section class="slide" data-t-ca="Futur: IA i IoT" data-t-es="Futuro: IA e IoT">
+  <div class="kick"><span class="ca">Futur</span><span class="es">Futuro</span></div>
+  <h2><span class="ca">Els següents passos</span><span class="es">Los siguientes pasos</span></h2>
+  <p class="sub"><span class="ca">La digitalització és un procés continu (Tema 1): aquest sistema és la base.</span><span class="es">La digitalización es un proceso continuo (Tema 1): este sistema es la base.</span></p>
+  <div class="sg c3" style="margin-top:24px">
+    <div class="sc2"><div class="ic">🤖</div><h3><span class="ca">Intel·ligència artificial</span><span class="es">Inteligencia artificial</span></h3><span class="sm"><span class="ca">Previsió de demanda per ajustar compres i personal, sempre amb supervisió humana.</span><span class="es">Previsión de demanda para ajustar compras y personal, siempre con supervisión humana.</span></span></div>
+    <div class="sc2"><div class="ic">🌡️</div><h3>IoT</h3><span class="sm"><span class="ca">Sensors de temperatura a les cambres i a les vitrines de maduració amb avisos automàtics.</span><span class="es">Sensores de temperatura en las cámaras y en las vitrinas de maduración con avisos automáticos.</span></span></div>
+    <div class="sc2"><div class="ic">⚙️</div><h3><span class="ca">Automatització</span><span class="es">Automatización</span></h3><span class="sm"><span class="ca">Recordatoris de reserva per WhatsApp, comandes a proveïdors i alertes d'estoc.</span><span class="es">Recordatorios de reserva por WhatsApp, pedidos a proveedores y alertas de stock.</span></span></div>
+    <div class="sc2"><div class="ic">📱</div><h3><span class="ca">Comanda des de la taula</span><span class="es">Comanda desde la mesa</span></h3><span class="sm"><span class="ca">El QR de la carta evoluciona cap a comanda directa al TPV.</span><span class="es">El QR de la carta evoluciona hacia comanda directa al TPV.</span></span></div>
+    <div class="sc2"><div class="ic">📦</div><h3><span class="ca">Estoc i escandalls</span><span class="es">Stock y escandallos</span></h3><span class="sm"><span class="ca">Cada plat venut descompta ingredients i calcula el cost real.</span><span class="es">Cada plato vendido descuenta ingredientes y calcula el coste real.</span></span></div>
+    <div class="sc2"><div class="ic">⭐</div><h3><span class="ca">Fidelització</span><span class="es">Fidelización</span></h3><span class="sm"><span class="ca">Historial de clients (amb consentiment) per atendre'ls millor.</span><span class="es">Historial de clientes (con consentimiento) para atenderlos mejor.</span></span></div>
+  </div>
+</section>
+
+<!-- 19 CONCLUSIONS -->
+<section class="slide" data-t-ca="Conclusions" data-t-es="Conclusiones">
+  <div class="kick"><span class="ca">Conclusions</span><span class="es">Conclusiones</span></div>
+  <h2><span class="ca">Què hem aconseguit</span><span class="es">Qué hemos conseguido</span></h2>
+  <div class="sg c2" style="margin-top:20px">
+    <div>
+      <ul style="list-style:none;padding:0">
+        <li>✅ <span class="ca">Un concepte clar: carn exclusiva, foc i maduració pròpia</span><span class="es">Un concepto claro: carne exclusiva, fuego y maduración propia</span></li>
+        <li>✅ <span class="ca">Carta de 10 plats, web bilingüe i carta digital amb QR</span><span class="es">Carta de 10 platos, web bilingüe y carta digital con QR</span></li>
+        <li>✅ <span class="ca">Estudi comparat d'eines reals de TPV i reserves</span><span class="es">Estudio comparado de herramientas reales de TPV y reservas</span></li>
+        <li>✅ <span class="ca">Sistema funcional de TPV amb cuina i caixa</span><span class="es">Sistema funcional de TPV con cocina y caja</span></li>
+        <li>✅ <span class="ca">Gestor de reserves connectat a la web i al TPV</span><span class="es">Gestor de reservas conectado a la web y al TPV</span></li>
+        <li>✅ <span class="ca">Gestió de personal amb quadrant, fitxatge i costos</span><span class="es">Gestión de personal con cuadrante, fichaje y costes</span></li>
+        <li>✅ <span class="ca">Pla d'implantació, pressupost i indicadors</span><span class="es">Plan de implantación, presupuesto e indicadores</span></li>
+        <li>✅ <span class="ca">Normativa, dades i línies de futur</span><span class="es">Normativa, datos y líneas de futuro</span></li>
+      </ul>
+    </div>
+    <div class="sc2" style="border-color:#ff7a1a"><h3><span class="ca">Idea final</span><span class="es">Idea final</span></h3><p style="font-size:26px;margin:6px 0"><span class="ca">«La tecnologia no substitueix l'ofici: allibera temps perquè l'equip es dediqui al que importa, la carn, el foc i el client.»</span><span class="es">«La tecnología no sustituye al oficio: libera tiempo para que el equipo se dedique a lo que importa, la carne, el fuego y el cliente.»</span></p></div>
+  </div>
+</section>
+
+<!-- 20 GRÀCIES -->
+<section class="slide" data-t-ca="Gràcies" data-t-es="Gracias" style="text-align:center">
+  <img src="assets/logo.jpg" alt="MAGMA" style="width:380px;margin:20px auto 0;-webkit-mask-image:radial-gradient(ellipse at center,#000 55%,transparent 76%);mask-image:radial-gradient(ellipse at center,#000 55%,transparent 76%)">
+  <h1 style="font-size:70px"><span class="ca">Gràcies</span><span class="es">Gracias</span></h1>
+  <p class="sub" style="margin:0 auto"><span class="ca">Preguntes i demostració en directe</span><span class="es">Preguntas y demostración en directo</span></p>
+  <p style="margin-top:28px"><a class="openb" href="tpv.html" target="_blank">🧾 TPV</a> <a class="openb" href="gestio-reserves.html" target="_blank">📅 <span class="ca">Reserves</span><span class="es">Reservas</span></a> <a class="openb" href="personal.html" target="_blank">👥 Personal</a> <a class="openb" href="index.html" target="_blank">🌐 Web</a></p>
+</section>
+
+</div></div>
+
+<div class="ov" id="ovp" role="dialog" aria-label="Índex"><div class="grid2" id="ovGrid"></div></div>
+<div class="hint" id="hint"><span class="ca">← → per navegar · F pantalla completa · O índex</span><span class="es">← → para navegar · F pantalla completa · O índice</span></div>
+
+<script src="js/menu-data.js"></script>
+<script>if (LANG === 'es') document.write('<script src="js/menu-data.es.js"><\/script>');</script>
+<script src="js/store.js"></script>
+<script src="js/inventory.js"></script>
+<script src="js/deck.js"></script>
+</body>
+</html>

@@ -1,0 +1,195 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Memoria del proyecto · MAGMA</title>
+  <meta name="theme-color" content="#130706">
+  <link rel="icon" href="../assets/logo.jpg">
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+<header class="nav">
+  <div class="container">
+    <a class="brand" href="index.html"><span class="brand-mark">M</span>MAGMA</a>
+    <nav class="nav-links" id="navLinks" aria-label="Navegación principal">
+      <a href="index.html">Inicio</a><a href="carta.html">Carta</a><a href="qr.html">QR</a><a href="memoria.html" aria-current="page">Memoria</a>
+    </nav>
+    <div class="nav-tools">
+      <a class="icon-btn lang" href="../memoria.html" hreflang="ca" lang="ca" aria-label="Versió en català">CA</a>
+      <button class="icon-btn" id="themeBtn" aria-label="Cambiar el tema">☀️</button>
+      <button class="icon-btn menu-toggle" id="menuToggle" aria-label="Abrir el menú" aria-expanded="false" aria-controls="navLinks">☰</button>
+    </div>
+  </div>
+</header>
+
+<main class="container prose" style="padding-block:48px">
+  <p class="eyebrow">Proyecto de digitalización · Cocina y restauración</p>
+  <h1>Memoria del proyecto MAGMA</h1>
+  <p class="lead">Documentación de las cinco partes del proyecto: el restaurante, la detección de problemas, la solución digital, la carta digital con QR y la página web. Los datos del restaurante son ficticios.</p>
+
+  <nav class="toc" aria-label="Índice">
+    <a href="#p1">Parte 1 · El restaurante</a>
+    <a href="#p2">Parte 2 · Detección de problemas</a>
+    <a href="#p3">Parte 3 · Solución digital</a>
+    <a href="#p4">Parte 4 · Carta digital y QR</a>
+    <a href="#p5">Parte 5 · Página web</a>
+    <a href="#fonts">Fuentes y créditos</a>
+  </nav>
+
+  <h2 id="p1">Parte 1 · Ficha del restaurante</h2>
+  <div class="table-wrap"><table class="data">
+    <tr><th>Nombre</th><td>MAGMA (desde 2026)</td></tr>
+    <tr><th>Localización</th><td>Carrer del Foc, 26, 08002 Barcelona (dirección ficticia)</td></tr>
+    <tr><th>Tipo de cocina</th><td>Cocina a la brasa especializada en carnes exclusivas (Angus holandés, rubia gallega, wagyu japonés), con algún pescado y pulpo</td></tr>
+    <tr><th>Público</th><td>Amantes de la carne, parejas, grupos de amigos y turismo gastronómico. Ticket medio estimado: 50–70 € por persona</td></tr>
+    <tr><th>Capacidad</th><td>48 plazas · 9 trabajadores (2 cocina, 1 jefe de sala, 4 sala, 1 ayudante, 1 gerente)</td></tr>
+    <tr><th>Situación inicial</th><td>Funcionamiento tradicional: papel, teléfono y procedimientos manuales</td></tr>
+    <tr><th>Identidad visual</th><td>Logotipo de grifos de fuego con escudo «M». Paleta de negro carbón, naranja brasa y oro</td></tr>
+  </table></div>
+
+  <h2 id="p2">Parte 2 · Detección de problemas</h2>
+  <p>Análisis de la situación inicial, <b>sin proponer todavía soluciones</b>.</p>
+  <div class="table-wrap"><table class="data">
+    <thead><tr><th>Nº</th><th>Área</th><th>Cómo se hace ahora</th><th>Problema</th><th>Consecuencia</th><th>Impacto / Frecuencia</th></tr></thead>
+    <tr><td>1</td><td>Reservas</td><td>Solo por teléfono, anotadas en un cuaderno</td><td>Un trabajador debe atender cada llamada; errores en fecha, hora o comensales</td><td>Mesas perdidas, dobles reservas, clientes que no pueden reservar cuando llaman en pleno servicio</td><td>Alto / Diaria</td></tr>
+    <tr><td>2</td><td>Sala</td><td>Comandas en libreta y carta en papel</td><td>Hay que reimprimir la carta ante cualquier cambio; letra ilegible</td><td>Coste de impresión, platos retirados que aún se ofrecen</td><td>Medio / Semanal</td></tr>
+    <tr><td>3</td><td>Cocina</td><td>La comanda llega de viva voz o en papel</td><td>Comunicación sala-cocina lenta y con errores</td><td>Platos equivocados, esperas largas, quejas</td><td>Alto / Diaria</td></tr>
+    <tr><td>4</td><td>Ventas</td><td>Tickets en papel, recuento manual al cierre</td><td>Es difícil saber qué platos se venden más</td><td>Decisiones de carta sin datos</td><td>Medio / Diaria</td></tr>
+    <tr><td>5</td><td>Almacén</td><td>Inventario a ojo y de memoria</td><td>No se conoce el stock real</td><td>Productos caducados y roturas de stock</td><td>Alto / Semanal</td></tr>
+    <tr><td>6</td><td>Compras</td><td>Pedidos a proveedores por teléfono</td><td>Sin historial de precios ni de pedidos</td><td>Sobrecostes y malentendidos en las cantidades</td><td>Medio / Semanal</td></tr>
+    <tr><td>7</td><td>Marketing</td><td>Boca a boca y carteles</td><td>Sin presencia web ni redes planificadas</td><td>Pocos clientes nuevos, dependencia del turismo de paso</td><td>Alto / Continua</td></tr>
+    <tr><td>8</td><td>Clientes</td><td>Ningún registro de preferencias ni alergias</td><td>Las alergias hay que preguntarlas cada vez</td><td>Riesgo para la salud y mala experiencia</td><td>Alto / Diaria</td></tr>
+    <tr><td>9</td><td>Personal</td><td>Cuadrante de turnos en papel</td><td>Cambios de turno mal comunicados</td><td>Horas perdidas, descontento</td><td>Medio / Semanal</td></tr>
+    <tr><td>10</td><td>Sostenibilidad</td><td>Ningún control del desperdicio</td><td>No se sabe cuánta comida se tira ni por qué</td><td>Costes ocultos e impacto ambiental</td><td>Medio / Diaria</td></tr>
+  </table></div>
+
+  <h3>Los 3 problemas prioritarios</h3>
+  <div class="qa"><details open><summary>1 · Reservas solo por teléfono</summary><p><b>Por qué es importante:</b> es la puerta de entrada de todos los clientes y se pierde cuando el personal está ocupado. <b>Afecta a:</b> clientes, sala y gerencia. <b>Consecuencias:</b> ingresos perdidos y errores de anotación.</p></details></div>
+  <div class="qa"><details open><summary>2 · Comunicación sala-cocina y comandas en papel</summary><p><b>Por qué:</b> condiciona el tiempo de servicio y la calidad. <b>Afecta a:</b> sala, cocina y clientes. <b>Consecuencias:</b> errores, retrasos y reclamaciones.</p></details></div>
+  <div class="qa"><details open><summary>3 · Falta de control de stock y de desperdicio</summary><p><b>Por qué:</b> es el origen de los costes innecesarios. <b>Afecta a:</b> cocina, compras y economía. <b>Consecuencias:</b> pérdida de margen y mal impacto ambiental.</p></details></div>
+  <p><b>Reflexión final:</b> el primer problema a resolver son las <b>reservas</b>, porque afecta directamente a los ingresos, se puede resolver con poca inversión y la tecnología puede ayudar mucho. Las personas siguen siendo imprescindibles para confirmar y atender los casos especiales.</p>
+
+  <h2 id="p3">Parte 3 · Selección de una solución digital</h2>
+  <h3>Problema seleccionado: gestión de reservas</h3>
+  <p>Ahora se gestiona por teléfono y cuaderno; ocurre cada día y hace perder clientes y tiempo. Se quiere que el cliente pueda reservar a cualquier hora y que la sala vea las mesas sin dobles reservas.</p>
+  <h3>Herramientas investigadas</h3>
+  <div class="table-wrap"><table class="data">
+    <thead><tr><th>Aspecto</th><th>Herramienta 1</th><th>Herramienta 2</th></tr></thead>
+    <tr><th>Programa</th><td>TheFork Manager (empresa: TheFork, del grupo Tripadvisor) · thefork.com</td><td>CoverManager · covermanager.com</td></tr>
+    <tr><th>Funciones principales</th><td>Reservas en línea, gestión de mesas, visibilidad en el portal TheFork, confirmaciones y estadísticas</td><td>Motor de reservas para la web propia, plano de mesas, recordatorios y base de datos de clientes</td></tr>
+    <tr><th>Adecuación</th><td>Buena para captar clientes nuevos gracias al portal; depende de una plataforma externa</td><td>Buena para centralizar reservas en la web propia de MAGMA</td></tr>
+    <tr><th>Coste aproximado</th><td>No se ha podido verificar un precio público fiable; hay que solicitar presupuesto. Algunos modelos incluyen comisiones por reserva</td><td>No se ha podido verificar un precio público fiable; hay que solicitar presupuesto</td></tr>
+    <tr><th>Ventajas</th><td>Visibilidad y muchos clientes potenciales</td><td>Más control e imagen propia; se integra en la web</td></tr>
+    <tr><th>Inconvenientes</th><td>Posibles comisiones; datos de los clientes en una plataforma de terceros</td><td>Menos visibilidad que un portal; hay que llevar el tráfico a la web</td></tr>
+    <tr><th>Facilidad de uso</th><td>Alta (aplicación móvil)</td><td>Alta (panel web)</td></tr>
+  </table></div>
+  <p class="note">Nota honesta: no se inventan precios. Antes de contratar hay que consultar las páginas oficiales y pedir una oferta.</p>
+  <h3>Herramienta elegida</h3>
+  <p><b>CoverManager</b>, porque MAGMA quiere que la reserva se haga desde su propia web y que los datos de los clientes sean suyos. Mientras no se contrate, esta web incluye un <b>formulario de reservas de demostración</b> que genera un código y envía la petición por WhatsApp o correo.</p>
+  <h3>Propuesta de implantación</h3>
+  <ul>
+    <li><b>Coste:</b> alta inicial y cuota periódica por determinar con presupuesto; sin necesidad de maquinaria nueva.</li>
+    <li><b>Recursos:</b> una tableta en la sala, conexión Wi-Fi y el dominio de la web.</li>
+    <li><b>Formación:</b> 2 horas al jefe de sala y a los camareros.</li>
+    <li><b>Posibles problemas:</b> clientes que siguen llamando, caída de la conexión (se mantiene un cuaderno de apoyo), datos personales (RGPD).</li>
+    <li><b>Beneficios esperados:</b> menos llamadas, menos errores y ocupación más previsible.</li>
+  </ul>
+  <h3>Indicadores (objetivos de mejora, no resultados comprobados)</h3>
+  <ul>
+    <li><b>Tiempo para gestionar una reserva:</b> de ~3 min por teléfono a menos de 1 min. Se mide con una muestra semanal.</li>
+    <li><b>Reservas con errores o dobles:</b> reducirlas de ~5 a 0 al mes. Se mide revisando el registro.</li>
+  </ul>
+
+  <h2 id="p4">Parte 4 · Carta digital y QR</h2>
+  <h3>Propuesta gastronómica</h3>
+  <ol>
+    <li><b>Cocina:</b> a la brasa, con la carne como protagonista: Angus holandés, rubia gallega, wagyu japonés A5 y presa ibérica de bellota, más un pulpo, una lubina y cuatro postres con un toque original.</li>
+    <li><b>Cliente:</b> amantes de la carne que buscan una experiencia gastronómica de nivel alto.</li>
+    <li><b>Categorías:</b> entrantes, carnes exclusivas, del mar y postres (10 elaboraciones, carta corta y cuidada).</li>
+    <li><b>Diseño:</b> cálido, oscuro y con color de brasa, igual que el logotipo.</li>
+    <li><b>Ventajas digitales:</b> actualización inmediata, filtros de alérgenos y menos papel.</li>
+  </ol>
+  <h3>Herramienta elegida y justificación</h3>
+  <div class="table-wrap"><table class="data">
+    <thead><tr><th>Criterio</th><th>Canva</th><th>Google Docs</th><th>Página web propia</th></tr></thead>
+    <tr><th>Facilidad</th><td>Alta</td><td>Muy alta</td><td>Media (requiere código)</td></tr>
+    <tr><th>Diseño</th><td>Muy bueno</td><td>Básico</td><td>Total</td></tr>
+    <tr><th>Móvil</th><td>PDF/enlace, se ve pequeño</td><td>Aceptable</td><td>Excelente (responsive)</td></tr>
+    <tr><th>Modificar</th><td>Hay que reeditar y volver a publicar</td><td>Fácil</td><td>Muy fácil (un archivo de datos)</td></tr>
+    <tr><th>Coste</th><td>Versión gratuita</td><td>Gratuito</td><td>Gratuito con alojamiento estático</td></tr>
+  </table></div>
+  <p>He elegido la <b>carta web propia</b> porque permite filtrar por alérgenos y buscar platos, además de ser accesible desde el móvil. Para cambiar un precio solo se edita <code>js/menu-data.js</code>.</p>
+  <h3>Evaluación</h3>
+  <div class="qa"><details><summary>1. Ventajas para los clientes</summary><p>Consulta inmediata con el móvil, precios actuales, alérgenos filtrables y accesibilidad (zoom, alto contraste).</p></details></div>
+  <div class="qa"><details><summary>2. Ventajas para el restaurante</summary><p>Ahorro de impresión, cambios rápidos, menos errores y datos de consulta.</p></details></div>
+  <div class="qa"><details><summary>3. Cómo actualizar un precio o retirar un plato</summary><p>Se cambia <code>price</code> o se añade <code>"available": false</code> en el archivo de datos y se publica de nuevo: segundos, sin reimprimir.</p></details></div>
+  <div class="qa"><details><summary>4. Si el cliente no tiene móvil o conexión</summary><p>Se mantiene una carta impresa de reserva y el personal puede leer la carta con una tableta. El QR no debe ser la única opción.</p></details></div>
+  <div class="qa"><details><summary>5. Cómo garantizar alérgenos correctos</summary><p>Ficha técnica de cada plato revisada por la cocina, cambio de ingrediente = actualización inmediata de la carta, aviso de trazas y aviso al personal en caso de duda. Información revisada por una persona responsable.</p></details></div>
+  <div class="qa"><details><summary>6. Integración en la web</summary><p>La carta es una página de la misma web, enlazada desde el menú, la portada y el QR.</p></details></div>
+  <h3>Código QR</h3>
+  <p>En <a href="qr.html">qr.html</a> está el soporte de mesa imprimible. El QR se genera en el navegador y apunta a la carta publicada. Hay que escanearlo con el móvil una vez publicada la web.</p>
+
+  <h2 id="p5">Parte 5 · Página web</h2>
+  <h3>2. Planificación</h3>
+  <div class="qa"><details open><summary>1. Objetivo principal</summary><p>Dar a conocer MAGMA, mostrar la carta y conseguir reservas.</p></details></div>
+  <div class="qa"><details open><summary>2. Tipo de cliente</summary><p>Amantes de la carne, vecinos y turistas de 25 a 65 años, que miran el móvil antes de elegir.</p></details></div>
+  <div class="qa"><details open><summary>3. Imagen a transmitir</summary><p>Cálida, exclusiva y apasionada, con el fuego como símbolo: «donde la carne enamora».</p></details></div>
+  <div class="qa"><details open><summary>4. Información necesaria</summary><p>Dirección, horarios, teléfono, mapa, carta con precios y alérgenos, y cómo reservar.</p></details></div>
+  <div class="qa"><details open><summary>5. Integración de la carta</summary><p>Página propia <code>carta.html</code> enlazada en el menú, con botón destacado y QR.</p></details></div>
+
+  <h3>3. Herramientas de creación sin programar</h3>
+  <div class="table-wrap"><table class="data">
+    <thead><tr><th></th><th>Wix</th><th>Google Sites</th></tr></thead>
+    <tr><th>Características</th><td>Editor visual de arrastrar y soltar, plantillas para restaurantes, módulos de reservas y de pedidos</td><td>Editor muy sencillo integrado con Google (Docs, Maps, Forms)</td></tr>
+    <tr><th>Ventajas</th><td>Diseño muy amplio, SEO y móvil automáticos</td><td>Gratuito, muy fácil y colaborativo</td></tr>
+    <tr><th>Inconvenientes</th><td>Planes de pago para dominio propio y funciones de reservas; plantilla difícil de cambiar una vez elegida</td><td>Diseño limitado; sin reservas nativas (hace falta Google Forms)</td></tr>
+    <tr><th>Publicación gratuita</th><td>Sí, con subdominio de Wix y publicidad</td><td>Sí, con dirección de Google Sites</td></tr>
+    <tr><th>Adaptación a móvil</th><td>Automática con vista móvil editable</td><td>Automática pero poco ajustable</td></tr>
+  </table></div>
+  <p><b>Decisión:</b> entre las dos, Wix sería la opción adecuada para un restaurante. Sin embargo, para dar un nivel superior, he construido la web con <b>HTML, CSS y JavaScript propios</b>. Así tengo control total del diseño, la carta filtrable y el sistema de reservas, y se puede publicar gratis en GitHub Pages o Netlify. <b>Limitación:</b> requiere conocimientos técnicos para modificarla, y el formulario no tiene servidor propio.</p>
+
+  <h3>4. Apartados requeridos</h3>
+  <ul class="checklist">
+    <li>A. Inicio: nombre, logotipo, imagen principal, presentación y tipo de cocina</li>
+    <li>B. El restaurante: concepto, diferenciación y producto local</li>
+    <li>C. Carta digital: acceso visible, enlace funcional y móvil</li>
+    <li>D. Información práctica: dirección, horarios, contacto y mapa</li>
+    <li>E. Reservas y contacto: formulario, teléfono, WhatsApp e instrucciones</li>
+  </ul>
+  <p><b>Por encima de lo requerido:</b> indicador «abierto ahora», filtro de alérgenos, búsqueda, tema claro/oscuro, botón de reserva fijo en móvil, datos estructurados para Google (SEO), versión de impresión del QR, accesibilidad (teclado, contraste, etiquetas) y versión bilingüe catalán/castellano.</p>
+
+  <h3>5. Criterios de calidad digital</h3>
+  <ul class="checklist">
+    <li>Diseño coherente con el logotipo (negro, brasa y oro)</li>
+    <li>Textos revisados en catalán y castellano</li>
+    <li>Imágenes: logotipo del restaurante e ilustraciones emoji. No se usan fotografías con derechos desconocidos</li>
+    <li>Navegación sencilla con menú y botones grandes</li>
+    <li>Visualización correcta en móvil</li>
+    <li>Botones y enlaces verificados</li>
+    <li>Carta accesible desde cualquier página</li>
+    <li>Horarios y contacto fáciles de encontrar</li>
+    <li>Privacidad: datos ficticios; el formulario solo guarda en el navegador del usuario</li>
+  </ul>
+
+  <h3>6. Análisis del resultado</h3>
+  <div class="qa"><details><summary>1. Necesidades que resuelve</summary><p>Presencia en Internet, información siempre disponible, carta actualizable y canal de reservas.</p></details></div>
+  <div class="qa"><details><summary>2. Ventajas de una web propia</summary><p>Control de la imagen y de los datos, sin comisiones, aparición en Google y disponibilidad 24 h.</p></details></div>
+  <div class="qa"><details><summary>3. Cómo capta nuevos clientes</summary><p>Con SEO local, enlace desde Google Maps y redes, fotos, carta visible y reserva en pocos clics.</p></details></div>
+  <div class="qa"><details><summary>4. Carta digital vs página web</summary><p>La carta solo muestra la oferta. La web explica quiénes somos, dónde estamos, cuándo abrimos y permite reservar; la carta es una parte de ella.</p></details></div>
+  <div class="qa"><details><summary>5. Limitaciones</summary><p>El formulario es una demostración sin base de datos; no hay fotografías reales de los platos; hace falta conocer código para editarla.</p></details></div>
+  <div class="qa"><details><summary>6. Herramientas futuras</summary><p>Motor de reservas (CoverManager), Google Business Profile, buzón de reseñas, pedidos desde la mesa, boletín por correo y analítica web.</p></details></div>
+
+  <h2 id="fonts">Fuentes y créditos</h2>
+  <ul>
+    <li>Reglamento (UE) 1169/2011 sobre información alimentaria: lista de los 14 alérgenos.</li>
+    <li>Material de clase: <i>Tema 1. Digitalización en el sector de cocina y restauración</i>.</li>
+    <li>Páginas oficiales: wix.com, sites.google.com, thefork.com y covermanager.com (consultarlas para precios actuales).</li>
+    <li>Mapa: © colaboradores de OpenStreetMap. Tipografías: Google Fonts (Cinzel, Inter). QR: biblioteca qrcodejs.</li>
+    <li>Logotipo: aportado por el alumnado para el proyecto.</li>
+  </ul>
+</main>
+<footer><div class="container"><div>© <span id="year"></span> MAGMA · Proyecto académico.</div><div><a href="index.html">Inicio</a></div></div></footer>
+<script src="../js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,195 @@
+<!doctype html>
+<html lang="ca">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Memòria del projecte · MAGMA</title>
+  <meta name="theme-color" content="#130706">
+  <link rel="icon" href="assets/logo.jpg">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="nav">
+  <div class="container">
+    <a class="brand" href="index.html"><span class="brand-mark">M</span>MAGMA</a>
+    <nav class="nav-links" id="navLinks" aria-label="Navegació principal">
+      <a href="index.html">Inici</a><a href="carta.html">Carta</a><a href="qr.html">QR</a><a href="memoria.html" aria-current="page">Memòria</a>
+    </nav>
+    <div class="nav-tools">
+      <a class="icon-btn lang" href="es/memoria.html" hreflang="es" lang="es" aria-label="Versión en castellano">ES</a>
+      <button class="icon-btn" id="themeBtn" aria-label="Canvia el tema">☀️</button>
+      <button class="icon-btn menu-toggle" id="menuToggle" aria-label="Obre el menú" aria-expanded="false" aria-controls="navLinks">☰</button>
+    </div>
+  </div>
+</header>
+
+<main class="container prose" style="padding-block:48px">
+  <p class="eyebrow">Projecte de digitalització · Cuina i restauració</p>
+  <h1>Memòria del projecte MAGMA</h1>
+  <p class="lead">Documentació de les cinc parts del projecte: el restaurant, la detecció de problemes, la solució digital, la carta digital amb QR i la pàgina web. Les dades del restaurant són fictícies.</p>
+
+  <nav class="toc" aria-label="Índex">
+    <a href="#p1">Part 1 · El restaurant</a>
+    <a href="#p2">Part 2 · Detecció de problemes</a>
+    <a href="#p3">Part 3 · Solució digital</a>
+    <a href="#p4">Part 4 · Carta digital i QR</a>
+    <a href="#p5">Part 5 · Pàgina web</a>
+    <a href="#fonts">Fonts i crèdits</a>
+  </nav>
+
+  <h2 id="p1">Part 1 · Fitxa del restaurant</h2>
+  <div class="table-wrap"><table class="data">
+    <tr><th>Nom</th><td>MAGMA (des de 2026)</td></tr>
+    <tr><th>Localització</th><td>Carrer del Foc, 26, 08002 Barcelona (adreça fictícia)</td></tr>
+    <tr><th>Tipus de cuina</th><td>Cuina a la brasa especialitzada en carns exclusives (Angus holandès, rubia gallega, wagyu japonès), amb algun peix i pop</td></tr>
+    <tr><th>Públic</th><td>Amants de la carn, parelles, grups d'amics i turisme gastronòmic. Tiquet mitjà estimat: 50–70 € per persona</td></tr>
+    <tr><th>Capacitat</th><td>48 places · 9 treballadors (2 cuina, 1 caps de sala, 4 sala, 1 ajudant, 1 gerent)</td></tr>
+    <tr><th>Situació inicial</th><td>Funcionament tradicional: paper, telèfon i procediments manuals</td></tr>
+    <tr><th>Identitat visual</th><td>Logotip de grifons de foc amb escut «M». Paleta de negre carbó, taronja brasa i or</td></tr>
+  </table></div>
+
+  <h2 id="p2">Part 2 · Detecció de problemes</h2>
+  <p>Anàlisi de la situació inicial, <b>sense proposar encara solucions</b>.</p>
+  <div class="table-wrap"><table class="data">
+    <thead><tr><th>Nº</th><th>Àrea</th><th>Com es fa ara</th><th>Problema</th><th>Conseqüència</th><th>Impacte / Freqüència</th></tr></thead>
+    <tr><td>1</td><td>Reserves</td><td>Només per telèfon, anotades en un quadern</td><td>Un treballador ha d'atendre cada trucada; errors en data, hora o comensals</td><td>Taules perdudes, dobles reserves, clients que no poden reservar quan truquen en ple servei</td><td>Alt / Diària</td></tr>
+    <tr><td>2</td><td>Sala</td><td>Comandes en llibreta i carta de paper</td><td>Cal reimprimir la carta per qualsevol canvi; lletra il·legible</td><td>Cost d'impressió, plats retirats que encara s'ofereixen</td><td>Mitjà / Setmanal</td></tr>
+    <tr><td>3</td><td>Cuina</td><td>La comanda arriba a viva veu o amb paper</td><td>Comunicació sala-cuina lenta i amb errors</td><td>Plats equivocats, esperes llargues, queixes</td><td>Alt / Diària</td></tr>
+    <tr><td>4</td><td>Ventes</td><td>Tiquets en paper, recompte manual al tancament</td><td>Difícil saber quins plats es venen més</td><td>Decisions de carta sense dades</td><td>Mitjà / Diària</td></tr>
+    <tr><td>5</td><td>Magatzem</td><td>Inventari a ull i de memòria</td><td>No es coneix l'estoc real</td><td>Productes caducats i ruptures d'estoc</td><td>Alt / Setmanal</td></tr>
+    <tr><td>6</td><td>Compres</td><td>Comandes a proveïdors per telèfon</td><td>Sense historial de preus ni comandes</td><td>Sobrecostos i malentesos en les quantitats</td><td>Mitjà / Setmanal</td></tr>
+    <tr><td>7</td><td>Màrqueting</td><td>Boca-orella i cartells</td><td>Sense presència web ni xarxes planificades</td><td>Pocs clients nous, dependència del turisme de pas</td><td>Alt / Contínua</td></tr>
+    <tr><td>8</td><td>Clients</td><td>Cap registre de preferències ni al·lèrgies</td><td>Les al·lèrgies s'han de preguntar cada vegada</td><td>Risc per a la salut i mala experiència</td><td>Alt / Diària</td></tr>
+    <tr><td>9</td><td>Personal</td><td>Quadrant de torns en paper</td><td>Canvis de torn mal comunicats</td><td>Hores perdudes, descontentament</td><td>Mitjà / Setmanal</td></tr>
+    <tr><td>10</td><td>Sostenibilitat</td><td>Cap control de malbaratament</td><td>No se sap quant menjar es llença ni per què</td><td>Costos ocults i impacte ambiental</td><td>Mitjà / Diària</td></tr>
+  </table></div>
+
+  <h3>Els 3 problemes prioritaris</h3>
+  <div class="qa"><details open><summary>1 · Reserves només per telèfon</summary><p><b>Per què és important:</b> és la porta d'entrada de tots els clients i es perd quan el personal està ocupat. <b>Afecta:</b> clients, sala i gerència. <b>Conseqüències:</b> ingressos perduts i errors d'anotació.</p></details></div>
+  <div class="qa"><details open><summary>2 · Comunicació sala-cuina i comandes en paper</summary><p><b>Per què:</b> condiciona el temps de servei i la qualitat. <b>Afecta:</b> sala, cuina i clients. <b>Conseqüències:</b> errors, retards i reclamacions.</p></details></div>
+  <div class="qa"><details open><summary>3 · Falta de control d'estoc i de malbaratament</summary><p><b>Per què:</b> és l'origen dels costos innecessaris. <b>Afecta:</b> cuina, compres i economia. <b>Conseqüències:</b> pèrdua de marge i mal impacte ambiental.</p></details></div>
+  <p><b>Reflexió final:</b> el primer problema a resoldre són les <b>reserves</b>, perquè afecta directament els ingressos, es pot resoldre amb poca inversió i la tecnologia hi pot ajudar molt. Les persones segueixen sent imprescindibles per confirmar i atendre els casos especials.</p>
+
+  <h2 id="p3">Part 3 · Selecció d'una solució digital</h2>
+  <h3>Problema seleccionat: gestió de reserves</h3>
+  <p>Ara es gestiona per telèfon i quadern; passa cada dia i fa perdre clients i temps. Es vol que el client pugui reservar a qualsevol hora i que la sala vegi les taules sense dobles reserves.</p>
+  <h3>Eines investigades</h3>
+  <div class="table-wrap"><table class="data">
+    <thead><tr><th>Aspecte</th><th>Eina 1</th><th>Eina 2</th></tr></thead>
+    <tr><th>Programa</th><td>TheFork Manager (empresa: TheFork, del grup Tripadvisor) · thefork.com</td><td>CoverManager · covermanager.com</td></tr>
+    <tr><th>Funcions principals</th><td>Reserves en línia, gestió de taules, visibilitat al portal TheFork, confirmacions i estadístiques</td><td>Motor de reserves per a la web pròpia, plànol de taules, recordatoris i base de dades de clients</td></tr>
+    <tr><th>Adequació</th><td>Bona per captar clients nous gràcies al portal; depèn d'una plataforma externa</td><td>Bona per centralitzar reserves a la web pròpia de MAGMA</td></tr>
+    <tr><th>Cost aproximat</th><td>No s'ha pogut verificar un preu públic fiable; cal sol·licitar pressupost. Alguns models inclouen comissions per reserva</td><td>No s'ha pogut verificar un preu públic fiable; cal sol·licitar pressupost</td></tr>
+    <tr><th>Avantatges</th><td>Visibilitat i molts clients potencials</td><td>Més control i imatge pròpia; s'integra a la web</td></tr>
+    <tr><th>Inconvenients</th><td>Possibles comissions; dades dels clients en una plataforma tercera</td><td>Menys visibilitat que un portal; cal portar el trànsit a la web</td></tr>
+    <tr><th>Facilitat d'ús</th><td>Alta (aplicació mòbil)</td><td>Alta (panell web)</td></tr>
+  </table></div>
+  <p class="note">Nota honesta: no s'inventen preus. Abans de contractar cal consultar les pàgines oficials i demanar una oferta.</p>
+  <h3>Eina escollida</h3>
+  <p><b>CoverManager</b>, perquè MAGMA vol que la reserva es faci des de la seva pròpia web i que les dades dels clients siguin seves. Mentre no es contracti, aquesta web inclou un <b>formulari de reserves de demostració</b> que genera un codi i envia la petició per WhatsApp o correu.</p>
+  <h3>Proposta d'implantació</h3>
+  <ul>
+    <li><b>Cost:</b> alta inicial i quota periòdica per determinar amb pressupost; sense necessitat de maquinari nou.</li>
+    <li><b>Recursos:</b> una tauleta a la sala, connexió Wi-Fi i el domini de la web.</li>
+    <li><b>Formació:</b> 2 hores al cap de sala i als cambrers.</li>
+    <li><b>Possibles problemes:</b> clients que continuen trucant, caiguda de la connexió (es manté un quadern de suport), dades personals (RGPD).</li>
+    <li><b>Beneficis esperats:</b> menys trucades, menys errors i ocupació més previsible.</li>
+  </ul>
+  <h3>Indicadors (objectius de millora, no resultats comprovats)</h3>
+  <ul>
+    <li><b>Temps per gestionar una reserva:</b> de ~3 min per telèfon a menys d'1 min. Es mesura amb una mostra setmanal.</li>
+    <li><b>Reserves amb errors o dobles:</b> reduir-les de ~5 a 0 al mes. Es mesura revisant el registre.</li>
+  </ul>
+
+  <h2 id="p4">Part 4 · Carta digital i QR</h2>
+  <h3>Proposta gastronòmica</h3>
+  <ol>
+    <li><b>Cuina:</b> a la brasa, amb la carn com a protagonista: Angus holandès, rubia gallega, wagyu japonès A5 i presa ibèrica de gla, més un pop, un llobarro i quatre postres amb un toc original.</li>
+    <li><b>Client:</b> amants de la carn que busquen una experiència gastronòmica de nivell alt.</li>
+    <li><b>Categories:</b> entrants, carns exclusives, del mar i postres (10 elaboracions, carta curta i cuidada).</li>
+    <li><b>Disseny:</b> càlid, fosc i amb color de brasa, igual que el logotip.</li>
+    <li><b>Avantatges digitals:</b> actualització immediata, filtres d'al·lèrgens i menys paper.</li>
+  </ol>
+  <h3>Eina escollida i justificació</h3>
+  <div class="table-wrap"><table class="data">
+    <thead><tr><th>Criteri</th><th>Canva</th><th>Google Docs</th><th>Pàgina web pròpia</th></tr></thead>
+    <tr><th>Facilitat</th><td>Alta</td><td>Molt alta</td><td>Mitjana (requereix codi)</td></tr>
+    <tr><th>Disseny</th><td>Molt bo</td><td>Bàsic</td><td>Total</td></tr>
+    <tr><th>Mòbil</th><td>PDF/enllaç, es fa petit</td><td>Acceptable</td><td>Excel·lent (responsive)</td></tr>
+    <tr><th>Modificar</th><td>Cal reeditar i tornar a publicar</td><td>Fàcil</td><td>Molt fàcil (un fitxer de dades)</td></tr>
+    <tr><th>Cost</th><td>Versió gratuïta</td><td>Gratuït</td><td>Gratuït amb hostatge estàtic</td></tr>
+  </table></div>
+  <p>He escollit la <b>carta web pròpia</b> perquè permet filtrar per al·lèrgens i cercar plats, a més de ser accessible des del mòbil. Per canviar un preu només s'edita <code>js/menu-data.js</code>.</p>
+  <h3>Avaluació</h3>
+  <div class="qa"><details><summary>1. Avantatges per als clients</summary><p>Consulta immediata amb el mòbil, preus actuals, al·lèrgens filtrables i accessibilitat (zoom, alt contrast).</p></details></div>
+  <div class="qa"><details><summary>2. Avantatges per al restaurant</summary><p>Estalvi d'impressió, canvis ràpids, menys errors i dades de consulta.</p></details></div>
+  <div class="qa"><details><summary>3. Com actualitzar un preu o retirar un plat</summary><p>Es canvia <code>price</code> o s'afegeix <code>"available": false</code> al fitxer de dades i es publica de nou: segons, sense reimprimir.</p></details></div>
+  <div class="qa"><details><summary>4. Si el client no té mòbil o connexió</summary><p>Es manté una carta impresa de reserva i el personal pot llegir la carta amb una tauleta. El QR no ha de ser l'única opció.</p></details></div>
+  <div class="qa"><details><summary>5. Com garantir uns al·lèrgens correctes</summary><p>Fitxa tècnica de cada plat revisada per la cuina, canvi d'ingredient = actualització immediata de la carta, avís de traces i avís al personal en cas de dubte. Informació revisada per una persona responsable.</p></details></div>
+  <div class="qa"><details><summary>6. Integració a la web</summary><p>La carta és una pàgina de la mateixa web, enllaçada des del menú, la portada i el QR.</p></details></div>
+  <h3>Codi QR</h3>
+  <p>A <a href="qr.html">qr.html</a> hi ha el suport de taula imprimible. El QR és generat al navegador i apunta a la carta publicada. Cal escanejar-lo amb el mòbil un cop publicada la web.</p>
+
+  <h2 id="p5">Part 5 · Pàgina web</h2>
+  <h3>2. Planificació</h3>
+  <div class="qa"><details open><summary>1. Objectiu principal</summary><p>Donar a conèixer MAGMA, mostrar la carta i aconseguir reserves.</p></details></div>
+  <div class="qa"><details open><summary>2. Tipus de client</summary><p>Amants de la carn, veïns i turistes de 25 a 65 anys, que miren el mòbil abans de triar.</p></details></div>
+  <div class="qa"><details open><summary>3. Imatge a transmetre</summary><p>Càlida, exclusiva i apassionada, amb el foc com a símbol: «on la carn enamora».</p></details></div>
+  <div class="qa"><details open><summary>4. Informació necessària</summary><p>Adreça, horaris, telèfon, mapa, carta amb preus i al·lèrgens, i com reservar.</p></details></div>
+  <div class="qa"><details open><summary>5. Integració de la carta</summary><p>Pàgina pròpia <code>carta.html</code> enllaçada al menú, amb botó destacat i QR.</p></details></div>
+
+  <h3>3. Eines de creació sense programar</h3>
+  <div class="table-wrap"><table class="data">
+    <thead><tr><th></th><th>Wix</th><th>Google Sites</th></tr></thead>
+    <tr><th>Característiques</th><td>Editor visual d'arrossegar i deixar anar, plantilles per a restaurants, mòduls de reserves i de comandes</td><td>Editor molt senzill integrat amb Google (Docs, Maps, Forms)</td></tr>
+    <tr><th>Avantatges</th><td>Disseny molt ampli, SEO i mòbil automàtics</td><td>Gratuït, molt fàcil i col·laboratiu</td></tr>
+    <tr><th>Inconvenients</th><td>Plans de pagament per a domini propi i funcions de reserves; plantilla difícil de canviar un cop triada</td><td>Disseny limitat; sense reserves natives (cal Google Forms)</td></tr>
+    <tr><th>Publicació gratuïta</th><td>Sí, amb subdomini de Wix i publicitat</td><td>Sí, amb adreça de Google Sites</td></tr>
+    <tr><th>Adaptació a mòbil</th><td>Automàtica amb vista mòbil editable</td><td>Automàtica però poc ajustable</td></tr>
+  </table></div>
+  <p><b>Decisió:</b> entre les dues, Wix seria l'opció adequada per a un restaurant. No obstant això, per donar-hi un nivell superior, he construït la web amb <b>HTML, CSS i JavaScript propis</b>. Així tinc control total del disseny, la carta filtrable i el sistema de reserves, i es pot publicar gratis a GitHub Pages o Netlify. <b>Limitació:</b> requereix coneixements tècnics per a modificar-la, i el formulari no té servidor propi.</p>
+
+  <h3>4. Apartats requerits</h3>
+  <ul class="checklist">
+    <li>A. Inici: nom, logotip, imatge principal, presentació i tipus de cuina</li>
+    <li>B. El restaurant: concepte, diferenciació i producte local</li>
+    <li>C. Carta digital: accés visible, enllaç funcional i mòbil</li>
+    <li>D. Informació pràctica: adreça, horaris, contacte i mapa</li>
+    <li>E. Reserves i contacte: formulari, telèfon, WhatsApp i instruccions</li>
+  </ul>
+  <p><b>Per sobre del requerit:</b> indicador «obert ara», filtre d'al·lèrgens, cerca, tema clar/fosc, botó de reserva fix al mòbil, dades estructurades per a Google (SEO), versió d'impressió del QR i accessibilitat (teclat, contrast, etiquetes).</p>
+
+  <h3>5. Criteris de qualitat digital</h3>
+  <ul class="checklist">
+    <li>Disseny coherent amb el logotip (negre, brasa i or)</li>
+    <li>Textos revisats en català</li>
+    <li>Imatges: logotip del restaurant i il·lustracions emoji. No s'usen fotografies amb drets desconeguts</li>
+    <li>Navegació senzilla amb menú i botons grans</li>
+    <li>Visualització correcta en mòbil</li>
+    <li>Botons i enllaços verificats</li>
+    <li>Carta accessible des de qualsevol pàgina</li>
+    <li>Horaris i contacte fàcils de trobar</li>
+    <li>Privacitat: dades fictícies; el formulari només desa al navegador de l'usuari</li>
+  </ul>
+
+  <h3>6. Anàlisi del resultat</h3>
+  <div class="qa"><details><summary>1. Necessitats que resol</summary><p>Presència a Internet, informació sempre disponible, carta actualitzable i canal de reserves.</p></details></div>
+  <div class="qa"><details><summary>2. Avantatges d'una web pròpia</summary><p>Control de la imatge i de les dades, sense comissions, aparició a Google i disponibilitat 24 h.</p></details></div>
+  <div class="qa"><details><summary>3. Com capta nous clients</summary><p>Amb SEO local, enllaç des de Google Maps i xarxes, fotos, carta visible i reserva en pocs clics.</p></details></div>
+  <div class="qa"><details><summary>4. Carta digital vs pàgina web</summary><p>La carta només mostra l'oferta. La web explica qui som, on som, quan obrim i permet reservar; la carta és una part d'ella.</p></details></div>
+  <div class="qa"><details><summary>5. Limitacions</summary><p>El formulari és una demostració sense base de dades; no hi ha fotografies reals dels plats; cal conèixer codi per editar-la.</p></details></div>
+  <div class="qa"><details><summary>6. Eines futures</summary><p>Motor de reserves (CoverManager), Google Business Profile, bústia de ressenyes, comandes des de la taula, butlletí per correu i analítica web.</p></details></div>
+
+  <h2 id="fonts">Fonts i crèdits</h2>
+  <ul>
+    <li>Reglament (UE) 1169/2011 sobre informació alimentària: llista dels 14 al·lèrgens.</li>
+    <li>Material de classe: <i>Tema 1. Digitalització en el sector de cuina i restauració</i>.</li>
+    <li>Pàgines oficials: wix.com, sites.google.com, thefork.com i covermanager.com (consultar-les per a preus actuals).</li>
+    <li>Mapa: © col·laboradors d'OpenStreetMap. Tipografies: Google Fonts (Cinzel, Inter). QR: biblioteca qrcodejs.</li>
+    <li>Logotip: aportat per l'alumnat per al projecte.</li>
+  </ul>
+</main>
+<footer><div class="container"><div>© <span id="year"></span> MAGMA · Projecte acadèmic.</div><div><a href="index.html">Inici</a></div></div></footer>
+<script src="js/main.js"></script>
+</body>
+</html>

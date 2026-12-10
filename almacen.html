@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="ca" data-lang="ca">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Magatzem · MAGMA</title>
+  <meta name="theme-color" content="#130706">
+  <link rel="icon" href="assets/logo.jpg">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/app.css">
+  <script src="js/i18n.js"></script>
+</head>
+<body class="app" data-page="magatzem">
+<main class="app-main">
+  <div class="row" style="margin-bottom:12px">
+    <h1 style="font-size:1.5rem;margin:0">📦 <span class="ca">Gestió del magatzem</span><span class="es">Gestión del almacén</span></h1>
+    <div class="seg" id="tabs" role="group" style="margin-left:auto">
+      <button data-tab="res" aria-pressed="true"><span class="ca">Resum</span><span class="es">Resumen</span></button>
+      <button data-tab="prod" aria-pressed="false"><span class="ca">Productes</span><span class="es">Productos</span></button>
+      <button data-tab="zon" aria-pressed="false"><span class="ca">Zones</span><span class="es">Zonas</span></button>
+      <button data-tab="sup" aria-pressed="false"><span class="ca">Proveïdors</span><span class="es">Proveedores</span></button>
+      <button data-tab="buy" aria-pressed="false">🛒 <span class="ca">Compres</span><span class="es">Compras</span></button>
+      <button data-tab="mov" aria-pressed="false"><span class="ca">Moviments</span><span class="es">Movimientos</span></button>
+      <button data-tab="sim" aria-pressed="false"><span class="ca">Simulacions</span><span class="es">Simulaciones</span></button>
+    </div>
+  </div>
+
+  <section id="v-res"><div class="kpis" id="resKpis"></div><div class="row" style="align-items:stretch"><div class="panel grow" style="min-width:300px"><h2>⚠️ <span class="ca">Per reposar (sota el mínim)</span><span class="es">A reponer (bajo el mínimo)</span></h2><div id="lowList"></div></div><div class="panel grow" style="min-width:300px"><h2>⏳ <span class="ca">Propers a caducar (FEFO: usa'ls primer)</span><span class="es">Próximos a caducar (FEFO: úsalos primero)</span></h2><div id="expList"></div></div></div></section>
+
+  <section id="v-prod" hidden>
+    <div class="row" style="margin-bottom:12px"><input id="q" type="search" style="max-width:260px" data-ph-ca="Cerca un producte" data-ph-es="Busca un producto"><select id="fZone" style="width:auto"></select><select id="fFam" style="width:auto"></select><button class="b pri" id="addP">＋ <span class="ca">Nou producte</span><span class="es">Nuevo producto</span></button></div>
+    <div class="panel" style="overflow:auto"><table class="t" id="prodT"></table></div>
+  </section>
+
+  <section id="v-zon" hidden><div class="staff-cards" id="zonCards"></div></section>
+  <section id="v-sup" hidden><div class="staff-cards" id="supCards" style="grid-template-columns:repeat(auto-fill,minmax(320px,1fr))"></div><p class="muted small" style="margin-top:12px"><span class="ca">Proveïdors reals identificats a partir de fonts públiques. Les condicions, freqüències i preus són propostes del grup que s'han de negociar i confirmar amb cada empresa; no s'hi inclouen dades de contacte no verificades.</span><span class="es">Proveedores reales identificados a partir de fuentes públicas. Las condiciones, frecuencias y precios son propuestas del grupo que deben negociarse y confirmarse con cada empresa; no se incluyen datos de contacto no verificados.</span></p></section>
+
+  <section id="v-buy" hidden>
+    <p class="muted"><span class="ca">Portal de compres simulat: tria un proveïdor, omple el carret (o carrega el suggeriment de reposició), envia la comanda i segueix-la fins a la recepció, l'albarà i la factura. La mercaderia rebuda entra al magatzem com a lots amb caducitat.</span><span class="es">Portal de compras simulado: elige un proveedor, llena el carrito (o carga la sugerencia de reposición), envía el pedido y síguelo hasta la recepción, el albarán y la factura. La mercancía recibida entra al almacén como lotes con caducidad.</span></p>
+    <div class="kpis" id="buyKpis"></div>
+    <div class="buy-wrap">
+      <aside class="buy-sups" id="buySups"></aside>
+      <div class="buy-main"><div class="panel" id="buyHead" style="margin-bottom:12px"></div><div class="pgrid" id="buyGrid"></div></div>
+      <aside class="panel buy-cart" id="buyCart"></aside>
+    </div>
+    <h2 style="margin:22px 0 10px">📑 <span class="ca">Comandes i recepcions</span><span class="es">Pedidos y recepciones</span></h2>
+    <div id="buyOrders"></div>
+    <p class="muted small" id="buyCredits" style="margin-top:14px"></p>
+    <p class="muted small"><span class="ca">Condicions (mínims, transport, horaris, IVA) simulades pel grup; els proveïdors són reals però no hi ha cap connexió ni dades oficials seves.</span><span class="es">Condiciones (mínimos, transporte, horarios, IVA) simuladas por el grupo; los proveedores son reales pero no hay conexión ni datos oficiales suyos.</span></p>
+  </section>
+
+  <section id="v-mov" hidden>
+    <div class="row" style="margin-bottom:12px"><button class="b pri" id="opIn">＋ <span class="ca">Recepció de mercaderia</span><span class="es">Recepción de mercancía</span></button><button class="b" id="opOut">− <span class="ca">Sortida</span><span class="es">Salida</span></button><button class="b danger" id="opWaste">🗑 <span class="ca">Baixa (pèrdua)</span><span class="es">Baja (pérdida)</span></button></div>
+    <div class="panel" style="overflow:auto"><table class="t" id="movT"></table></div>
+  </section>
+
+  <section id="v-sim" hidden>
+    <p class="muted"><span class="ca">Les cinc simulacions de l'activitat 7. Executa-les en ordre; cada una queda registrada com a evidència.</span><span class="es">Las cinco simulaciones de la actividad 7. Ejecútalas en orden; cada una queda registrada como evidencia.</span></p>
+    <div class="row" style="margin-bottom:12px" id="simBtns"></div>
+    <div id="simOut"></div>
+    <div class="row no-print" style="margin-top:12px"><button class="b" onclick="print()">🖨️ <span class="ca">Imprimeix evidències</span><span class="es">Imprimir evidencias</span></button><button class="b danger" id="invReset">↺ <span class="ca">Restableix el magatzem</span><span class="es">Restablecer el almacén</span></button></div>
+  </section>
+</main>
+
+<script src="js/menu-data.js"></script>
+<script>if (LANG === 'es') document.write('<script src="js/menu-data.es.js"><\/script>');</script>
+<script src="js/store.js"></script>
+<script src="js/inventory.js"></script>
+<script src="js/shell.js"></script>
+<script src="js/main.js"></script>
+<script src="js/makro-catalog.js"></script>
+<script src="js/compres.js"></script>
+<script src="js/almacen.js"></script>
+</body>
+</html>

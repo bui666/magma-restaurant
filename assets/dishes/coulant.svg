@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260">
+<defs>
+<radialGradient id="bg" cx=".5" cy=".45" r=".75"><stop offset="0" stop-color="#5a2314"/><stop offset=".6" stop-color="#26100a"/><stop offset="1" stop-color="#0f0605"/></radialGradient>
+<radialGradient id="pl" cx=".38" cy=".3" r=".85"><stop offset="0" stop-color="#fbf7f0"/><stop offset="1" stop-color="#d8cfc0"/></radialGradient>
+<radialGradient id="pl2" cx=".5" cy=".5" r=".5"><stop offset=".7" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".22"/></radialGradient>
+<radialGradient id="dome" cx=".4" cy=".3" r=".85"><stop offset="0" stop-color="#5a2a18"/><stop offset=".6" stop-color="#2e1209"/><stop offset="1" stop-color="#180804"/></radialGradient>
+<radialGradient id="dl" cx=".5" cy=".5" r=".6"><stop offset="0" stop-color="#e8a23c"/><stop offset="1" stop-color="#b86a1c"/></radialGradient>
+<radialGradient id="ice" cx=".4" cy=".3" r=".8"><stop offset="0" stop-color="#fbe9c2"/><stop offset="1" stop-color="#e2bd82"/></radialGradient>
+<filter id="blur"><feGaussianBlur stdDeviation="7"/></filter>
+</defs>
+<rect width="400" height="260" fill="url(#bg)"/>
+<g fill="#ff8a2a" opacity=".65"><circle cx="30" cy="42" r="1.6"/><circle cx="58" cy="210" r="1.2"/><circle cx="352" cy="50" r="1.8"/><circle cx="372" cy="188" r="1.3"/><circle cx="330" cy="236" r="1.5"/></g>
+<ellipse cx="206" cy="146" rx="118" ry="112" fill="#000" opacity=".55" filter="url(#blur)"/>
+<circle cx="200" cy="130" r="116" fill="url(#pl)"/>
+<circle cx="200" cy="130" r="116" fill="url(#pl2)"/>
+<circle cx="200" cy="130" r="116" fill="none" stroke="#b9ad98" stroke-width="1.5"/>
+<circle cx="200" cy="130" r="86" fill="none" stroke="#c9bda6" stroke-width="2"/>
+<!-- cacao en polvo -->
+<g fill="#4a2414" opacity=".35"><circle cx="110" cy="120" r="2"/><circle cx="118" cy="150" r="1.6"/><circle cx="130" cy="190" r="2"/><circle cx="104" cy="170" r="1.4"/></g>
+<!-- dulce de leche derramado -->
+<path d="M180 150 C220 140 262 168 292 160 C306 156 312 172 296 180 C268 196 222 188 186 172 Z" fill="#8a4a14" opacity=".4" transform="translate(2 4)"/>
+<path d="M184 148 C224 138 262 166 290 158 C304 154 310 170 294 178 C266 194 222 186 190 170 Z" fill="url(#dl)"/>
+<path d="M198 152 C226 148 250 162 280 164" fill="none" stroke="#ffd98a" stroke-width="2" stroke-linecap="round" opacity=".7"/>
+<!-- coulant -->
+<ellipse cx="170" cy="150" rx="62" ry="22" fill="#000" opacity=".35"/>
+<path d="M112 132 C112 86 140 66 172 66 C204 66 230 86 230 132 C230 150 206 160 172 160 C138 160 112 150 112 132Z" fill="url(#dome)"/>
+<path d="M130 96 C140 78 160 70 182 72" fill="none" stroke="#fff" stroke-opacity=".4" stroke-width="4" stroke-linecap="round"/>
+<path d="M150 74 C170 70 196 76 212 94" fill="none" stroke="#9a5a3a" stroke-width="1.6" stroke-linecap="round" opacity=".7"/>
+<!-- grieta con corazón fundido -->
+<path d="M156 66 L168 88 L160 100 L176 118 L172 134 L188 160 L206 160 L190 132 L196 118 L180 100 L186 88 L176 66Z" fill="url(#dl)"/>
+<path d="M170 100 C176 112 176 128 184 150" fill="none" stroke="#ffe0a0" stroke-width="2" stroke-linecap="round" opacity=".8"/>
+<!-- helado -->
+<ellipse cx="274" cy="112" rx="30" ry="12" fill="#000" opacity=".25" transform="translate(2 22)"/>
+<circle cx="272" cy="94" r="30" fill="url(#ice)"/>
+<path d="M250 84 C258 74 274 70 288 76" fill="none" stroke="#fff" stroke-opacity=".7" stroke-width="3" stroke-linecap="round"/>
+<g fill="#b8844a" opacity=".6"><circle cx="262" cy="100" r="1.6"/><circle cx="278" cy="108" r="1.6"/><circle cx="286" cy="94" r="1.4"/><circle cx="268" cy="86" r="1.3"/></g>
+<path d="M258 118 C262 132 270 130 274 120" fill="#e2bd82"/>
+<!-- pimienta de Sichuan -->
+<g fill="#8f2a1a"><circle cx="228" cy="180" r="3.4"/><circle cx="240" cy="186" r="3"/><circle cx="218" cy="190" r="2.8"/><circle cx="250" cy="176" r="2.6"/><circle cx="130" cy="176" r="3"/></g>
+<g fill="#4a150c" opacity=".7"><circle cx="228" cy="180" r="1.1"/><circle cx="240" cy="186" r="1"/><circle cx="130" cy="176" r="1"/></g>
+<!-- menta -->
+<g fill="#5f9a34"><ellipse cx="296" cy="66" rx="9" ry="4.6" transform="rotate(-35 296 66)"/><ellipse cx="308" cy="74" rx="8" ry="4" transform="rotate(25 308 74)"/></g>
+<path d="M290 66 L304 70" stroke="#3b6a20" stroke-width="1.2"/>
+</svg>

@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Código QR de mesa · MAGMA</title>
+  <meta name="theme-color" content="#130706">
+  <link rel="icon" href="../assets/logo.jpg">
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+<header class="nav">
+  <div class="container">
+    <a class="brand" href="index.html"><span class="brand-mark">M</span>MAGMA</a>
+    <nav class="nav-links" id="navLinks" aria-label="Navegación principal">
+      <a href="index.html">Inicio</a><a href="carta.html">Carta</a><a href="qr.html" aria-current="page">QR</a><a href="memoria.html">Memoria</a>
+    </nav>
+    <div class="nav-tools">
+      <a class="icon-btn lang" href="../qr.html" hreflang="ca" lang="ca" aria-label="Versió en català">CA</a>
+      <button class="icon-btn" id="themeBtn" aria-label="Cambiar el tema">☀️</button>
+      <button class="icon-btn menu-toggle" id="menuToggle" aria-label="Abrir el menú" aria-expanded="false" aria-controls="navLinks">☰</button>
+    </div>
+  </div>
+</header>
+
+<main class="container">
+  <section style="padding-bottom:0">
+    <p class="eyebrow">Carta digital · Parte 4</p>
+    <h1>Código QR para las mesas</h1>
+    <p class="lead">Soporte de mesa listo para imprimir. El QR lleva directamente a la carta, sin instalar nada ni crear cuenta.</p>
+    <div class="card no-print" style="margin-top:20px">
+      <label for="url">Dirección pública de la carta (cuando publiques la web)</label>
+      <input id="url" type="url" placeholder="https://tu-usuario.github.io/magma/es/carta.html">
+      <p class="note" style="margin-top:8px">Mientras la web no esté publicada, el QR apunta a este archivo local y solo funcionará en este ordenador. Pega aquí el enlace público y el QR se actualiza.</p>
+      <div class="btn-row"><button class="btn btn-primary" id="print">🖨️ Imprimir soporte</button></div>
+    </div>
+  </section>
+
+  <div class="tent-wrap">
+    <div class="tent" id="tent">
+      <img class="logo" src="../assets/logo.jpg" alt="Logotipo de MAGMA">
+      <p style="margin:0;font-family:'Cinzel',serif;letter-spacing:.15em;color:#f5b041">NUESTRA CARTA</p>
+      <div class="qr-box"><div id="qr"></div></div>
+      <p style="margin:0;font-weight:600">Escanea y consulta la carta</p>
+      <p style="margin:6px 0 0;font-size:.82rem;color:#cdb4a4">Precios · ingredientes · alérgenos<br>Escaneja i consulta la carta · Scan to see the menu</p>
+    </div>
+  </div>
+
+  <section style="padding-top:0">
+    <h2>Cómo probarlo</h2>
+    <ol>
+      <li>Publica la web (ver <code>LLEGEIX-ME.md</code>) y pega el enlace arriba.</li>
+      <li>Abre la cámara del móvil y apunta al QR.</li>
+      <li>Comprueba que se abre la carta sin pedir ningún permiso.</li>
+      <li>Haz una captura de pantalla para la entrega.</li>
+    </ol>
+  </section>
+</main>
+
+<footer><div class="container"><div>© <span id="year"></span> MAGMA · Proyecto académico.</div><div><a href="carta.html">Carta</a></div></div></footer>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+<script src="../js/main.js"></script>
+<script>
+  const input = document.getElementById('url');
+  function draw() {
+    const fallback = new URL('carta.html', location.href).href;
+    const url = input.value.trim() || fallback;
+    try { localStorage.setItem('magma-qr-url-es', input.value.trim()); } catch (e) {}
+    const el = document.getElementById('qr');
+    el.innerHTML = '';
+    if (typeof QRCode === 'undefined') { el.textContent = 'No se pudo cargar el generador de QR (hace falta conexión).'; return; }
+    new QRCode(el, { text: url, width: 200, height: 200, correctLevel: QRCode.CorrectLevel.H });
+  }
+  try { input.value = localStorage.getItem('magma-qr-url-es') || ''; } catch (e) {}
+  input.addEventListener('input', draw);
+  document.getElementById('print').addEventListener('click', () => print());
+  draw();
+</script>
+</body>
+</html>

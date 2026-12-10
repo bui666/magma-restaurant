@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="ca" data-lang="ca">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>TPV · MAGMA</title>
+  <meta name="theme-color" content="#130706">
+  <link rel="icon" href="assets/logo.jpg">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/app.css">
+  <script src="js/i18n.js"></script>
+</head>
+<body class="app" data-page="tpv">
+<main class="app-main">
+  <div class="row" style="margin-bottom:12px">
+    <h1 style="font-size:1.5rem;margin:0">🧾 <span class="ca">TPV · Punt de venda</span><span class="es">TPV · Punto de venta</span></h1>
+    <div class="seg grow-none" id="tabs" role="group" aria-label="Vista" style="margin-left:auto">
+      <button data-tab="sala" aria-pressed="true"><span class="ca">Sala</span><span class="es">Sala</span></button>
+      <button data-tab="cuina" aria-pressed="false"><span class="ca">Cuina</span> <span class="es">Cocina</span> <span class="tag warn" id="kdsCount">0</span></button>
+      <button data-tab="caixa" aria-pressed="false"><span class="ca">Caixa i tancament</span><span class="es">Caja y cierre</span></button>
+    </div>
+  </div>
+
+  <!-- SALA -->
+  <section id="v-sala">
+    <div class="kpis" id="salaKpis"></div>
+    <div class="tpv">
+      <div>
+        <div class="room" id="room" data-label="MAGMA · SALA"></div>
+        <div class="legend2">
+          <span><i style="background:var(--free)"></i><span class="ca">Lliure</span><span class="es">Libre</span></span>
+          <span><i style="background:var(--reserved)"></i><span class="ca">Reservada (propera)</span><span class="es">Reservada (próxima)</span></span>
+          <span><i style="background:var(--busy)"></i><span class="ca">Ocupada</span><span class="es">Ocupada</span></span>
+          <span><i style="background:var(--bill)"></i><span class="ca">Compte demanat</span><span class="es">Cuenta pedida</span></span>
+        </div>
+      </div>
+      <aside class="panel" id="orderPanel" aria-live="polite"></aside>
+    </div>
+  </section>
+
+  <!-- CUINA -->
+  <section id="v-cuina" hidden>
+    <p class="muted"><span class="ca">Pantalla de cuina (KDS): les comandes enviades des de la sala apareixen aquí en temps real. Fes clic per avançar l'estat.</span><span class="es">Pantalla de cocina (KDS): las comandas enviadas desde la sala aparecen aquí en tiempo real. Haz clic para avanzar el estado.</span></p>
+    <div class="kds" id="kds"></div>
+  </section>
+
+  <!-- CAIXA -->
+  <section id="v-caixa" hidden>
+    <div class="row" style="margin-bottom:12px">
+      <label for="cashDate"><span class="ca">Dia</span><span class="es">Día</span></label>
+      <input type="date" id="cashDate" style="width:auto">
+      <button class="b pri" id="closeDay">🔒 <span class="ca">Tancament de caixa (Z)</span><span class="es">Cierre de caja (Z)</span></button>
+    </div>
+    <div class="kpis" id="cashKpis"></div>
+    <div class="row" style="align-items:stretch">
+      <div class="panel grow" style="min-width:300px"><h2><span class="ca">Vendes dels últims 7 dies</span><span class="es">Ventas de los últimos 7 días</span></h2><div class="chart" id="weekChart"></div></div>
+      <div class="panel grow" style="min-width:300px"><h2><span class="ca">Vendes per hora</span><span class="es">Ventas por hora</span></h2><div class="chart" id="hourChart"></div></div>
+    </div>
+    <div class="row" style="align-items:stretch;margin-top:14px">
+      <div class="panel grow" style="min-width:300px"><h2><span class="ca">Plats més venuts</span><span class="es">Platos más vendidos</span></h2><div id="topDishes"></div></div>
+      <div class="panel grow" style="min-width:300px"><h2><span class="ca">Per categoria i forma de pagament</span><span class="es">Por categoría y forma de pago</span></h2><div id="byCat"></div></div>
+    </div>
+    <div class="panel" style="margin-top:14px"><h2><span class="ca">Tiquets del dia</span><span class="es">Tiques del día</span></h2><div style="overflow:auto"><table class="t" id="salesTable"></table></div></div>
+  </section>
+
+  <p class="muted small" style="margin-top:16px">⚠️ <span class="ca">Demostració educativa: cada cobrament descompta ingredients del magatzem; els pagaments són simulats i els tiquets no tenen validesa fiscal. Un TPV real ha de complir la normativa antifrau (Llei 11/2021 i RD 1007/2023).</span><span class="es">Demostración educativa: los pagos son simulados y los tiques no tienen validez fiscal. Un TPV real debe cumplir la normativa antifraude (Ley 11/2021 y RD 1007/2023).</span></p>
+</main>
+
+<script src="js/menu-data.js"></script>
+<script>if (LANG === 'es') document.write('<script src="js/menu-data.es.js"><\/script>');</script>
+<script src="js/store.js"></script>
+<script src="js/inventory.js"></script>
+<script src="js/shell.js"></script>
+<script src="js/main.js"></script>
+<script src="js/tpv.js"></script></body>
+</html>

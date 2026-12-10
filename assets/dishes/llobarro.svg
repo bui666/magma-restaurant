@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260">
+<defs>
+<radialGradient id="bg" cx=".5" cy=".45" r=".75"><stop offset="0" stop-color="#5a2314"/><stop offset=".6" stop-color="#26100a"/><stop offset="1" stop-color="#0f0605"/></radialGradient>
+<radialGradient id="pl" cx=".38" cy=".3" r=".85"><stop offset="0" stop-color="#fbf7f0"/><stop offset="1" stop-color="#d8cfc0"/></radialGradient>
+<radialGradient id="pl2" cx=".5" cy=".5" r=".5"><stop offset=".7" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".22"/></radialGradient>
+<linearGradient id="skin" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e8b66a"/><stop offset=".5" stop-color="#c98a3c"/><stop offset="1" stop-color="#9a6024"/></linearGradient>
+<linearGradient id="cf" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fffaf0"/><stop offset="1" stop-color="#efe3c8"/></linearGradient>
+<clipPath id="fish"><path d="M108 150 C128 106 232 98 304 124 C314 140 304 160 286 166 C232 188 140 192 108 150Z"/></clipPath>
+<filter id="blur"><feGaussianBlur stdDeviation="7"/></filter>
+</defs>
+<rect width="400" height="260" fill="url(#bg)"/>
+<g fill="#ff8a2a" opacity=".65"><circle cx="30" cy="42" r="1.6"/><circle cx="58" cy="210" r="1.2"/><circle cx="352" cy="50" r="1.8"/><circle cx="372" cy="188" r="1.3"/><circle cx="330" cy="236" r="1.5"/></g>
+<ellipse cx="206" cy="146" rx="118" ry="112" fill="#000" opacity=".55" filter="url(#blur)"/>
+<circle cx="200" cy="130" r="116" fill="url(#pl)"/>
+<circle cx="200" cy="130" r="116" fill="url(#pl2)"/>
+<circle cx="200" cy="130" r="116" fill="none" stroke="#b9ad98" stroke-width="1.5"/>
+<circle cx="200" cy="130" r="86" fill="none" stroke="#c9bda6" stroke-width="2"/>
+<!-- crema de coliflor -->
+<path d="M92 190 C110 120 190 84 280 92 C318 96 332 128 312 150 C286 178 190 224 92 190Z" fill="url(#cf)"/>
+<path d="M104 182 C124 130 196 98 278 102" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" opacity=".9"/>
+<!-- aceite de azafrán -->
+<g fill="#f0a81e" opacity=".95"><circle cx="124" cy="176" r="4"/><circle cx="142" cy="192" r="3"/><circle cx="296" cy="106" r="3.6"/><circle cx="312" cy="128" r="2.6"/><circle cx="108" cy="154" r="3"/><circle cx="170" cy="204" r="2.6"/></g>
+<!-- filete -->
+<path d="M108 150 C128 106 232 98 304 124 C314 140 304 160 286 166 C232 188 140 192 108 150Z" fill="#000" opacity=".3" transform="translate(4 7)"/>
+<path d="M108 150 C128 106 232 98 304 124 C314 140 304 160 286 166 C232 188 140 192 108 150Z" fill="url(#skin)"/>
+<g clip-path="url(#fish)" stroke="#5a3410" stroke-linecap="round" fill="none">
+<path d="M120 104 L150 190 M146 102 L176 192 M172 102 L202 194 M198 102 L228 190 M224 104 L254 186 M250 108 L280 178" stroke-width="4" opacity=".4"/>
+<path d="M112 138 C170 118 240 122 300 140" stroke="#f5d493" stroke-width="3" opacity=".7"/>
+<path d="M126 124 C180 108 244 110 300 126" stroke="#fff0c8" stroke-width="2" opacity=".6"/>
+<path d="M120 168 C180 178 250 172 296 154" stroke="#6b3d12" stroke-width="3" opacity=".45"/>
+</g>
+<path d="M114 156 C150 178 240 180 286 162" fill="none" stroke="#fff6e4" stroke-width="3" stroke-linecap="round" opacity=".85"/>
+<g stroke="#fff3d0" stroke-width="2" stroke-linecap="round" opacity=".7"><path d="M150 116 l10 -4"/><path d="M214 108 l10 0"/><path d="M262 118 l8 3"/></g>
+<!-- brotes y sal -->
+<g fill="#5f9a34"><ellipse cx="236" cy="132" rx="7" ry="3.2" transform="rotate(-30 236 132)"/><ellipse cx="246" cy="138" rx="6" ry="3" transform="rotate(25 246 138)"/><ellipse cx="166" cy="146" rx="6" ry="3" transform="rotate(-40 166 146)"/><ellipse cx="176" cy="152" rx="5" ry="2.8" transform="rotate(20 176 152)"/></g>
+<g fill="#8a6a3c" opacity=".8"><circle cx="198" cy="130" r="2.6"/><circle cx="208" cy="124" r="2.2"/></g>
+<g fill="#fff" stroke="#d8d0c0" stroke-width=".5"><rect x="150" y="136" width="3.2" height="3.2" transform="rotate(20 150 136)"/><rect x="226" y="148" width="3" height="3"/><rect x="270" y="136" width="3.2" height="3.2"/></g>
+</svg>

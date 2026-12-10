@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260">
+<defs>
+<radialGradient id="bg" cx=".5" cy=".45" r=".75"><stop offset="0" stop-color="#5a2314"/><stop offset=".6" stop-color="#26100a"/><stop offset="1" stop-color="#0f0605"/></radialGradient>
+<radialGradient id="pl" cx=".38" cy=".3" r=".85"><stop offset="0" stop-color="#4b4b52"/><stop offset="1" stop-color="#1a1a1e"/></radialGradient>
+<radialGradient id="pl2" cx=".5" cy=".5" r=".5"><stop offset=".7" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".35"/></radialGradient>
+<radialGradient id="med" cx=".4" cy=".35" r=".8"><stop offset="0" stop-color="#f2a79a"/><stop offset=".7" stop-color="#d98578"/><stop offset="1" stop-color="#c4685f"/></radialGradient>
+<radialGradient id="crust" cx=".4" cy=".35" r=".8"><stop offset="0" stop-color="#a0561f"/><stop offset="1" stop-color="#4a1f0a"/></radialGradient>
+<filter id="blur"><feGaussianBlur stdDeviation="7"/></filter>
+<symbol id="m" viewBox="-30 -30 60 60"><circle r="27" fill="url(#crust)"/><circle r="20" fill="url(#med)"/><path d="M-12 -6 C-4 -10 6 -4 14 -9 M-13 5 C-4 2 4 9 13 3" fill="none" stroke="#fbe2db" stroke-opacity=".6" stroke-width="1.5" stroke-linecap="round"/><path d="M-14 -12 C-6 -17 6 -17 13 -12" fill="none" stroke="#fff" stroke-opacity=".5" stroke-width="2" stroke-linecap="round"/></symbol>
+</defs>
+<rect width="400" height="260" fill="url(#bg)"/>
+<g fill="#ff8a2a" opacity=".65"><circle cx="30" cy="42" r="1.6"/><circle cx="58" cy="210" r="1.2"/><circle cx="352" cy="50" r="1.8"/><circle cx="372" cy="188" r="1.3"/><circle cx="330" cy="236" r="1.5"/></g>
+<ellipse cx="206" cy="146" rx="118" ry="112" fill="#000" opacity=".55" filter="url(#blur)"/>
+<circle cx="200" cy="130" r="116" fill="url(#pl)"/>
+<circle cx="200" cy="130" r="116" fill="url(#pl2)"/>
+<circle cx="200" cy="130" r="116" fill="none" stroke="#77777f" stroke-width="1.5" opacity=".6"/>
+<circle cx="200" cy="130" r="86" fill="none" stroke="#000" stroke-opacity=".35" stroke-width="2"/>
+<!-- miel de trufa -->
+<path d="M110 176 C140 150 170 190 200 170 C230 150 250 186 292 164" fill="none" stroke="#7a4a08" stroke-width="9" stroke-linecap="round" opacity=".6"/>
+<path d="M110 176 C140 150 170 190 200 170 C230 150 250 186 292 164" fill="none" stroke="#e0a02a" stroke-width="6" stroke-linecap="round"/>
+<path d="M112 174 C140 148 170 187 200 168 C230 148 250 184 290 162" fill="none" stroke="#ffd778" stroke-width="1.8" stroke-linecap="round" opacity=".9"/>
+<!-- medallones -->
+<g fill="#000" opacity=".4"><circle cx="153" cy="106" r="27"/><circle cx="210" cy="96" r="27"/><circle cx="263" cy="112" r="27"/><circle cx="182" cy="148" r="27"/><circle cx="240" cy="146" r="27"/></g>
+<use href="#m" x="120" y="70" width="66" height="66"/>
+<use href="#m" x="177" y="60" width="66" height="66"/>
+<use href="#m" x="230" y="76" width="66" height="66"/>
+<use href="#m" x="149" y="112" width="66" height="66"/>
+<use href="#m" x="207" y="110" width="66" height="66"/>
+<!-- láminas de trufa -->
+<g><path d="M150 100 l14 -3 l5 10 l-11 8 l-10 -6z" fill="#201410"/><path d="M154 102 l8 -1 l3 5 M158 108 l7 -4" stroke="#8a7a6a" stroke-width="1" fill="none"/>
+<path d="M214 90 l13 -4 l6 9 l-10 8 l-10 -4z" fill="#201410"/><path d="M219 92 l7 -2 l3 5 M222 98 l6 -3" stroke="#8a7a6a" stroke-width="1" fill="none"/>
+<path d="M258 112 l12 -2 l4 9 l-10 7 l-9 -6z" fill="#201410"/><path d="M262 114 l7 -1 l2 5" stroke="#8a7a6a" stroke-width="1" fill="none"/>
+<path d="M186 144 l12 -3 l5 9 l-10 7 l-9 -5z" fill="#201410"/><path d="M190 146 l7 -2 l3 5" stroke="#8a7a6a" stroke-width="1" fill="none"/>
+<path d="M244 142 l12 -3 l5 9 l-10 7 l-9 -5z" fill="#201410"/></g>
+<!-- brotes -->
+<g fill="#6fae3c"><ellipse cx="128" cy="154" rx="7" ry="3.2" transform="rotate(-30 128 154)"/><ellipse cx="138" cy="160" rx="6" ry="3" transform="rotate(30 138 160)"/><ellipse cx="284" cy="86" rx="6" ry="3" transform="rotate(-40 284 86)"/><ellipse cx="274" cy="80" rx="5" ry="2.8" transform="rotate(20 274 80)"/></g>
+<g fill="#fff" opacity=".95"><rect x="168" y="128" width="3" height="3"/><rect x="226" y="112" width="3.2" height="3.2" transform="rotate(25 226 112)"/><rect x="280" y="128" width="3" height="3"/><rect x="140" y="124" width="3" height="3"/></g>
+</svg>

@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260">
+<defs>
+<radialGradient id="bg" cx=".5" cy=".45" r=".75"><stop offset="0" stop-color="#5a2314"/><stop offset=".6" stop-color="#26100a"/><stop offset="1" stop-color="#0f0605"/></radialGradient>
+<radialGradient id="pl" cx=".38" cy=".3" r=".85"><stop offset="0" stop-color="#4b4b52"/><stop offset="1" stop-color="#1a1a1e"/></radialGradient>
+<radialGradient id="pl2" cx=".5" cy=".5" r=".5"><stop offset=".7" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".35"/></radialGradient>
+<linearGradient id="ruby" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#b8383a"/><stop offset=".6" stop-color="#8e252a"/><stop offset="1" stop-color="#6a1a20"/></linearGradient>
+<linearGradient id="bone" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fbf3e2"/><stop offset="1" stop-color="#d9c8a6"/></linearGradient>
+<clipPath id="in"><path d="M126 150 C120 110 160 88 214 90 C262 92 286 114 278 146 C271 172 228 182 180 178 C148 175 130 166 126 150Z"/></clipPath>
+<filter id="blur"><feGaussianBlur stdDeviation="7"/></filter>
+</defs>
+<rect width="400" height="260" fill="url(#bg)"/>
+<g fill="#ff8a2a" opacity=".65"><circle cx="30" cy="42" r="1.6"/><circle cx="58" cy="210" r="1.2"/><circle cx="352" cy="50" r="1.8"/><circle cx="372" cy="188" r="1.3"/><circle cx="330" cy="236" r="1.5"/></g>
+<ellipse cx="206" cy="146" rx="118" ry="112" fill="#000" opacity=".55" filter="url(#blur)"/>
+<circle cx="200" cy="130" r="116" fill="url(#pl)"/>
+<circle cx="200" cy="130" r="116" fill="url(#pl2)"/>
+<circle cx="200" cy="130" r="116" fill="none" stroke="#77777f" stroke-width="1.5" opacity=".6"/>
+<circle cx="200" cy="130" r="86" fill="none" stroke="#000" stroke-opacity=".35" stroke-width="2"/>
+<!-- sombra chuletón -->
+<path d="M114 160 C104 112 154 82 218 84 C272 86 300 112 290 150 C282 186 232 196 178 190 C138 186 118 176 114 160Z" fill="#000" opacity=".4" transform="translate(4 6)"/>
+<!-- hueso -->
+<rect x="52" y="142" width="86" height="20" rx="10" fill="url(#bone)"/>
+<circle cx="58" cy="140" r="12" fill="url(#bone)"/><circle cx="58" cy="164" r="12" fill="url(#bone)"/>
+<ellipse cx="56" cy="152" rx="5" ry="6" fill="#c9b48a" opacity=".6"/>
+<!-- costra -->
+<path d="M110 150 C102 102 152 72 216 74 C272 76 302 104 292 146 C284 182 232 198 176 192 C136 188 114 174 110 150Z" fill="#2d1209"/>
+<path d="M110 150 C102 102 152 72 216 74 C272 76 302 104 292 146" fill="none" stroke="#f6ead2" stroke-width="7" stroke-linecap="round" opacity=".9"/>
+<!-- carne -->
+<path d="M126 150 C120 110 160 88 214 90 C262 92 286 114 278 146 C271 172 228 182 180 178 C148 175 130 166 126 150Z" fill="url(#ruby)"/>
+<g clip-path="url(#in)" fill="none" stroke-linecap="round">
+<path d="M134 120 C160 108 190 118 220 108 C244 100 262 108 276 118" stroke="#f6d3cb" stroke-width="2" opacity=".6"/>
+<path d="M130 140 C160 130 196 144 230 132 C252 126 268 132 280 140" stroke="#f6d3cb" stroke-width="2.4" opacity=".5"/>
+<path d="M140 160 C170 152 200 164 236 154 C256 150 270 154 278 160" stroke="#f6d3cb" stroke-width="1.8" opacity=".5"/>
+<path d="M150 96 L250 190 M180 90 L280 176 M130 112 L214 190" stroke="#240b06" stroke-width="3.4" opacity=".4"/>
+</g>
+<path d="M148 104 C176 92 214 94 244 100" fill="none" stroke="#f08a88" stroke-width="3" stroke-linecap="round" opacity=".6"/>
+<!-- romero y pimienta de Sichuan -->
+<g stroke="#5f8a3a" stroke-width="2" stroke-linecap="round" fill="none"><path d="M250 206 C270 194 292 190 316 192"/><path d="M262 200 l4 -9 M274 196 l3 -9 M288 192 l2 -9 M300 192 l1 -9 M268 202 l1 9 M282 197 l0 9 M296 194 l-1 9"/></g>
+<g fill="#8f2a1a"><circle cx="190" cy="212" r="3.4"/><circle cx="204" cy="218" r="3"/><circle cx="178" cy="218" r="2.8"/><circle cx="214" cy="208" r="2.6"/></g>
+<g fill="#4a150c" opacity=".7"><circle cx="190" cy="212" r="1.1"/><circle cx="204" cy="218" r="1"/></g>
+<g fill="#fff" opacity=".95"><rect x="170" y="100" width="3.2" height="3.2" transform="rotate(20 170 100)"/><rect x="226" y="112" width="3" height="3"/><rect x="198" y="150" width="3.2" height="3.2"/><rect x="250" y="140" width="3" height="3"/><rect x="156" y="146" width="3" height="3"/></g>
+</svg>

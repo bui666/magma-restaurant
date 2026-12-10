@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260">
+<defs>
+<radialGradient id="bg" cx=".5" cy=".45" r=".75"><stop offset="0" stop-color="#5a2314"/><stop offset=".6" stop-color="#26100a"/><stop offset="1" stop-color="#0f0605"/></radialGradient>
+<linearGradient id="slate" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#34343a"/><stop offset="1" stop-color="#18181c"/></linearGradient>
+<linearGradient id="wag" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#e9908f"/><stop offset="1" stop-color="#cf6a6c"/></linearGradient>
+<clipPath id="c1"><path d="M96 78 C130 64 200 70 236 86 C246 102 238 124 214 130 C170 138 116 134 100 118 C90 108 90 90 96 78Z"/></clipPath>
+<clipPath id="c2"><path d="M150 132 C190 120 258 124 298 140 C308 158 298 178 272 184 C226 192 170 188 152 172 C142 160 142 144 150 132Z"/></clipPath>
+<radialGradient id="wasabi" cx=".4" cy=".35" r=".8"><stop offset="0" stop-color="#b5d36a"/><stop offset="1" stop-color="#6d9534"/></radialGradient>
+<filter id="blur"><feGaussianBlur stdDeviation="7"/></filter>
+</defs>
+<rect width="400" height="260" fill="url(#bg)"/>
+<g fill="#ff8a2a" opacity=".65"><circle cx="30" cy="42" r="1.6"/><circle cx="352" cy="50" r="1.8"/><circle cx="372" cy="214" r="1.3"/><circle cx="40" cy="226" r="1.5"/></g>
+<!-- pizarra rectangular -->
+<rect x="38" y="30" width="328" height="206" rx="14" fill="#000" opacity=".5" filter="url(#blur)" transform="translate(5 8)"/>
+<rect x="38" y="26" width="328" height="206" rx="12" fill="url(#slate)"/>
+<rect x="38" y="26" width="328" height="206" rx="12" fill="none" stroke="#6a6a72" stroke-opacity=".5"/>
+<g stroke="#000" stroke-opacity=".25" stroke-width="1"><path d="M60 60 L140 52"/><path d="M250 220 L340 210"/><path d="M300 40 L356 70"/></g>
+<!-- loncha 1 -->
+<path d="M96 78 C130 64 200 70 236 86 C246 102 238 124 214 130 C170 138 116 134 100 118 C90 108 90 90 96 78Z" fill="#000" opacity=".35" transform="translate(3 5)"/>
+<path d="M96 78 C130 64 200 70 236 86 C246 102 238 124 214 130 C170 138 116 134 100 118 C90 108 90 90 96 78Z" fill="url(#wag)"/>
+<g clip-path="url(#c1)" fill="none" stroke="#fff" stroke-linecap="round">
+<path d="M90 82 C120 90 150 78 180 88 C206 96 230 86 250 92" stroke-width="3" opacity=".85"/>
+<path d="M90 96 C122 106 156 94 190 104 C214 110 236 102 250 108" stroke-width="4" opacity=".8"/>
+<path d="M92 112 C124 120 160 112 194 120 C216 124 236 120 250 124" stroke-width="3" opacity=".8"/>
+<path d="M110 70 C116 90 126 104 124 132" stroke-width="2" opacity=".7"/>
+<path d="M160 66 C166 86 172 108 168 136" stroke-width="2.4" opacity=".7"/>
+<path d="M210 70 C214 92 224 108 220 132" stroke-width="2" opacity=".7"/>
+<path d="M100 100 C130 96 140 114 170 110" stroke-width="1.4" opacity=".9"/>
+<path d="M180 94 C200 100 206 116 232 112" stroke-width="1.4" opacity=".9"/>
+</g>
+<!-- loncha 2 -->
+<path d="M150 132 C190 120 258 124 298 140 C308 158 298 178 272 184 C226 192 170 188 152 172 C142 160 142 144 150 132Z" fill="#000" opacity=".35" transform="translate(3 5)"/>
+<path d="M150 132 C190 120 258 124 298 140 C308 158 298 178 272 184 C226 192 170 188 152 172 C142 160 142 144 150 132Z" fill="url(#wag)"/>
+<g clip-path="url(#c2)" fill="none" stroke="#fff" stroke-linecap="round">
+<path d="M140 138 C170 146 204 134 236 144 C262 152 290 142 310 148" stroke-width="3.4" opacity=".85"/>
+<path d="M140 154 C172 164 208 152 242 162 C266 168 290 160 310 166" stroke-width="3" opacity=".8"/>
+<path d="M144 170 C176 178 212 170 246 178 C268 182 290 178 310 180" stroke-width="3.6" opacity=".8"/>
+<path d="M176 124 C182 146 190 160 186 190" stroke-width="2" opacity=".7"/>
+<path d="M232 124 C238 146 246 164 242 190" stroke-width="2.4" opacity=".7"/>
+<path d="M270 130 C274 152 282 168 278 188" stroke-width="2" opacity=".7"/>
+</g>
+<!-- brillo -->
+<path d="M110 84 C140 74 190 76 222 88" fill="none" stroke="#fff" stroke-opacity=".5" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M170 138 C206 130 250 134 284 146" fill="none" stroke="#fff" stroke-opacity=".45" stroke-width="2.4" stroke-linecap="round"/>
+<!-- wasabi -->
+<ellipse cx="316" cy="86" rx="24" ry="15" fill="#000" opacity=".35" transform="translate(3 4)"/>
+<path d="M294 86 C296 70 314 64 330 70 C344 76 342 96 326 100 C310 104 292 98 294 86Z" fill="url(#wasabi)"/>
+<path d="M304 78 C312 72 324 72 332 78" fill="none" stroke="#e4f2b0" stroke-width="2.4" stroke-linecap="round" opacity=".8"/>
+<!-- sal de soja negra -->
+<g fill="#0c0c0c" stroke="#555" stroke-width=".6"><rect x="64" y="176" width="5" height="5" transform="rotate(20 64 176)"/><rect x="76" y="188" width="4" height="4"/><rect x="58" y="192" width="4.4" height="4.4" transform="rotate(40 58 192)"/><rect x="88" y="180" width="3.6" height="3.6"/><rect x="70" y="204" width="4" height="4"/></g>
+<!-- oro comestible -->
+<g fill="#f5c542" opacity=".95"><path d="M180 98 l7 -3 l3 6 l-6 4z"/><path d="M232 150 l6 -2 l2 5 l-5 3z"/><path d="M122 100 l5 -3 l3 5 l-5 3z"/><path d="M262 166 l6 -2 l2 5 l-5 3z"/></g>
+<!-- flor microhoja -->
+<g><circle cx="332" cy="196" r="6" fill="#e86fa0"/><circle cx="332" cy="196" r="2.4" fill="#ffe07a"/><path d="M318 204 C324 198 328 202 326 208 C322 210 318 208 318 204Z" fill="#6fae3c"/><path d="M344 206 C340 198 348 196 350 202 C350 206 346 208 344 206Z" fill="#6fae3c"/></g>
+</svg>

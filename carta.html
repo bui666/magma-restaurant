@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="ca">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Carta · MAGMA</title>
+  <meta name="description" content="Carta digital de MAGMA amb preus, ingredients i al·lèrgens de cada plat. Filtra per categoria i per al·lèrgens.">
+  <meta name="theme-color" content="#130706">
+  <link rel="icon" href="assets/logo.jpg">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<a class="skip" href="#plats">Salta a la carta</a>
+<header class="nav">
+  <div class="container">
+    <a class="brand" href="index.html" aria-label="MAGMA, inici"><span class="brand-mark">M</span>MAGMA</a>
+    <nav class="nav-links" id="navLinks" aria-label="Navegació principal">
+      <a href="index.html#restaurant">El restaurant</a>
+      <a href="carta.html" aria-current="page">Carta</a>
+      <a href="index.html#info">Informació</a>
+      <a href="index.html#reserves">Reserves</a>
+      <a href="memoria.html">Memòria</a>
+    </nav>
+    <div class="nav-tools">
+      <a class="icon-btn lang" href="es/carta.html" hreflang="es" lang="es" aria-label="Versión en castellano">ES</a>
+      <button class="icon-btn" id="themeBtn" aria-label="Canvia entre tema clar i fosc">☀️</button>
+      <button class="icon-btn menu-toggle" id="menuToggle" aria-label="Obre el menú" aria-expanded="false" aria-controls="navLinks">☰</button>
+    </div>
+  </div>
+</header>
+
+<main>
+  <div class="carta-head">
+    <div class="container">
+      <img src="assets/logo.jpg" alt="MAGMA" width="180" style="margin:0 auto;-webkit-mask-image:radial-gradient(ellipse at center,#000 55%,transparent 76%);mask-image:radial-gradient(ellipse at center,#000 55%,transparent 76%)">
+      <h1>La carta</h1>
+      <p class="lead" style="margin-inline:auto">On la carn enamora: Angus holandès, rubia gallega i wagyu japonès. Preus en euros, IVA inclòs.</p>
+    </div>
+  </div>
+
+  <div class="toolbar">
+    <div class="container">
+      <div class="tabs" id="tabs" role="group" aria-label="Categories"></div>
+      <div class="filters">
+        <input type="search" id="q" placeholder="🔍 Cerca un plat o ingredient" aria-label="Cerca un plat o ingredient">
+        <select id="diet" aria-label="Filtra per dieta" style="width:auto">
+          <option value="">Totes les dietes</option>
+          <option value="madurat">Maduració pròpia</option>
+          <option value="premium">Peça exclusiva</option>
+        </select>
+      </div>
+      <details class="allergy">
+        <summary>🚫 Evita al·lèrgens (<span id="algCount">0</span>)</summary>
+        <div class="allergy-grid" id="algGrid"></div>
+      </details>
+    </div>
+  </div>
+
+  <div class="container" id="plats" aria-live="polite"></div>
+
+  <div class="container" style="padding-bottom:60px">
+    <div class="disclaimer">
+      <b>Informació sobre al·lèrgens.</b> Els 14 al·lèrgens de declaració obligatòria (Reglament UE 1169/2011) estan indicats a cada plat segons la recepta. Treballem en una cuina compartida: <b>poden existir traces d'altres al·lèrgens</b>. Si tens una al·lèrgia greu, avisa el personal abans de demanar.
+    </div>
+    <h3 style="margin-top:28px">Llegenda</h3>
+    <div class="legend" id="legend"></div>
+  </div>
+</main>
+
+<footer>
+  <div class="container">
+    <div>© <span id="year"></span> MAGMA · Dades fictícies d'un projecte acadèmic.</div>
+    <div><a href="index.html">Inici</a> · <a href="qr.html">Codi QR</a></div>
+  </div>
+</footer>
+<div class="sticky-cta">
+  <a class="btn btn-ghost" href="index.html">Inici</a>
+  <a class="btn btn-primary" href="index.html#reserves">Reservar taula</a>
+</div>
+
+<script src="js/menu-data.js"></script>
+<script src="js/main.js"></script>
+<script src="js/carta.js"></script>
+</body>
+</html>
