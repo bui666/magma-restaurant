@@ -32,6 +32,7 @@
       ['👥', T('Personal', 'Personal'), root + 'personal.html', T('Quadrant i fitxatge', 'Cuadrante y fichaje')],
       ['📦', T('Magatzem', 'Almacén'), root + 'almacen.html', T('Estoc, lots i proveïdors', 'Stock, lotes y proveedores')],
       ['🛒', T('Compres (Makro)', 'Compras (Makro)'), root + 'almacen.html#buy', T('Comanda a proveïdors simulada', 'Pedido a proveedores simulado')],
+      ['📣', T('Màrqueting', 'Marketing'), root + 'marketing.html', T('Xarxes, campanya i reputació', 'Redes, campaña y reputación')],
       ['📚', T('Documentació', 'Documentación'), root + 'documentacio.html', T('Respostes i evidències', 'Respuestas y evidencias')]]]
   ];
   const cur = location.pathname.split('/').pop() || 'index.html';

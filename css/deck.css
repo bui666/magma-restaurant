@@ -64,7 +64,7 @@ body.deck-page { font-size: 16px; }
 .ov .grid2 { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 12px; max-width: 1300px; margin: 0 auto; }
 .ov button { text-align: left; background: #1c0b09; border: 1px solid #4a2419; color: #f6ece3; border-radius: 12px; padding: 12px 14px; cursor: pointer; font: inherit; }
 .ov button:hover { border-color: #ff7a1a; } .ov button b { color: #ff7a1a; margin-right: 6px; }
-.logo-hero { position: absolute; right: 40px; top: 70px; width: 470px; -webkit-mask-image: radial-gradient(ellipse at center, #000 55%, transparent 76%); mask-image: radial-gradient(ellipse at center, #000 55%, transparent 76%); filter: drop-shadow(0 0 40px rgba(255,100,20,.35)); }
+.logo-hero { position: absolute; right: 40px; top: 70px; width: 400px;  filter: drop-shadow(0 0 40px rgba(255,100,20,.35)); }
 html[data-lang="ca"] .es { display: none !important; } html[data-lang="es"] .ca { display: none !important; }
 .hint { position: fixed; bottom: 10px; left: 50%; transform: translateX(-50%); z-index: 60; background: rgba(0,0,0,.7); color: #cdb4a4; font-size: 12px; padding: 5px 14px; border-radius: 99px; pointer-events: none; transition: opacity 1s; }
 

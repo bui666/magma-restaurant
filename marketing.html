@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="ca" data-lang="ca">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Màrqueting · MAGMA</title>
+  <meta name="theme-color" content="#130706">
+  <link rel="icon" href="assets/logo.jpg">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/app.css">
+  <script src="js/i18n.js"></script>
+</head>
+<body class="app" data-page="marketing">
+<main class="app-main">
+  <div class="row" style="margin-bottom:12px">
+    <h1 style="font-size:1.5rem;margin:0">📣 <span class="ca">Màrqueting digital i xarxes</span><span class="es">Marketing digital y redes</span></h1>
+    <div class="seg" id="tabs" role="group" style="margin-left:auto">
+      <button data-tab="est" aria-pressed="true"><span class="ca">Estratègia</span><span class="es">Estrategia</span></button>
+      <button data-tab="comp" aria-pressed="false"><span class="ca">Competència</span><span class="es">Competencia</span></button>
+      <button data-tab="cli" aria-pressed="false"><span class="ca">Client</span><span class="es">Cliente</span></button>
+      <button data-tab="post" aria-pressed="false">🎨 <span class="ca">Publicacions</span><span class="es">Publicaciones</span></button>
+      <button data-tab="cal" aria-pressed="false"><span class="ca">Calendari</span><span class="es">Calendario</span></button>
+      <button data-tab="rep" aria-pressed="false"><span class="ca">Reputació</span><span class="es">Reputación</span></button>
+      <button data-tab="camp" aria-pressed="false"><span class="ca">Campanya 150 €</span><span class="es">Campaña 150 €</span></button>
+      <button data-tab="web" aria-pressed="false"><span class="ca">Integració web</span><span class="es">Integración web</span></button>
+    </div>
+  </div>
+  <section id="v-est"></section>
+  <section id="v-comp" hidden></section>
+  <section id="v-cli" hidden></section>
+  <section id="v-post" hidden></section>
+  <section id="v-cal" hidden></section>
+  <section id="v-rep" hidden></section>
+  <section id="v-camp" hidden></section>
+  <section id="v-web" hidden></section>
+</main>
+<script src="js/menu-data.js"></script>
+<script>if (LANG === 'es') document.write('<script src="js/menu-data.es.js"><\/script>');</script>
+<script src="js/store.js"></script>
+<script src="js/shell.js"></script>
+<script src="js/main.js"></script>
+<script src="js/marketing.js"></script>
+<script src="js/extras.js"></script>
+</body>
+</html>
