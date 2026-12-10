@@ -237,5 +237,6 @@
   document.getElementById('docSims').innerHTML = inv.sim.map(s => `<details class="qa" open><summary>${t('Simulació', 'Simulación')} ${s.n} · ${s.title}</summary><ul class="small">${s.lines.map(l => `<li>${esc(l)}</li>`).join('')}</ul></details>`).join('') || `<p class="muted">${t('Encara no s\'ha executat cap simulació.', 'Todavía no se ha ejecutado ninguna simulación.')}</p>`;
 })();
 </script>
+<script src="js/extras.js"></script>
 </body>
 </html>

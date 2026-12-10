@@ -164,4 +164,5 @@
   function render() { ({ res: renderRes, prod: renderProd, zon: renderZon, sup: renderSup, buy: () => MagmaBuy.render(), mov: renderMov, sim: renderSim })[state.tab](); }
   window.addEventListener('ms:change', render);
   fillFilters(); render();
+  { const h = location.hash.slice(1), b = document.querySelector(`#tabs [data-tab="${h}"]`); if (b) b.click(); }
 })();

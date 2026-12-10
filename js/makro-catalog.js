@@ -38,5 +38,13 @@
       items.push({ id: n++, ca: a, es: b || a, unit, price: +price, cat: id, zone, fam, vat, shelf, sup: 'mk', img: 'assets/makro/' + id + '.jpg', emoji: icon, mk: true });
     });
   });
-  window.MAKRO = { cats, items, byId: id => items.find(x => x.id === id) };
+  /* Ampliació (js/makro-extra.js): nous articles al final perquè els identificadors antics no canviïn */
+  const X = window.MAKRO_X || { cats: [], add: {} };
+  X.cats.forEach(([id, ca, es, icon, zone, fam, vat, shelf]) => cats.push({ id, ca, es, icon, zone, fam, vat, shelf }));
+  cats.forEach(c => (X.add[c.id] || '').split(';').filter(Boolean).forEach(s => {
+    const [nm, unit, price] = s.split('|'), [a, b] = nm.split('~');
+    items.push({ id: n++, ca: a, es: b || a, unit, price: +price, cat: c.id, zone: c.zone, fam: c.fam, vat: c.vat, shelf: c.shelf, sup: 'mk', img: 'assets/makro/' + c.id + '.jpg', emoji: c.icon, mk: true });
+  }));
+  const byId = new Map(items.map(x => [x.id, x]));
+  window.MAKRO = { cats, items, byId: id => byId.get(id), add: it => { items.push(it); byId.set(it.id, it); } };
 })();

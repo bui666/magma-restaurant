@@ -29,10 +29,12 @@
   const stepName = s => { const x = STEPS.find(y => y[0] === s); return x ? (LANG === 'es' ? x[2] : x[1]) : (s === 'received' ? t('Rebuda al magatzem', 'Recibida en almacén') : s); };
   const iva = p => p.vat != null ? p.vat : (p.fam === 'net' || p.id === 32) ? 21 : 10;
   const step = p => (p.unit === 'kg' || p.unit === 'l') ? 0.5 : p.unit === 'g' ? 50 : 1;
+  const norm = s => String(s || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
   const ui = { sup: 'mk', q: '', cat: '', lim: 48 };
   const coldMax = { mad: 4, ref: 5, cong: -15 };
 
   const db = () => { const d = I.inv(); d.cart = d.cart || {}; d.orders = d.orders || []; return d; };
+  (db().customMk || []).forEach(it => { if (!MAKRO.byId(it.id)) MAKRO.add(it); });
   const cartOf = sid => (db().cart[sid] = db().cart[sid] || {});
   const lines = sid => Object.entries(cartOf(sid)).filter(([, q]) => q > 0).map(([pid, qty]) => { const p = prodOf(+pid); return { pid: +pid, qty, price: p.price, p }; });
   function totals(sid, ls) {
@@ -65,7 +67,7 @@
     }).join('');
     const q = ui.q.toLowerCase().trim();
     const cart = cartOf(ui.sup);
-    const search = ui.sup === 'mk' ? `<input id="bq" type="search" value="${esc(ui.q)}" style="max-width:300px;margin-left:auto" placeholder="${t('Cerca entre ' + MAKRO.items.length + ' articles…', 'Busca entre ' + MAKRO.items.length + ' artículos…')}">` : `<input id="bq" type="search" value="${esc(ui.q)}" style="max-width:220px;margin-left:auto" placeholder="${t('Cerca al catàleg', 'Busca en el catálogo')}">`;
+    const search = ui.sup === 'mk' ? `<input id="bq" type="search" value="${esc(ui.q)}" style="max-width:300px;margin-left:auto" placeholder="${t('Cerca: xirivies, wagyu…', 'Busca: chirivías, wagyu…')}">` : `<input id="bq" type="search" value="${esc(ui.q)}" style="max-width:220px;margin-left:auto" placeholder="${t('Cerca al catàleg', 'Busca en el catálogo')}">`;
     const cond = `<p class="muted small" style="margin:6px 0 10px">📅 ${t('Lliurament', 'Entrega')}: ${pr.days.map(x => DOW[x]).join(', ')} · ⏱ ${t('Comanda abans de', 'Pedido antes de las')} ${pr.cut} · 💶 ${t('Mínim', 'Mínimo')} ${fmt(pr.min)} · 🚚 ${pr.ship ? `${fmt(pr.ship)} (${t('gratis a partir de', 'gratis desde')} ${fmt(pr.free)})` : t('sense cost', 'sin coste')} · ${pr.cold ? '❄️ ' + t('transport refrigerat', 'transporte refrigerado') : t('transport sec', 'transporte seco')}</p>`;
     const card = p => {
       const c = cart[p.id] || 0;
@@ -85,12 +87,19 @@
     } else {
       const cat = MAKRO.cats.find(x => x.id === ui.cat);
       $('buyHead').innerHTML = `<div class="mkbanner"><div><div class="mkname">🛍️ Makro <small>${t('catàleg simulat', 'catálogo simulado')}</small></div><div class="muted small">${MAKRO.items.length} ${t('articles', 'artículos')} · ${MAKRO.cats.length} ${t('categories', 'categorías')} · ${t('Pensat per a hostaleria (cash & carry)', 'Pensado para hostelería (cash & carry)')}</div></div>${search}</div>${cond}
-        <div class="small muted">${(ui.cat || q) ? `<button class="b sm" id="bHome">← ${t('Totes les categories', 'Todas las categorías')}</button> ` : ''}${cat && !q ? `<b>${cat.icon} ${cat[LANG]}</b>` : ''}${q ? `${t('Resultats per', 'Resultados para')} «${esc(ui.q)}»` : ''}</div>`;
+        <div class="small muted"><button class="b sm" id="bCustom2">＋ ${t('Article lliure', 'Artículo libre')}</button> ${(ui.cat || q) ? `<button class="b sm" id="bHome">← ${t('Totes les categories', 'Todas las categorías')}</button> ` : ''}${cat && !q ? `<b>${cat.icon} ${cat[LANG]}</b>` : ''}${q ? `${t('Resultats per', 'Resultados para')} «${esc(ui.q)}»` : ''}</div>`;
       if (!ui.cat && !q) {
         $('buyGrid').className = 'cgrid';
         $('buyGrid').innerHTML = MAKRO.cats.map(x => { const k = MAKRO.items.filter(i => i.cat === x.id).length; return `<button class="ctile" data-cat="${x.id}"><img src="assets/makro/${x.id}.jpg" alt="" loading="lazy" onerror="this.remove()"><span class="ct-i">${x.icon}</span><span class="ct-n"><b>${x[LANG]}</b><small>${k} ${t('articles', 'artículos')}</small></span></button>`; }).join('');
       } else {
-        const all = MAKRO.items.filter(p => (!ui.cat || p.cat === ui.cat) && (!q || pn(p).toLowerCase().includes(q) || (p.ca + ' ' + p.es).toLowerCase().includes(q)));
+        const words = norm(q).split(/\s+/).filter(Boolean);
+        const catName = x => { const k = MAKRO.cats.find(z => z.id === x.cat); return k ? norm(k.ca + ' ' + k.es) : ''; };
+        const all = MAKRO.items.filter(p => (!ui.cat || p.cat === ui.cat) && words.every(w => { const h = norm(p.ca + ' ' + p.es), s = w.length > 3 ? w.replace(/(e?s)$/, '') : w; return h.includes(w) || h.includes(s) || catName(p).includes(s); }));
+        if (q && !all.length) {
+          $('buyGrid').className = 'pgrid';
+          $('buyGrid').innerHTML = `<div class="panel" style="grid-column:1/-1"><h3 style="margin-top:0">${t('No hem trobat «', 'No hemos encontrado «')}${esc(ui.q)}»</h3><p class="muted small">${t('Aquest catàleg és una simulació i no inclou tots els articles reals. Pots demanar-lo igualment com a article lliure (nom, format i preu estimat) o consultar el catàleg real de Makro.', 'Este catálogo es una simulación y no incluye todos los artículos reales. Puedes pedirlo igualmente como artículo libre (nombre, formato y precio estimado) o consultar el catálogo real de Makro.')}</p><div class="row"><button class="b pri" id="bCustom">＋ ${t('Afegeix «' + ui.q + '» com a article lliure', 'Añadir «' + ui.q + '» como artículo libre')}</button><a class="b" href="https://www.makro.es/" target="_blank" rel="noopener">↗ ${t('Obre makro.es', 'Abrir makro.es')}</a></div></div>`;
+          renderCart(); return;
+        }
         $('buyGrid').className = 'pgrid mkgrid';
         $('buyGrid').innerHTML = all.slice(0, ui.lim).map(card).join('') + (all.length > ui.lim ? `<button class="b" id="bMore" style="grid-column:1/-1">${t('Mostra més', 'Mostrar más')} (${all.length - ui.lim})</button>` : '') || `<p class="muted">${t('Cap article.', 'Ningún artículo.')}</p>`;
       }
@@ -188,6 +197,21 @@
       <div class="actions"><button class="b" onclick="print()">🖨️ ${t('Imprimeix', 'Imprime')}</button><button class="b pri" onclick="closeModal()">OK</button></div>`);
   }
 
+  function customItem(name) {
+    const m = showModal(`<h2>＋ ${t('Article lliure', 'Artículo libre')}</h2><p class="muted small">${t('Per a qualsevol producte que no surti al catàleg simulat. El preu és una estimació teva.', 'Para cualquier producto que no salga en el catálogo simulado. El precio es una estimación tuya.')}</p>
+      <div class="f"><label>${t('Nom', 'Nombre')}</label><input id="cName" value="${esc(name || '')}"></div>
+      <div class="f"><label>${t('Categoria', 'Categoría')}</label><select id="cCat">${MAKRO.cats.map(x => `<option value="${x.id}">${x.icon} ${x[LANG]}</option>`).join('')}</select></div>
+      <div class="f"><label>${t('Unitat', 'Unidad')}</label><select id="cUnit">${['kg', 'ud', 'l', 'caixa', 'pack', 'botella', 'sac', 'manat'].map(u => `<option>${u}</option>`).join('')}</select></div>
+      <div class="f"><label>${t('Preu estimat (€ per unitat, sense IVA)', 'Precio estimado (€ por unidad, sin IVA)')}</label><input id="cPrice" type="number" min="0" step="0.01" value="5"></div>
+      <div class="actions"><button class="b" onclick="closeModal()">${t('Cancel·la', 'Cancela')}</button><button class="b pri" id="cOk">${t('Afegeix al catàleg i al carret', 'Añade al catálogo y al carrito')}</button></div>`);
+    m.querySelector('#cOk').onclick = () => {
+      const nm = m.querySelector('#cName').value.trim(); if (!nm) return;
+      const k = MAKRO.cats.find(x => x.id === m.querySelector('#cCat').value), d = db(); d.customMk = d.customMk || [];
+      const it = { id: 5000 + d.customMk.length, ca: nm, es: nm, unit: m.querySelector('#cUnit').value, price: +m.querySelector('#cPrice').value || 1, cat: k.id, zone: k.zone, fam: k.fam, vat: k.vat, shelf: k.shelf, sup: 'mk', img: 'assets/makro/' + k.id + '.jpg', emoji: k.icon, mk: true, custom: true };
+      d.customMk.push(it); MAKRO.add(it); ui.q = ''; ui.cat = k.id; setQty(it.id, step(it)); closeModal(); toast(t('Article afegit', 'Artículo añadido'));
+    };
+  }
+
   /* ---------- Esdeveniments ---------- */
   function setQty(pid, q) { const c = cartOf(ui.sup); q = Math.max(0, +q || 0); if (q) c[pid] = q; else delete c[pid]; MS.save(); renderShop(); }
   document.addEventListener('click', e => {
@@ -196,6 +220,8 @@
     let b;
     if ((b = g('[data-s]'))) { ui.sup = b.dataset.s; ui.q = ''; ui.cat = ''; ui.lim = 48; renderShop(); }
     else if ((b = g('[data-cat]'))) { ui.cat = b.dataset.cat; ui.lim = 48; renderShop(); }
+    else if (g('#bCustom')) customItem(ui.q)
+    else if (g('#bCustom2')) customItem('')
     else if (g('#bHome')) { ui.cat = ''; ui.q = ''; ui.lim = 48; renderShop(); }
     else if (g('#bMore')) { ui.lim += 48; renderShop(); }
     else if ((b = g('[data-p]'))) { const p = prodOf(+b.dataset.p); setQty(p.id, (cartOf(ui.sup)[p.id] || 0) + step(p)); }

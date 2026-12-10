@@ -207,5 +207,6 @@
   box.innerHTML = '<h3>Plats destacats</h3>' + [2, 4, 10].map(id => DISHES.find(d => d.id === id)).map(d =>
     `<p style="display:flex;justify-content:space-between;gap:12px;margin:.7em 0"><span>${d.emoji} ${d.name}</span><b class="price">${fmt(d.price)}</b></p>`).join('');
 </script>
+<script src="js/extras.js"></script>
 </body>
 </html>

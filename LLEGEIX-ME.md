@@ -22,6 +22,9 @@ Obre `index.html` amb doble clic.
 - `documentacio.html` respostes i evidències de les activitats 6 i 7 (català i castellà)
 Les dades de la demo es desen al navegador; el botó «Reinicia demo» torna a l'estat inicial. Pagaments simulats i dades fictícies.
 
+## Menú ☰ i efectes visuals
+El botó ☰ (a totes les pàgines) obre un menú amb totes les zones. `js/extras.js` + `css/fx.css` afegeixen el fons animat (graella neó i partícules) i animacions d'entrada; es poden apagar des del mateix menú («Efectes»). El catàleg Makro simulat té més de 1.000 articles (`js/makro-catalog.js` + `js/makro-extra.js`) i permet afegir articles lliures.
+
 ## Idiomes
 Català (arrel) i castellà (carpeta `es/`), amb botó CA/ES a la capçalera.
 Els textos castellans dels plats són a `js/menu-data.es.js` (preus i al·lèrgens només a `menu-data.js`).
