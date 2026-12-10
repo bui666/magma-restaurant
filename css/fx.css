@@ -1,5 +1,5 @@
 /* MAGMA · efectes: menú ☰ de zones, fons animat, animacions d'entrada */
-.fxbg { position: fixed; inset: 0; z-index: 0; pointer-events: none; mix-blend-mode: screen; opacity: .75; }
+.fxbg { position: fixed; inset: 0; z-index: 0; pointer-events: none; mix-blend-mode: screen; opacity: 1; }
 :root[data-theme="light"] .fxbg { mix-blend-mode: multiply; opacity: .55; }
 
 /* entrada de pàgina */

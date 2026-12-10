@@ -11,7 +11,7 @@
   document.documentElement.classList.toggle('fx-off', reduce);
 
   const css = document.createElement('link');
-  css.rel = 'stylesheet'; css.href = root + 'css/fx.css?v=3';
+  css.rel = 'stylesheet'; css.href = root + 'css/fx.css?v=4';
   document.head.appendChild(css);
 
   /* ---------- Menú ☰ amb totes les zones ---------- */
